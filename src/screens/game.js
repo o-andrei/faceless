@@ -1,0 +1,185 @@
+import { h } from "../dom.js";
+import { tile } from "../covers.js";
+import { MAX_GUESSES, visibleHints, letterSlots } from "../guess.js";
+
+// The guessing screen. It is rebuilt from `game` after every guess, so it
+// never has to patch itself: the game object is the only source of truth.
+export function renderGame({ game, level, names, onGuess, onSkip }) {
+  const hints = visibleHints(game);
+  const slots = letterSlots(game);
+  const tried = new Set(game.guesses.map((g) => g.text.toLowerCase()));
+
+  const progress = h(
+    "div",
+    { class: "progress", "aria-label": `guess ${game.guesses.length + 1} of ${MAX_GUESSES}` },
+    Array.from({ length: MAX_GUESSES }, (_, i) =>
+      h("i", { class: i < game.guesses.length ? "filled" : null }),
+    ),
+  );
+
+  const hintList = h(
+    "div",
+    { class: "hint-list" },
+    hints.map((hint, i) =>
+      h(
+        "div",
+        { class: `hint hint-${hint.key}${i === hints.length - 1 ? " is-new" : ""}` },
+        h("span", {}, hint.label),
+        h("strong", {}, hint.value),
+      ),
+    ),
+  );
+
+  const letters =
+    slots &&
+    h(
+      "div",
+      { class: "letters", "aria-label": "letters" },
+      slots.map((s) =>
+        /\s/.test(s.char)
+          ? h("span", { class: "gap" })
+          : /[\p{L}\p{N}]/u.test(s.char)
+            ? h("span", { class: s.shown ? "slot shown" : "slot" }, s.shown ? s.char : "")
+            : h("span", { class: "mark" }, s.char),
+      ),
+    );
+
+  // wrong guesses and skips, crossed out
+  const triedList = h(
+    "ul",
+    { class: "tried", "aria-label": "previous guesses" },
+    game.guesses.map((g) => h("li", { class: g.kind }, g.kind === "skip" ? "skip" : g.text)),
+  );
+
+  const input = h("input", {
+    id: "guess",
+    autocomplete: "off",
+    spellcheck: "false",
+    placeholder: "type the artist",
+    role: "combobox",
+    "aria-label": "artist name",
+    "aria-autocomplete": "list",
+    "aria-controls": "suggestions",
+    "aria-expanded": "false",
+  });
+  const list = h("ul", { id: "suggestions", class: "suggestions", role: "listbox", hidden: true });
+
+  const form = h(
+    "form",
+    {
+      class: "guess-form",
+      onsubmit: (e) => {
+        e.preventDefault();
+        const text = input.value.trim();
+        if (!text || tried.has(text.toLowerCase())) return input.select();
+        onGuess(text);
+      },
+    },
+    triedList,
+    h(
+      "div",
+      { class: "input-row" },
+      h("div", { class: "ac" }, input, list),
+      h("button", { class: "guess-button", type: "submit" }, "guess"),
+    ),
+    h("button", { class: "text-action skip", type: "button", onclick: onSkip }, "skip"),
+  );
+
+  setupAutocomplete(input, list, names, tried);
+  queueMicrotask(() => input.focus());
+
+  return h(
+    "section",
+    { class: "play-screen" },
+    h(
+      "div",
+      { class: "play-top" },
+      progress,
+      h("span", { class: "level-badge" }, level, tile("diamond")),
+    ),
+    h("div", { class: "hint-stage" }, hintList, letters),
+    form,
+  );
+}
+
+// For suggestions only: lowercase and drop accents, so "bjo" finds "Björk".
+// ("ö" splits into "o" + a combining mark under NFD; the regex removes marks.)
+const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+
+// Suggest up to 5 names. Names starting with the typed text come first.
+function setupAutocomplete(input, list, names, tried) {
+  let items = [];
+  let active = -1;
+
+  const close = () => {
+    list.hidden = true;
+    input.setAttribute("aria-expanded", "false");
+    input.removeAttribute("aria-activedescendant");
+    active = -1;
+  };
+
+  const highlight = (i) => {
+    active = i;
+    [...list.children].forEach((li, j) => li.setAttribute("aria-selected", String(j === i)));
+    if (i >= 0) input.setAttribute("aria-activedescendant", `sugg-${i}`);
+  };
+
+  const pick = (name) => {
+    input.value = name;
+    close();
+    input.focus();
+  };
+
+  input.addEventListener("input", () => {
+    const q = fold(input.value.trim());
+    if (!q) return close();
+    const starts = [];
+    const contains = [];
+    for (const name of names) {
+      if (tried.has(name.toLowerCase())) continue;
+      const n = fold(name);
+      if (n.startsWith(q)) starts.push(name);
+      else if (n.includes(q)) contains.push(name);
+    }
+    items = [...starts, ...contains].slice(0, 5);
+    if (!items.length) return close();
+
+    list.replaceChildren(
+      ...items.map((name, i) =>
+        h(
+          "li",
+          {
+            id: `sugg-${i}`,
+            role: "option",
+            "aria-selected": "false",
+            // mousedown + preventDefault keeps focus in the input
+            onmousedown: (e) => {
+              e.preventDefault();
+              pick(name);
+            },
+          },
+          name,
+        ),
+      ),
+    );
+    list.hidden = false;
+    input.setAttribute("aria-expanded", "true");
+    highlight(-1);
+  });
+
+  input.addEventListener("keydown", (e) => {
+    if (list.hidden) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      const step = e.key === "ArrowDown" ? 1 : -1;
+      highlight((active + step + items.length) % items.length);
+    } else if (e.key === "Enter" && active >= 0) {
+      e.preventDefault();
+      pick(items[active]);
+    } else if (e.key === "Escape") {
+      close();
+    }
+  });
+
+  input.addEventListener("blur", close);
+}

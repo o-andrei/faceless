@@ -55,13 +55,13 @@ input:focus-visible {
   place-items: center;
   align-content: center;
   min-height: 100vh;
-  padding: 40px 32px 28px;
+  padding: 32px;
 }
 
 .game-board {
   position: relative;
   width: min(1080px, 100%);
-  height: min(720px, calc(100vh - 108px));
+  height: min(720px, calc(100vh - 64px));
   min-height: 590px;
   overflow: hidden;
   border: 1px solid var(--line);
@@ -98,17 +98,6 @@ input:focus-visible {
   position: relative;
   z-index: 5;
   height: 100%;
-}
-
-.site-footer {
-  display: flex;
-  width: min(1080px, 100%);
-  justify-content: flex-end;
-  padding: 13px 2px 0;
-  color: var(--muted);
-  font-size: 8px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 /* ---------- shared controls ---------- */
@@ -153,10 +142,6 @@ input:focus-visible {
     height: 100svh;
     min-height: 650px;
     border: 0;
-  }
-
-  .site-footer {
-    display: none;
   }
 }
 
@@ -364,11 +349,11 @@ input:focus-visible {
     display: none;
   }
 
-  .board-home .c1 { top: 64px; left: 9%; width: 96px; }
-  .board-home .c2 { top: 83px; left: 70%; width: 78px; }
-  .board-home .c3 { top: 205px; left: 45%; width: 72px; }
-  .board-home .c4 { top: 190px; left: 88%; width: 64px; }
-  .board-home .c5 { top: 230px; left: -6%; width: 110px; }
+  .board-home .c1 { top: 104px; left: 9%; width: 96px; }
+  .board-home .c2 { top: 123px; left: 70%; width: 78px; }
+  .board-home .c3 { top: 245px; left: 45%; width: 72px; }
+  .board-home .c4 { top: 230px; left: 88%; width: 64px; }
+  .board-home .c5 { top: 270px; left: -6%; width: 110px; }
 
   .home-screen {
     display: block;
@@ -411,5 +396,480 @@ input:focus-visible {
   .tile {
     animation: none;
     transition: none;
+  }
+}
+
+/* ---------- covers on the other screens ---------- */
+
+/* game: three faded tiles in a row, bottom right (Figma "play-decoration") */
+.board-game .covers .tile { opacity: 0.18; }
+.board-game .c1 { top: calc(100% - 76px - 110px); left: calc(100% - 416px); width: 110px; }
+.board-game .c2 { top: calc(100% - 76px - 86px); left: calc(100% - 274px); width: 86px; }
+.board-game .c3 { top: calc(100% - 76px - 126px); left: calc(100% - 156px); width: 126px; }
+.board-game .c4 { top: 40%; left: 105%; width: 82px; opacity: 0; }
+.board-game .c5 { top: 105%; left: 10%; width: 142px; opacity: 0; }
+
+/* result: covers leave */
+.board-result .covers .tile { opacity: 0; }
+.board-result .c1 { top: 80px; left: 7.4%; width: 132px; }
+.board-result .c2 { top: 105px; left: 39.4%; width: 100px; }
+.board-result .c3 { top: 278px; left: 27.5%; width: 92px; }
+.board-result .c4 { top: 214px; left: 50%; width: 82px; }
+.board-result .c5 { top: 370px; left: -2.6%; width: 142px; }
+
+/* ---------- guessing ---------- */
+
+.play-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 82px 52px 36px;
+}
+
+.play-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.progress {
+  display: flex;
+  gap: 6px;
+}
+
+.progress i {
+  width: 42px;
+  height: 5px;
+  border: 1px solid var(--line);
+}
+
+.progress i.filled {
+  border-color: var(--text);
+  background: var(--text);
+}
+
+.level-badge {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  padding: 5px 6px 5px 13px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.level-badge .tile {
+  position: static;
+  width: 34px;
+  border-radius: 9px;
+  animation: none;
+}
+
+.level-badge .tile-diamond i {
+  width: 13px;
+}
+
+.hint-stage {
+  flex: 1;
+  min-height: 0;
+  width: 67%;
+  margin-top: 44px;
+  overflow-y: auto;
+}
+
+.hint-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px 52px;
+}
+
+.hint.is-new {
+  animation: hint-in 450ms both;
+}
+
+.hint-listeners {
+  grid-column: 1 / -1;
+}
+
+.hint span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.hint strong {
+  display: block;
+  font-size: clamp(17px, 2vw, 26px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.hint-listeners strong {
+  font-size: clamp(44px, 5.5vw, 76px);
+  font-weight: 900;
+  letter-spacing: -0.065em;
+}
+
+@keyframes hint-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+.letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 30px;
+  animation: hint-in 450ms both;
+}
+
+.letters .slot {
+  display: grid;
+  width: 30px;
+  height: 38px;
+  place-items: center;
+  border-bottom: 2px solid var(--line);
+  font-size: 20px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.letters .slot.shown {
+  border-color: var(--text);
+}
+
+.letters .mark {
+  align-self: flex-end;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.letters .gap {
+  width: 16px;
+}
+
+.guess-form {
+  position: relative;
+  z-index: 8;
+  margin-top: 24px;
+}
+
+.tried {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  min-height: 14px;
+  margin-bottom: 10px;
+  list-style: none;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.tried .wrong {
+  text-decoration: line-through;
+}
+
+.tried .skip {
+  opacity: 0.5;
+}
+
+.input-row {
+  display: flex;
+  gap: 12px;
+}
+
+.ac {
+  position: relative;
+  flex: 1;
+}
+
+.ac input {
+  width: 100%;
+  height: 54px;
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.ac input::placeholder {
+  color: var(--muted);
+}
+
+/* the input sits at the bottom, so suggestions open upwards */
+.suggestions {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 6px);
+  left: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg);
+  list-style: none;
+}
+
+.suggestions li {
+  padding: 11px 18px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.suggestions li:hover,
+.suggestions li[aria-selected="true"] {
+  background: var(--text);
+  color: var(--bg);
+}
+
+.guess-button {
+  width: 110px;
+  border-radius: var(--radius-pill);
+  background: var(--text);
+  color: var(--bg);
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.guess-form .skip {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+/* ---------- result ---------- */
+
+.result-screen {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  height: 100%;
+  padding: 88px 70px 116px;
+}
+
+/* grooves are stacked inset rings (box-shadow), not a gradient */
+.record {
+  position: relative;
+  width: min(300px, 28vw);
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  box-shadow:
+    inset 0 0 0 14px var(--bg),
+    inset 0 0 0 15px var(--line),
+    inset 0 0 0 26px var(--bg),
+    inset 0 0 0 27px var(--line),
+    inset 0 0 0 38px var(--bg),
+    inset 0 0 0 39px var(--line),
+    inset 0 0 0 50px var(--bg),
+    inset 0 0 0 51px var(--line),
+    inset 0 0 0 62px var(--bg),
+    inset 0 0 0 63px var(--line);
+  animation: spin 18s linear infinite;
+}
+
+.record::before,
+.record::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  content: "";
+  transform: translate(-50%, -50%);
+}
+
+.record::before {
+  width: 34%;
+  aspect-ratio: 1;
+  background: var(--text);
+}
+
+.record::after {
+  width: 8px;
+  aspect-ratio: 1;
+  background: var(--bg);
+}
+
+/* a small notch so the spin is visible */
+.record span {
+  position: absolute;
+  top: 36%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--bg);
+  z-index: 1;
+}
+
+@keyframes spin {
+  to {
+    rotate: 360deg;
+  }
+}
+
+.result-copy h2 {
+  margin: 8px 0 24px;
+  font-size: clamp(56px, 9vw, 130px);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.07em;
+  overflow-wrap: anywhere;
+}
+
+.share-bar {
+  display: flex;
+  gap: 6px;
+}
+
+.share-bar i {
+  width: 42px;
+  height: 12px;
+  border: 1px solid var(--line);
+}
+
+.share-bar .correct {
+  border-color: var(--text);
+  background: var(--text);
+}
+
+.share-bar .wrong {
+  border-color: var(--muted);
+  background: var(--muted);
+}
+
+.share-bar .skip {
+  background: var(--line);
+}
+
+.stats {
+  display: flex;
+  gap: 46px;
+  margin-top: 30px;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats strong {
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 27px;
+}
+
+.stats div:last-child strong {
+  font-size: 12px;
+  line-height: 27px;
+  white-space: nowrap;
+}
+
+.stats span {
+  color: var(--muted);
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.result-footer {
+  position: absolute;
+  right: 70px;
+  bottom: 34px;
+  left: 70px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.result-footer .primary-action {
+  width: min(420px, 45%);
+}
+
+.countdown {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 760px) {
+  .board-game .covers .tile { opacity: 0; }
+
+  .play-screen {
+    padding: 82px 28px 30px;
+  }
+
+  .hint-stage {
+    width: 100%;
+    margin-top: 32px;
+  }
+
+  .hint-list {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+
+  .hint-listeners strong {
+    font-size: 45px;
+  }
+
+  .progress i {
+    width: 26px;
+  }
+
+  .guess-button {
+    width: 84px;
+  }
+
+  .result-screen {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 28px 150px;
+  }
+
+  .record {
+    width: 160px;
+    margin-bottom: 40px;
+  }
+
+  .result-copy {
+    width: 100%;
+  }
+
+  .result-copy h2 {
+    font-size: 64px;
+  }
+
+  .result-footer {
+    right: 28px;
+    bottom: 30px;
+    left: 28px;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .result-footer .primary-action {
+    width: 100%;
+  }
+
+  .countdown {
+    margin-left: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .record,
+  .hint.is-new,
+  .letters {
+    animation: none;
   }
 }
