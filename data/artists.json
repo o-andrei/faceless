@@ -1,34 +1,1838 @@
 [
-  { "id": "billie-eilish", "name": "Billie Eilish", "level": "radio", "monthlyListeners": 95000000, "listenersVerified": false, "genres": ["pop", "alt pop"], "country": "United States", "similar": ["Lorde", "Olivia Rodrigo", "Lana Del Rey"] },
-  { "id": "dua-lipa", "name": "Dua Lipa", "level": "radio", "monthlyListeners": 75000000, "listenersVerified": false, "genres": ["pop", "dance pop"], "country": "United Kingdom", "similar": ["Ariana Grande", "Rita Ora", "Ava Max"] },
-  { "id": "kendrick-lamar", "name": "Kendrick Lamar", "level": "radio", "monthlyListeners": 75000000, "listenersVerified": false, "genres": ["hip hop", "west coast rap"], "country": "United States", "similar": ["J. Cole", "SZA", "Baby Keem"] },
-  { "id": "lana-del-rey", "name": "Lana Del Rey", "level": "radio", "monthlyListeners": 55000000, "listenersVerified": false, "genres": ["dream pop", "baroque pop"], "country": "United States", "similar": ["Mazzy Star", "Weyes Blood", "Cigarettes After Sex"] },
-  { "id": "arctic-monkeys", "name": "Arctic Monkeys", "level": "radio", "monthlyListeners": 45000000, "listenersVerified": false, "genres": ["indie rock", "garage rock"], "country": "United Kingdom", "similar": ["The Strokes", "The Last Shadow Puppets", "Franz Ferdinand"] },
-  { "id": "radiohead", "name": "Radiohead", "level": "radio", "monthlyListeners": 35000000, "listenersVerified": false, "genres": ["alternative rock", "art rock"], "country": "United Kingdom", "similar": ["Portishead", "The Smile", "Massive Attack"] },
-  { "id": "daft-punk", "name": "Daft Punk", "level": "radio", "monthlyListeners": 35000000, "listenersVerified": false, "genres": ["french house", "electronic"], "country": "France", "similar": ["Justice", "Cassius", "Air"] },
-  { "id": "gorillaz", "name": "Gorillaz", "level": "radio", "monthlyListeners": 30000000, "listenersVerified": false, "genres": ["alternative", "trip hop"], "country": "United Kingdom", "similar": ["Blur", "MF DOOM", "De La Soul"] },
-  { "id": "frank-ocean", "name": "Frank Ocean", "level": "radio", "monthlyListeners": 30000000, "listenersVerified": false, "genres": ["r&b", "alternative r&b"], "country": "United States", "similar": ["Steve Lacy", "Daniel Caesar", "Tyler, The Creator"] },
-  { "id": "tame-impala", "name": "Tame Impala", "level": "radio", "monthlyListeners": 30000000, "listenersVerified": false, "genres": ["psychedelic pop", "neo-psychedelia"], "country": "Australia", "similar": ["MGMT", "Pond", "Unknown Mortal Orchestra"] },
-
-  { "id": "fontaines-dc", "name": "Fontaines D.C.", "level": "deep cut", "monthlyListeners": 5000000, "listenersVerified": false, "genres": ["post-punk", "indie rock"], "country": "Ireland", "similar": ["IDLES", "Shame", "The Murder Capital"] },
-  { "id": "caroline-polachek", "name": "Caroline Polachek", "level": "deep cut", "monthlyListeners": 4000000, "listenersVerified": false, "genres": ["art pop", "alt pop"], "country": "United States", "similar": ["Weyes Blood", "Charli xcx", "Grimes"] },
-  { "id": "japanese-breakfast", "name": "Japanese Breakfast", "level": "deep cut", "monthlyListeners": 3500000, "listenersVerified": false, "genres": ["indie pop", "dream pop"], "country": "United States", "similar": ["Mitski", "Snail Mail", "Soccer Mommy"] },
-  { "id": "big-thief", "name": "Big Thief", "level": "deep cut", "monthlyListeners": 3000000, "listenersVerified": false, "genres": ["indie folk", "indie rock"], "country": "United States", "similar": ["Adrianne Lenker", "Hand Habits", "Florist"] },
-  { "id": "little-simz", "name": "Little Simz", "level": "deep cut", "monthlyListeners": 3000000, "listenersVerified": false, "genres": ["uk hip hop", "rap"], "country": "United Kingdom", "similar": ["Sault", "Kano", "Loyle Carner"] },
-  { "id": "alvvays", "name": "Alvvays", "level": "deep cut", "monthlyListeners": 3000000, "listenersVerified": false, "genres": ["indie pop", "jangle pop"], "country": "Canada", "similar": ["Beach Fossils", "Snail Mail", "Japanese Breakfast"] },
-  { "id": "arca", "name": "Arca", "level": "deep cut", "monthlyListeners": 1500000, "listenersVerified": false, "genres": ["experimental", "electronic"], "country": "Venezuela", "similar": ["Björk", "SOPHIE", "Oneohtrix Point Never"] },
-  { "id": "floating-points", "name": "Floating Points", "level": "deep cut", "monthlyListeners": 1200000, "listenersVerified": false, "genres": ["electronic", "jazz"], "country": "United Kingdom", "similar": ["Four Tet", "Caribou", "Pharoah Sanders"] },
-  { "id": "kae-tempest", "name": "Kae Tempest", "level": "deep cut", "monthlyListeners": 1000000, "listenersVerified": false, "genres": ["spoken word", "uk hip hop"], "country": "United Kingdom", "similar": ["Sleaford Mods", "Loyle Carner", "Little Simz"] },
-  { "id": "black-country-new-road", "name": "Black Country, New Road", "level": "deep cut", "monthlyListeners": 800000, "listenersVerified": false, "genres": ["post-rock", "art rock"], "country": "United Kingdom", "similar": ["black midi", "Squid", "caroline"] },
-
-  { "id": "tirzah", "name": "Tirzah", "level": "underground", "monthlyListeners": 400000, "listenersVerified": false, "genres": ["experimental r&b", "art pop"], "country": "United Kingdom", "similar": ["Mica Levi", "Coby Sey", "Klein"] },
-  { "id": "duval-timothy", "name": "Duval Timothy", "level": "underground", "monthlyListeners": 250000, "listenersVerified": false, "genres": ["modern classical", "ambient"], "country": "United Kingdom", "similar": ["Rosie Lowe", "Carlos Niño", "Nala Sinephro"] },
-  { "id": "kara-jackson", "name": "Kara Jackson", "level": "underground", "monthlyListeners": 200000, "listenersVerified": false, "genres": ["folk", "singer-songwriter"], "country": "United States", "similar": ["Sen Morimoto", "Jessica Pratt", "Adrianne Lenker"] },
-  { "id": "nala-sinephro", "name": "Nala Sinephro", "level": "underground", "monthlyListeners": 150000, "listenersVerified": false, "genres": ["spiritual jazz", "ambient"], "country": "Belgium", "similar": ["Alice Coltrane", "Shabaka", "Duval Timothy"] },
-  { "id": "caroline", "name": "caroline", "level": "underground", "monthlyListeners": 150000, "listenersVerified": false, "genres": ["post-rock", "folk"], "country": "United Kingdom", "similar": ["Still House Plants", "Black Country, New Road", "Bark Psychosis"] },
-  { "id": "loraine-james", "name": "Loraine James", "level": "underground", "monthlyListeners": 70000, "listenersVerified": false, "genres": ["idm", "electronic"], "country": "United Kingdom", "similar": ["Klein", "Aphex Twin", "Actress"] },
-  { "id": "klein", "name": "Klein", "level": "underground", "monthlyListeners": 60000, "listenersVerified": false, "genres": ["experimental", "sound collage"], "country": "United Kingdom", "similar": ["Coby Sey", "Tirzah", "Loraine James"] },
-  { "id": "still-house-plants", "name": "Still House Plants", "level": "underground", "monthlyListeners": 60000, "listenersVerified": false, "genres": ["experimental rock", "post-rock"], "country": "United Kingdom", "similar": ["caroline", "Bark Psychosis", "Sonic Youth"] },
-  { "id": "moin", "name": "Moin", "level": "underground", "monthlyListeners": 50000, "listenersVerified": false, "genres": ["post-punk", "experimental"], "country": "United Kingdom", "similar": ["Raime", "Slint", "Still House Plants"] },
-  { "id": "coby-sey", "name": "Coby Sey", "level": "underground", "monthlyListeners": 40000, "listenersVerified": false, "genres": ["experimental", "spoken word"], "country": "United Kingdom", "similar": ["Klein", "Tirzah", "Mica Levi"] }
+  {
+    "id": "taylor-swift",
+    "name": "Taylor Swift",
+    "genre": "pop",
+    "level": "radio",
+    "monthlyListeners": 90000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Olivia Rodrigo",
+      "Sabrina Carpenter",
+      "Gracie Abrams"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Taylor_Swift",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/500px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png"
+  },
+  {
+    "id": "dua-lipa",
+    "name": "Dua Lipa",
+    "genre": "pop",
+    "level": "radio",
+    "monthlyListeners": 75000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Ariana Grande",
+      "Rita Ora",
+      "Doja Cat"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Dua_Lipa",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Dua_Lipa-69798_%28cropped%29.jpg/500px-Dua_Lipa-69798_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg"
+  },
+  {
+    "id": "billie-eilish",
+    "name": "Billie Eilish",
+    "genre": "pop",
+    "level": "radio",
+    "monthlyListeners": 95000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Lorde",
+      "Olivia Rodrigo",
+      "Lana Del Rey"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg/500px-BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg"
+  },
+  {
+    "id": "sabrina-carpenter",
+    "name": "Sabrina Carpenter",
+    "genre": "pop",
+    "level": "radio",
+    "monthlyListeners": 60000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Olivia Rodrigo",
+      "Chappell Roan",
+      "Tate McRae"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Sabrina_Carpenter",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sabrina_Carpenter_-_O2_Arena_2025_-_086_%28cropped_2%29.jpg/500px-Sabrina_Carpenter_-_O2_Arena_2025_-_086_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Sabrina_Carpenter_-_O2_Arena_2025_-_086_(cropped_2).jpg"
+  },
+  {
+    "id": "lady-gaga",
+    "name": "Lady Gaga",
+    "genre": "pop",
+    "level": "radio",
+    "monthlyListeners": 70000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Bruno Mars",
+      "Katy Perry",
+      "Rihanna"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Lady_Gaga",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg/500px-Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_Joe_Biden's_inauguration_(cropped_5).jpg"
+  },
+  {
+    "id": "harry-styles",
+    "name": "Harry Styles",
+    "genre": "pop",
+    "level": "radio",
+    "monthlyListeners": 55000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "One Direction",
+      "Niall Horan",
+      "Louis Tomlinson"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Harry_Styles",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg/500px-HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:HarryStylesWembley170623_(65_of_93)_(52982678051)_(cropped_2).jpg"
+  },
+  {
+    "id": "carly-rae-jepsen",
+    "name": "Carly Rae Jepsen",
+    "genre": "pop",
+    "level": "deep cut",
+    "monthlyListeners": 6000000,
+    "listenersVerified": false,
+    "country": "Canada",
+    "similar": [
+      "Robyn",
+      "MUNA",
+      "Charli xcx"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Carly_Rae_Jepsen",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Carly_Rae_Jepsen_Primavera19_-146_%2848986111926%29_%28cropped%29.jpg/500px-Carly_Rae_Jepsen_Primavera19_-146_%2848986111926%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Carly_Rae_Jepsen_Primavera19_-146_(48986111926)_(cropped).jpg"
+  },
+  {
+    "id": "caroline-polachek",
+    "name": "Caroline Polachek",
+    "genre": "pop",
+    "level": "deep cut",
+    "monthlyListeners": 4000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Weyes Blood",
+      "Charli xcx",
+      "Grimes"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Caroline_Polachek",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Caroline_Polachek_at_The_Warfield_2023.jpg/500px-Caroline_Polachek_at_The_Warfield_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Caroline_Polachek_at_The_Warfield_2023.jpg"
+  },
+  {
+    "id": "muna",
+    "name": "MUNA",
+    "genre": "pop",
+    "level": "deep cut",
+    "monthlyListeners": 2000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Phoebe Bridgers",
+      "King Princess",
+      "boygenius"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Muna_(band)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/MUNA_band_members_%28Katie_Gavin%2C_Josette_Maskin_and_Naomi_McPherson%29%2C_at_a_q%26a_and_album_playback-_Rough_Trade_East.jpg/500px-MUNA_band_members_%28Katie_Gavin%2C_Josette_Maskin_and_Naomi_McPherson%29%2C_at_a_q%26a_and_album_playback-_Rough_Trade_East.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:MUNA_band_members_(Katie_Gavin%2C_Josette_Maskin_and_Naomi_McPherson)%2C_at_a_q%26a_and_album_playback-_Rough_Trade_East.jpg"
+  },
+  {
+    "id": "king-princess",
+    "name": "King Princess",
+    "genre": "pop",
+    "level": "deep cut",
+    "monthlyListeners": 4000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "MUNA",
+      "girl in red",
+      "Clairo"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/King_Princess",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/KingPrincess-byPhilipRomano.jpg/500px-KingPrincess-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:KingPrincess-byPhilipRomano.jpg"
+  },
+  {
+    "id": "robyn",
+    "name": "Robyn",
+    "genre": "pop",
+    "level": "deep cut",
+    "monthlyListeners": 5000000,
+    "listenersVerified": false,
+    "country": "Sweden",
+    "similar": [
+      "Carly Rae Jepsen",
+      "Lykke Li",
+      "The Knife"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Robyn",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Robyn_face.jpg/500px-Robyn_face.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Robyn_face.jpg"
+  },
+  {
+    "id": "shygirl",
+    "name": "Shygirl",
+    "genre": "pop",
+    "level": "deep cut",
+    "monthlyListeners": 1000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "PinkPantheress",
+      "Charli xcx",
+      "Arca"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Shygirl",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CharliXCXBirm291124_%281_of_145%29_%2854178849477%29_%28cropped%29.jpg/500px-CharliXCXBirm291124_%281_of_145%29_%2854178849477%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:CharliXCXBirm291124_(1_of_145)_(54178849477)_(cropped).jpg"
+  },
+  {
+    "id": "hannah-diamond",
+    "name": "Hannah Diamond",
+    "genre": "pop",
+    "level": "underground",
+    "monthlyListeners": 100000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "A. G. Cook",
+      "Danny L Harle",
+      "SOPHIE"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Hannah_Diamond",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Hannah_Diamond_%40_Moroccan_Lounge_10_18_2023_%2853423859875%29_%28cropped%29.jpg/500px-Hannah_Diamond_%40_Moroccan_Lounge_10_18_2023_%2853423859875%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Hannah_Diamond_%40_Moroccan_Lounge_10_18_2023_(53423859875)_(cropped).jpg"
+  },
+  {
+    "id": "dorian-electra",
+    "name": "Dorian Electra",
+    "genre": "pop",
+    "level": "underground",
+    "monthlyListeners": 300000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Rebecca Black",
+      "100 gecs",
+      "Slayyyter"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Dorian_Electra",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dorian_Electra_on_Thrift_Haul.png/500px-Dorian_Electra_on_Thrift_Haul.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Dorian_Electra_on_Thrift_Haul.png"
+  },
+  {
+    "id": "kate-nv",
+    "name": "Kate NV",
+    "genre": "pop",
+    "level": "underground",
+    "monthlyListeners": 100000,
+    "listenersVerified": false,
+    "country": "Russia",
+    "similar": [
+      "Ichiko Aoki",
+      "Haruomi Hosono",
+      "Hiroshi Yoshimura"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Kate_NV",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Kate_NV_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Kate_NV_2016.jpg"
+  },
+  {
+    "id": "okay-kaya",
+    "name": "Okay Kaya",
+    "genre": "pop",
+    "level": "underground",
+    "monthlyListeners": 300000,
+    "listenersVerified": false,
+    "country": "Norway",
+    "similar": [
+      "Jessica Pratt",
+      "Weyes Blood",
+      "Tirzah"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Okay_Kaya",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/OkayKayaCFactory121122_%2823_of_28%29_%2852496443576%29_%28cropped%29.jpg/500px-OkayKayaCFactory121122_%2823_of_28%29_%2852496443576%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:OkayKayaCFactory121122_(23_of_28)_(52496443576)_(cropped).jpg"
+  },
+  {
+    "id": "hatchie",
+    "name": "Hatchie",
+    "genre": "pop",
+    "level": "underground",
+    "monthlyListeners": 400000,
+    "listenersVerified": false,
+    "country": "Australia",
+    "similar": [
+      "Alvvays",
+      "Beach House",
+      "Men I Trust"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Hatchie",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hatchie_09_22_2018_-7_%2843958604465%29.jpg/500px-Hatchie_09_22_2018_-7_%2843958604465%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Hatchie_09_22_2018_-7_(43958604465).jpg"
+  },
+  {
+    "id": "tirzah",
+    "name": "Tirzah",
+    "genre": "pop",
+    "level": "underground",
+    "monthlyListeners": 400000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Mica Levi",
+      "Coby Sey",
+      "Klein"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Tirzah_(musician)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Crossing_Europe_2014_-_Nightline_-1_Tirzah_%26_Micachu_%28GB%29_live%2C_DJs_NoisyBoy_%28AT%29_a.k.a._Selecta_Ufuk_%2813996318366%29.jpg/500px-Crossing_Europe_2014_-_Nightline_-1_Tirzah_%26_Micachu_%28GB%29_live%2C_DJs_NoisyBoy_%28AT%29_a.k.a._Selecta_Ufuk_%2813996318366%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Crossing_Europe_2014_-_Nightline_-1_Tirzah_%26_Micachu_(GB)_live%2C_DJs_NoisyBoy_(AT)_a.k.a._Selecta_Ufuk_(13996318366).jpg"
+  },
+  {
+    "id": "kendrick-lamar",
+    "name": "Kendrick Lamar",
+    "genre": "hip hop",
+    "level": "radio",
+    "monthlyListeners": 75000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "J. Cole",
+      "SZA",
+      "Baby Keem"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Kendrick_Lamar",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg/500px-KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-144_(cropped)_desaturated.jpg"
+  },
+  {
+    "id": "drake",
+    "name": "Drake",
+    "genre": "hip hop",
+    "level": "radio",
+    "monthlyListeners": 80000000,
+    "listenersVerified": false,
+    "country": "Canada",
+    "similar": [
+      "Future",
+      "21 Savage",
+      "PARTYNEXTDOOR"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Drake_(musician)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/500px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg"
+  },
+  {
+    "id": "travis-scott",
+    "name": "Travis Scott",
+    "genre": "hip hop",
+    "level": "radio",
+    "monthlyListeners": 60000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Playboi Carti",
+      "Don Toliver",
+      "Future"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Travis_Scott",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/TravisScott-byPhilipRomano_%28cropped%29.jpg/500px-TravisScott-byPhilipRomano_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:TravisScott-byPhilipRomano_(cropped).jpg"
+  },
+  {
+    "id": "tyler-the-creator",
+    "name": "Tyler, The Creator",
+    "genre": "hip hop",
+    "level": "radio",
+    "monthlyListeners": 40000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Frank Ocean",
+      "Earl Sweatshirt",
+      "A$AP Rocky"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Tyler%2C_the_Creator",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tyler_The_Creator_Toronto_2025_%28cropped%29.jpg/500px-Tyler_The_Creator_Toronto_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Tyler_The_Creator_Toronto_2025_(cropped).jpg"
+  },
+  {
+    "id": "j-cole",
+    "name": "J. Cole",
+    "genre": "hip hop",
+    "level": "radio",
+    "monthlyListeners": 40000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Kendrick Lamar",
+      "Drake",
+      "21 Savage"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/J._Cole",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_%28xu6HKf40MX0_-_2m38s%29_%28cropped%29_%28cropped%29.jpg/500px-HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_%28xu6HKf40MX0_-_2m38s%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_(xu6HKf40MX0_-_2m38s)_(cropped)_(cropped).jpg"
+  },
+  {
+    "id": "central-cee",
+    "name": "Central Cee",
+    "genre": "hip hop",
+    "level": "radio",
+    "monthlyListeners": 25000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Dave",
+      "Stormzy",
+      "Headie One"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Central_Cee",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Central_cee-5.jpg/500px-Central_cee-5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Central_cee-5.jpg"
+  },
+  {
+    "id": "little-simz",
+    "name": "Little Simz",
+    "genre": "hip hop",
+    "level": "deep cut",
+    "monthlyListeners": 3000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "SAULT",
+      "Kano",
+      "Loyle Carner"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Little_Simz",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/SimbiAjikawo-TIFF2025-01-Cropped.png/500px-SimbiAjikawo-TIFF2025-01-Cropped.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:SimbiAjikawo-TIFF2025-01-Cropped.png"
+  },
+  {
+    "id": "freddie-gibbs",
+    "name": "Freddie Gibbs",
+    "genre": "hip hop",
+    "level": "deep cut",
+    "monthlyListeners": 4000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Madlib",
+      "The Alchemist",
+      "Benny the Butcher"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Freddie_Gibbs",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Freddie_Gibbs_close-up_from_Well_Being_Trust.png/500px-Freddie_Gibbs_close-up_from_Well_Being_Trust.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Freddie_Gibbs_close-up_from_Well_Being_Trust.png"
+  },
+  {
+    "id": "danny-brown",
+    "name": "Danny Brown",
+    "genre": "hip hop",
+    "level": "deep cut",
+    "monthlyListeners": 2000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "JPEGMAFIA",
+      "Earl Sweatshirt",
+      "Vince Staples"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Danny_Brown",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Danny_Brown_%282022%29_%28cropped%29.jpg/500px-Danny_Brown_%282022%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Danny_Brown_(2022)_(cropped).jpg"
+  },
+  {
+    "id": "jpegmafia",
+    "name": "JPEGMAFIA",
+    "genre": "hip hop",
+    "level": "deep cut",
+    "monthlyListeners": 3000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Danny Brown",
+      "Death Grips",
+      "Injury Reserve"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/JPEGMafia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/JPEGMafia_202I_%28cropped%3B_portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:JPEGMafia_202I_(cropped%3B_portrait).jpg"
+  },
+  {
+    "id": "earl-sweatshirt",
+    "name": "Earl Sweatshirt",
+    "genre": "hip hop",
+    "level": "deep cut",
+    "monthlyListeners": 4000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "MIKE",
+      "Tyler, The Creator",
+      "Navy Blue"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Earl_Sweatshirt",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Earl_Sweatshirt_Day_N_Night_Festival.png/500px-Earl_Sweatshirt_Day_N_Night_Festival.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Earl_Sweatshirt_Day_N_Night_Festival.png"
+  },
+  {
+    "id": "loyle-carner",
+    "name": "Loyle Carner",
+    "genre": "hip hop",
+    "level": "deep cut",
+    "monthlyListeners": 3000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Little Simz",
+      "Tom Misch",
+      "Jordan Rakei"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Loyle_Carner",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Loyle_Carner_-_Superbloom-Festival_2024_-_DSC1932.jpg/500px-Loyle_Carner_-_Superbloom-Festival_2024_-_DSC1932.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Loyle_Carner_-_Superbloom-Festival_2024_-_DSC1932.jpg"
+  },
+  {
+    "id": "billy-woods",
+    "name": "billy woods",
+    "genre": "hip hop",
+    "level": "underground",
+    "monthlyListeners": 200000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Armand Hammer",
+      "ELUCID",
+      "Navy Blue"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Billy_Woods",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Billy_Woods_sig.svg/500px-Billy_Woods_sig.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Billy_Woods_sig.svg"
+  },
+  {
+    "id": "armand-hammer",
+    "name": "Armand Hammer",
+    "genre": "hip hop",
+    "level": "underground",
+    "monthlyListeners": 150000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "billy woods",
+      "ELUCID",
+      "The Alchemist"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Armand_Hammer_(group)",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "navy-blue",
+    "name": "Navy Blue",
+    "genre": "hip hop",
+    "level": "underground",
+    "monthlyListeners": 300000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "MIKE",
+      "Earl Sweatshirt",
+      "Pink Siifu"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Sage_Elsesser",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Navy_Blue_performing_12.7.21.png/500px-Navy_Blue_performing_12.7.21.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Navy_Blue_performing_12.7.21.png"
+  },
+  {
+    "id": "pink-siifu",
+    "name": "Pink Siifu",
+    "genre": "hip hop",
+    "level": "underground",
+    "monthlyListeners": 200000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Liv.e",
+      "Navy Blue",
+      "MIKE"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Pink_Siifu",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "mavi",
+    "name": "MAVI",
+    "genre": "hip hop",
+    "level": "underground",
+    "monthlyListeners": 300000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Pink Siifu",
+      "MIKE",
+      "Navy Blue"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Mavi_(rapper)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/MAVI_Pitchfork_Interview_Profile.jpg/500px-MAVI_Pitchfork_Interview_Profile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:MAVI_Pitchfork_Interview_Profile.jpg"
+  },
+  {
+    "id": "ka",
+    "name": "Ka",
+    "genre": "hip hop",
+    "level": "underground",
+    "monthlyListeners": 150000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Roc Marciano",
+      "billy woods",
+      "Armand Hammer"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Ka_(rapper)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ka_sig.svg/500px-Ka_sig.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Ka_sig.svg"
+  },
+  {
+    "id": "the-weeknd",
+    "name": "The Weeknd",
+    "genre": "r&b",
+    "level": "radio",
+    "monthlyListeners": 100000000,
+    "listenersVerified": false,
+    "country": "Canada",
+    "similar": [
+      "Drake",
+      "Doja Cat",
+      "Post Malone"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/The_Weeknd",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/The_Weeknd_Portrait_by_Brian_Ziff.jpg/500px-The_Weeknd_Portrait_by_Brian_Ziff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg"
+  },
+  {
+    "id": "sza",
+    "name": "SZA",
+    "genre": "r&b",
+    "level": "radio",
+    "monthlyListeners": 60000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Summer Walker",
+      "Jhené Aiko",
+      "Kendrick Lamar"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/SZA",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg/500px-KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-19_-_54683179509_(cropped)_(cropped).jpg"
+  },
+  {
+    "id": "frank-ocean",
+    "name": "Frank Ocean",
+    "genre": "r&b",
+    "level": "radio",
+    "monthlyListeners": 30000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Steve Lacy",
+      "Daniel Caesar",
+      "Tyler, The Creator"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Frank_Ocean",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Ocean_2022_Blonded.jpg/500px-Frank_Ocean_2022_Blonded.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Frank_Ocean_2022_Blonded.jpg"
+  },
+  {
+    "id": "daniel-caesar",
+    "name": "Daniel Caesar",
+    "genre": "r&b",
+    "level": "radio",
+    "monthlyListeners": 25000000,
+    "listenersVerified": false,
+    "country": "Canada",
+    "similar": [
+      "Giveon",
+      "Frank Ocean",
+      "Lucky Daye"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Daniel_Caesar",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Daniel_Caesar_-_Coachella_2018.jpg/500px-Daniel_Caesar_-_Coachella_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Daniel_Caesar_-_Coachella_2018.jpg"
+  },
+  {
+    "id": "steve-lacy",
+    "name": "Steve Lacy",
+    "genre": "r&b",
+    "level": "radio",
+    "monthlyListeners": 20000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "The Internet",
+      "Frank Ocean",
+      "Dijon"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Steve_Lacy",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Steve_Lacy_%40_Rialto_Theatre.jpg/500px-Steve_Lacy_%40_Rialto_Theatre.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Steve_Lacy_%40_Rialto_Theatre.jpg"
+  },
+  {
+    "id": "brent-faiyaz",
+    "name": "Brent Faiyaz",
+    "genre": "r&b",
+    "level": "radio",
+    "monthlyListeners": 20000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Daniel Caesar",
+      "PARTYNEXTDOOR",
+      "Giveon"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Brent_Faiyaz",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Brent_Faiyaz_Live.jpg/500px-Brent_Faiyaz_Live.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Brent_Faiyaz_Live.jpg"
+  },
+  {
+    "id": "sampha",
+    "name": "Sampha",
+    "genre": "r&b",
+    "level": "deep cut",
+    "monthlyListeners": 3000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "SBTRKT",
+      "Jessie Ware",
+      "Moses Sumney"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Sampha",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sampha_VEGA_%28cropped%29.jpg/500px-Sampha_VEGA_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Sampha_VEGA_(cropped).jpg"
+  },
+  {
+    "id": "cleo-sol",
+    "name": "Cleo Sol",
+    "genre": "r&b",
+    "level": "deep cut",
+    "monthlyListeners": 2000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "SAULT",
+      "Little Simz",
+      "Jorja Smith"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Cleo_Sol",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "kelela",
+    "name": "Kelela",
+    "genre": "r&b",
+    "level": "deep cut",
+    "monthlyListeners": 1000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Arca",
+      "Kelsey Lu",
+      "Yves Tumor"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Kelela",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kelela_Piknik_i_Parken_2018_%28205003%29.jpg/500px-Kelela_Piknik_i_Parken_2018_%28205003%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Kelela_Piknik_i_Parken_2018_(205003).jpg"
+  },
+  {
+    "id": "moses-sumney",
+    "name": "Moses Sumney",
+    "genre": "r&b",
+    "level": "deep cut",
+    "monthlyListeners": 1000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Sampha",
+      "serpentwithfeet",
+      "Bon Iver"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Moses_Sumney",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Moses_Sumney%2C_SummerStage_2014_%28cropped%29.jpg/500px-Moses_Sumney%2C_SummerStage_2014_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Moses_Sumney%2C_SummerStage_2014_(cropped).jpg"
+  },
+  {
+    "id": "sault",
+    "name": "SAULT",
+    "genre": "r&b",
+    "level": "deep cut",
+    "monthlyListeners": 3000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Cleo Sol",
+      "Little Simz",
+      "Michael Kiwanuka"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Sault_(band)",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "solange",
+    "name": "Solange",
+    "genre": "r&b",
+    "level": "deep cut",
+    "monthlyListeners": 5000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Blood Orange",
+      "Kelela",
+      "Erykah Badu"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Solange_Knowles",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_%28cropped%29.jpg/500px-Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_(cropped).jpg"
+  },
+  {
+    "id": "nourished-by-time",
+    "name": "Nourished by Time",
+    "genre": "r&b",
+    "level": "underground",
+    "monthlyListeners": 300000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Dijon",
+      "Mk.gee",
+      "Blood Orange"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Nourished_by_Time",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Nourished_by_Time_at_Irving_Plaza_2025_06.jpg/500px-Nourished_by_Time_at_Irving_Plaza_2025_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Nourished_by_Time_at_Irving_Plaza_2025_06.jpg"
+  },
+  {
+    "id": "mereba",
+    "name": "Mereba",
+    "genre": "r&b",
+    "level": "underground",
+    "monthlyListeners": 200000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Liv.e",
+      "Ari Lennox",
+      "Noname"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Mereba",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "liv-e",
+    "name": "Liv.e",
+    "genre": "r&b",
+    "level": "underground",
+    "monthlyListeners": 400000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Pink Siifu",
+      "Mereba",
+      "Solange"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Liv.e",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "contour",
+    "name": "Contour",
+    "genre": "r&b",
+    "level": "underground",
+    "monthlyListeners": 100000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Liv.e",
+      "Pink Siifu",
+      "Navy Blue"
+    ],
+    "wiki": null,
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "joyce-wrice",
+    "name": "Joyce Wrice",
+    "genre": "r&b",
+    "level": "underground",
+    "monthlyListeners": 400000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Lucky Daye",
+      "Mereba",
+      "Ari Lennox"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Joyce_Wrice",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Joyce_Wrice_at_Sol_Blume_2022_-_01_%28cropped%29.jpg/500px-Joyce_Wrice_at_Sol_Blume_2022_-_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Joyce_Wrice_at_Sol_Blume_2022_-_01_(cropped).jpg"
+  },
+  {
+    "id": "duendita",
+    "name": "Duendita",
+    "genre": "r&b",
+    "level": "underground",
+    "monthlyListeners": 100000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Liv.e",
+      "Mereba",
+      "Moses Sumney"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Duendita",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "arctic-monkeys",
+    "name": "Arctic Monkeys",
+    "genre": "indie",
+    "level": "radio",
+    "monthlyListeners": 45000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "The Strokes",
+      "The Last Shadow Puppets",
+      "Franz Ferdinand"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Arctic_Monkeys",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Arctic_Monkeys_-_Orange_Stage_-_Roskilde_Festival_2014.jpg/500px-Arctic_Monkeys_-_Orange_Stage_-_Roskilde_Festival_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Arctic_Monkeys_-_Orange_Stage_-_Roskilde_Festival_2014.jpg"
+  },
+  {
+    "id": "tame-impala",
+    "name": "Tame Impala",
+    "genre": "indie",
+    "level": "radio",
+    "monthlyListeners": 30000000,
+    "listenersVerified": false,
+    "country": "Australia",
+    "similar": [
+      "MGMT",
+      "Pond",
+      "Unknown Mortal Orchestra"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Tame_Impala",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg/500px-Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg"
+  },
+  {
+    "id": "lana-del-rey",
+    "name": "Lana Del Rey",
+    "genre": "indie",
+    "level": "radio",
+    "monthlyListeners": 55000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Mazzy Star",
+      "Weyes Blood",
+      "Cigarettes After Sex"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Lana_Del_Rey",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg/500px-LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:LanaDRPrimavera310524_(32_of_147)_(53765476960)_(cropped).jpg"
+  },
+  {
+    "id": "mitski",
+    "name": "Mitski",
+    "genre": "indie",
+    "level": "radio",
+    "monthlyListeners": 30000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Phoebe Bridgers",
+      "Japanese Breakfast",
+      "Big Thief"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Mitski",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/MitskiUnionChap111023_%2813_of_30%29_%2853252051563%29_%28cropped%29_2.jpg/500px-MitskiUnionChap111023_%2813_of_30%29_%2853252051563%29_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:MitskiUnionChap111023_(13_of_30)_(53252051563)_(cropped)_2.jpg"
+  },
+  {
+    "id": "gorillaz",
+    "name": "Gorillaz",
+    "genre": "indie",
+    "level": "radio",
+    "monthlyListeners": 30000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Blur",
+      "MF DOOM",
+      "De La Soul"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Gorillaz",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "glass-animals",
+    "name": "Glass Animals",
+    "genre": "indie",
+    "level": "radio",
+    "monthlyListeners": 25000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "alt-J",
+      "Two Door Cinema Club",
+      "Foals"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Glass_Animals",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Glass_Animals_-_Brooklyn_Mirage_2022_07_%28cropped%29.jpg/500px-Glass_Animals_-_Brooklyn_Mirage_2022_07_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Glass_Animals_-_Brooklyn_Mirage_2022_07_(cropped).jpg"
+  },
+  {
+    "id": "japanese-breakfast",
+    "name": "Japanese Breakfast",
+    "genre": "indie",
+    "level": "deep cut",
+    "monthlyListeners": 3500000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Mitski",
+      "Snail Mail",
+      "Soccer Mommy"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Japanese_Breakfast",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Japanese_Breakfast_%2841743545194%29.jpg/500px-Japanese_Breakfast_%2841743545194%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Japanese_Breakfast_(41743545194).jpg"
+  },
+  {
+    "id": "big-thief",
+    "name": "Big Thief",
+    "genre": "indie",
+    "level": "deep cut",
+    "monthlyListeners": 3000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Adrianne Lenker",
+      "Hand Habits",
+      "Florist"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Big_Thief",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Big_Thief_performing_at_The_National%27s_Homecoming_festival_in_Cincinnati%2C_Ohio_-_April_29%2C_2018.jpg/500px-Big_Thief_performing_at_The_National%27s_Homecoming_festival_in_Cincinnati%2C_Ohio_-_April_29%2C_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Big_Thief_performing_at_The_National's_Homecoming_festival_in_Cincinnati%2C_Ohio_-_April_29%2C_2018.jpg"
+  },
+  {
+    "id": "alvvays",
+    "name": "Alvvays",
+    "genre": "indie",
+    "level": "deep cut",
+    "monthlyListeners": 3000000,
+    "listenersVerified": false,
+    "country": "Canada",
+    "similar": [
+      "Beach Fossils",
+      "Snail Mail",
+      "Japanese Breakfast"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Alvvays",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Alvvays_%2852517795500%29_%28cropped%29.jpg/500px-Alvvays_%2852517795500%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Alvvays_(52517795500)_(cropped).jpg"
+  },
+  {
+    "id": "fontaines-d-c",
+    "name": "Fontaines D.C.",
+    "genre": "indie",
+    "level": "deep cut",
+    "monthlyListeners": 5000000,
+    "listenersVerified": false,
+    "country": "Ireland",
+    "similar": [
+      "IDLES",
+      "Shame",
+      "The Murder Capital"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Fontaines_D.C.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Fontaines_D.C._%2849135254267%29.jpg/500px-Fontaines_D.C._%2849135254267%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Fontaines_D.C._(49135254267).jpg"
+  },
+  {
+    "id": "black-country-new-road",
+    "name": "Black Country, New Road",
+    "genre": "indie",
+    "level": "deep cut",
+    "monthlyListeners": 800000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "black midi",
+      "Squid",
+      "caroline"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Black_Country%2C_New_Road",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Black_Country%2C_New_Road_at_O2_Shepherd%27s_Bush_Empire.png/500px-Black_Country%2C_New_Road_at_O2_Shepherd%27s_Bush_Empire.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Black_Country%2C_New_Road_at_O2_Shepherd's_Bush_Empire.png"
+  },
+  {
+    "id": "snail-mail",
+    "name": "Snail Mail",
+    "genre": "indie",
+    "level": "deep cut",
+    "monthlyListeners": 2000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Soccer Mommy",
+      "Japanese Breakfast",
+      "Alvvays"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Snail_Mail_(musician)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Snail_Mail_Treefort_2022_%28cropped%29.jpg/500px-Snail_Mail_Treefort_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Snail_Mail_Treefort_2022_(cropped).jpg"
+  },
+  {
+    "id": "caroline",
+    "name": "caroline",
+    "genre": "indie",
+    "level": "underground",
+    "monthlyListeners": 150000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Still House Plants",
+      "Black Country, New Road",
+      "Bark Psychosis"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Caroline_(band)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Caroline_%2854556850131%29.jpg/500px-Caroline_%2854556850131%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Caroline_(54556850131).jpg"
+  },
+  {
+    "id": "kara-jackson",
+    "name": "Kara Jackson",
+    "genre": "indie",
+    "level": "underground",
+    "monthlyListeners": 200000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Sen Morimoto",
+      "Jessica Pratt",
+      "Adrianne Lenker"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Kara_Jackson",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "still-house-plants",
+    "name": "Still House Plants",
+    "genre": "indie",
+    "level": "underground",
+    "monthlyListeners": 60000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "caroline",
+      "Bark Psychosis",
+      "Sonic Youth"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Still_House_Plants",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "florist",
+    "name": "Florist",
+    "genre": "indie",
+    "level": "underground",
+    "monthlyListeners": 200000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Big Thief",
+      "Hand Habits",
+      "Adrianne Lenker"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Florist_(band)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Florist_at_drkmttr_Nashville_TN.jpg/500px-Florist_at_drkmttr_Nashville_TN.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Florist_at_drkmttr_Nashville_TN.jpg"
+  },
+  {
+    "id": "hand-habits",
+    "name": "Hand Habits",
+    "genre": "indie",
+    "level": "underground",
+    "monthlyListeners": 150000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Florist",
+      "Big Thief",
+      "Kevin Morby"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Meg_Duffy",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Meg_Duffy%2C_The_Getty%2C_2022.jpg/500px-Meg_Duffy%2C_The_Getty%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Meg_Duffy%2C_The_Getty%2C_2022.jpg"
+  },
+  {
+    "id": "moin",
+    "name": "Moin",
+    "genre": "indie",
+    "level": "underground",
+    "monthlyListeners": 50000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Raime",
+      "Slint",
+      "Still House Plants"
+    ],
+    "wiki": null,
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "daft-punk",
+    "name": "Daft Punk",
+    "genre": "electronic",
+    "level": "radio",
+    "monthlyListeners": 35000000,
+    "listenersVerified": false,
+    "country": "France",
+    "similar": [
+      "Justice",
+      "Cassius",
+      "Air"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Daft_Punk",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Daft_Punk_in_2013_2-_centered.jpg/500px-Daft_Punk_in_2013_2-_centered.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Daft_Punk_in_2013_2-_centered.jpg"
+  },
+  {
+    "id": "calvin-harris",
+    "name": "Calvin Harris",
+    "genre": "electronic",
+    "level": "radio",
+    "monthlyListeners": 60000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "David Guetta",
+      "Avicii",
+      "Martin Garrix"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Calvin_Harris",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Calvin_Harris_-_Press_Image_1.tif/lossy-page1-500px-Calvin_Harris_-_Press_Image_1.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Calvin_Harris_-_Press_Image_1.tif"
+  },
+  {
+    "id": "david-guetta",
+    "name": "David Guetta",
+    "genre": "electronic",
+    "level": "radio",
+    "monthlyListeners": 70000000,
+    "listenersVerified": false,
+    "country": "France",
+    "similar": [
+      "Calvin Harris",
+      "Martin Garrix",
+      "Tiësto"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/David_Guetta",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg/500px-2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy%2C_22_(David_Guetta).jpg"
+  },
+  {
+    "id": "avicii",
+    "name": "Avicii",
+    "genre": "electronic",
+    "level": "radio",
+    "monthlyListeners": 35000000,
+    "listenersVerified": false,
+    "country": "Sweden",
+    "similar": [
+      "Swedish House Mafia",
+      "Kygo",
+      "Martin Garrix"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Avicii",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Avicii_2014_003cr.jpg/500px-Avicii_2014_003cr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Avicii_2014_003cr.jpg"
+  },
+  {
+    "id": "fred-again",
+    "name": "Fred again..",
+    "genre": "electronic",
+    "level": "radio",
+    "monthlyListeners": 15000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Four Tet",
+      "Skrillex",
+      "Jamie xx"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Fred_Again",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/FredAgainCPBowl100825-21_%28cropped%29.jpg/500px-FredAgainCPBowl100825-21_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:FredAgainCPBowl100825-21_(cropped).jpg"
+  },
+  {
+    "id": "swedish-house-mafia",
+    "name": "Swedish House Mafia",
+    "genre": "electronic",
+    "level": "radio",
+    "monthlyListeners": 20000000,
+    "listenersVerified": false,
+    "country": "Sweden",
+    "similar": [
+      "Avicii",
+      "Alesso",
+      "Sebastian Ingrosso"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Swedish_House_Mafia",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Swedish_house_mafia_2.jpg/500px-Swedish_house_mafia_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Swedish_house_mafia_2.jpg"
+  },
+  {
+    "id": "floating-points",
+    "name": "Floating Points",
+    "genre": "electronic",
+    "level": "deep cut",
+    "monthlyListeners": 1200000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Four Tet",
+      "Caribou",
+      "Pharoah Sanders"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Floating_Points",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Floating_Points_at_Coachella_2017_%28cropped%29.jpg/500px-Floating_Points_at_Coachella_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Floating_Points_at_Coachella_2017_(cropped).jpg"
+  },
+  {
+    "id": "arca",
+    "name": "Arca",
+    "genre": "electronic",
+    "level": "deep cut",
+    "monthlyListeners": 1500000,
+    "listenersVerified": false,
+    "country": "Venezuela",
+    "similar": [
+      "Björk",
+      "SOPHIE",
+      "Oneohtrix Point Never"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Arca_(musician)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Arca_Sonar_1.jpg/500px-Arca_Sonar_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Arca_Sonar_1.jpg"
+  },
+  {
+    "id": "four-tet",
+    "name": "Four Tet",
+    "genre": "electronic",
+    "level": "deep cut",
+    "monthlyListeners": 3000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Floating Points",
+      "Caribou",
+      "Burial"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Four_Tet",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Four_Tet_2004-04-04_%28cropped%29.jpg/500px-Four_Tet_2004-04-04_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Four_Tet_2004-04-04_(cropped).jpg"
+  },
+  {
+    "id": "caribou",
+    "name": "Caribou",
+    "genre": "electronic",
+    "level": "deep cut",
+    "monthlyListeners": 3000000,
+    "listenersVerified": false,
+    "country": "Canada",
+    "similar": [
+      "Four Tet",
+      "Jamie xx",
+      "Floating Points"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Dan_Snaith",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Daniel_Victor_Snaith_2005.jpg/500px-Daniel_Victor_Snaith_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Daniel_Victor_Snaith_2005.jpg"
+  },
+  {
+    "id": "jamie-xx",
+    "name": "Jamie xx",
+    "genre": "electronic",
+    "level": "deep cut",
+    "monthlyListeners": 5000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "The xx",
+      "Four Tet",
+      "Fred again.."
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Jamie_xx",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jamie_xx_-_8_June_2016_%28cropped%29.jpg/500px-Jamie_xx_-_8_June_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Jamie_xx_-_8_June_2016_(cropped).jpg"
+  },
+  {
+    "id": "burial",
+    "name": "Burial",
+    "genre": "electronic",
+    "level": "deep cut",
+    "monthlyListeners": 1000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Kode9",
+      "Four Tet",
+      "Actress"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Burial_(musician)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Burial1.svg/500px-Burial1.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Burial1.svg"
+  },
+  {
+    "id": "loraine-james",
+    "name": "Loraine James",
+    "genre": "electronic",
+    "level": "underground",
+    "monthlyListeners": 70000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Klein",
+      "Aphex Twin",
+      "Actress"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Loraine_James",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Loraine_James_making_her_NYC_debut_at_the_Knockdown_Center_on_May_1%2C_2022.jpg/500px-Loraine_James_making_her_NYC_debut_at_the_Knockdown_Center_on_May_1%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Loraine_James_making_her_NYC_debut_at_the_Knockdown_Center_on_May_1%2C_2022.jpg"
+  },
+  {
+    "id": "klein",
+    "name": "Klein",
+    "genre": "electronic",
+    "level": "underground",
+    "monthlyListeners": 60000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Coby Sey",
+      "Tirzah",
+      "Loraine James"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Klein_(musician)",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "actress",
+    "name": "Actress",
+    "genre": "electronic",
+    "level": "underground",
+    "monthlyListeners": 200000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Burial",
+      "Lee Gamble",
+      "Kode9"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Actress_(musician)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Darren_J._Cunningham_performing.jpg/500px-Darren_J._Cunningham_performing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Darren_J._Cunningham_performing.jpg"
+  },
+  {
+    "id": "lee-gamble",
+    "name": "Lee Gamble",
+    "genre": "electronic",
+    "level": "underground",
+    "monthlyListeners": 50000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Actress",
+      "Oneohtrix Point Never",
+      "Lorenzo Senni"
+    ],
+    "wiki": null,
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "ela-minus",
+    "name": "Ela Minus",
+    "genre": "electronic",
+    "level": "underground",
+    "monthlyListeners": 300000,
+    "listenersVerified": false,
+    "country": "Colombia",
+    "similar": [
+      "Kelly Lee Owens",
+      "Jessy Lanza",
+      "Caribou"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Ela_Minus",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Ela_Minus_Mexico.jpg/500px-Ela_Minus_Mexico.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Ela_Minus_Mexico.jpg"
+  },
+  {
+    "id": "coby-sey",
+    "name": "Coby Sey",
+    "genre": "electronic",
+    "level": "underground",
+    "monthlyListeners": 40000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Klein",
+      "Tirzah",
+      "Mica Levi"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Coby_Sey",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "red-hot-chili-peppers",
+    "name": "Red Hot Chili Peppers",
+    "genre": "rock",
+    "level": "radio",
+    "monthlyListeners": 45000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Foo Fighters",
+      "Nirvana",
+      "Pearl Jam"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/RHCP_Live_in_London_26_June_2022.jpg/500px-RHCP_Live_in_London_26_June_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:RHCP_Live_in_London_26_June_2022.jpg"
+  },
+  {
+    "id": "nirvana",
+    "name": "Nirvana",
+    "genre": "rock",
+    "level": "radio",
+    "monthlyListeners": 40000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Pearl Jam",
+      "Soundgarden",
+      "Alice in Chains"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Nirvana_(band)",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Nirvana_around_1992.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Nirvana_around_1992.jpg"
+  },
+  {
+    "id": "linkin-park",
+    "name": "Linkin Park",
+    "genre": "rock",
+    "level": "radio",
+    "monthlyListeners": 50000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Evanescence",
+      "Three Days Grace",
+      "Papa Roach"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Linkin_Park",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III.jpg/500px-Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III.jpg"
+  },
+  {
+    "id": "radiohead",
+    "name": "Radiohead",
+    "genre": "rock",
+    "level": "radio",
+    "monthlyListeners": 35000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Portishead",
+      "The Smile",
+      "Massive Attack"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Radiohead",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/RadioheadO2211125_composite.jpg/500px-RadioheadO2211125_composite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:RadioheadO2211125_composite.jpg"
+  },
+  {
+    "id": "queen",
+    "name": "Queen",
+    "genre": "rock",
+    "level": "radio",
+    "monthlyListeners": 50000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "David Bowie",
+      "The Rolling Stones",
+      "Led Zeppelin"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Queen_(band)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg/500px-Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg"
+  },
+  {
+    "id": "foo-fighters",
+    "name": "Foo Fighters",
+    "genre": "rock",
+    "level": "radio",
+    "monthlyListeners": 30000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Red Hot Chili Peppers",
+      "Queens of the Stone Age",
+      "Nirvana"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Foo_Fighters",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Glasto2023.jpg/500px-Glasto2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Glasto2023.jpg"
+  },
+  {
+    "id": "idles",
+    "name": "IDLES",
+    "genre": "rock",
+    "level": "deep cut",
+    "monthlyListeners": 2000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Fontaines D.C.",
+      "Shame",
+      "Viagra Boys"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Idles",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Idles_am_Haldern_Pop_Festival_2019_-_25_-_Foto_Alexander_Kellner.jpg/500px-Idles_am_Haldern_Pop_Festival_2019_-_25_-_Foto_Alexander_Kellner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Idles_am_Haldern_Pop_Festival_2019_-_25_-_Foto_Alexander_Kellner.jpg"
+  },
+  {
+    "id": "slowdive",
+    "name": "Slowdive",
+    "genre": "rock",
+    "level": "deep cut",
+    "monthlyListeners": 6000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "My Bloody Valentine",
+      "Cocteau Twins",
+      "Ride"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Slowdive",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/WideAwake250524_%28160_of_209%29_%2853748500496%29.jpg/500px-WideAwake250524_%28160_of_209%29_%2853748500496%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:WideAwake250524_(160_of_209)_(53748500496).jpg"
+  },
+  {
+    "id": "black-midi",
+    "name": "black midi",
+    "genre": "rock",
+    "level": "deep cut",
+    "monthlyListeners": 700000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Black Country, New Road",
+      "Squid",
+      "King Crimson"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Black_Midi",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Black_Midi_at_the_Wide_Awake_Festival_%2851427233998%29.jpg/500px-Black_Midi_at_the_Wide_Awake_Festival_%2851427233998%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Black_Midi_at_the_Wide_Awake_Festival_(51427233998).jpg"
+  },
+  {
+    "id": "turnstile",
+    "name": "Turnstile",
+    "genre": "rock",
+    "level": "deep cut",
+    "monthlyListeners": 2000000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Title Fight",
+      "Militarie Gun",
+      "Fiddlehead"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Turnstile_(band)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Turnstile_Full_Force_2019_02.jpg/500px-Turnstile_Full_Force_2019_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Turnstile_Full_Force_2019_02.jpg"
+  },
+  {
+    "id": "king-gizzard-the-lizard-wizard",
+    "name": "King Gizzard & the Lizard Wizard",
+    "genre": "rock",
+    "level": "deep cut",
+    "monthlyListeners": 2000000,
+    "listenersVerified": false,
+    "country": "Australia",
+    "similar": [
+      "Osees",
+      "Ty Segall",
+      "Tame Impala"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/King_Gizzard_%26_the_Lizard_Wizard",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/King_Gizzard_Detroit_2024.jpg/500px-King_Gizzard_Detroit_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:King_Gizzard_Detroit_2024.jpg"
+  },
+  {
+    "id": "wet-leg",
+    "name": "Wet Leg",
+    "genre": "rock",
+    "level": "deep cut",
+    "monthlyListeners": 3000000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Dry Cleaning",
+      "Yard Act",
+      "Fontaines D.C."
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Wet_Leg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Wet_Leg_O2_Academy_Brixton_2025-05-24_-29.jpg/500px-Wet_Leg_O2_Academy_Brixton_2025-05-24_-29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Wet_Leg_O2_Academy_Brixton_2025-05-24_-29.jpg"
+  },
+  {
+    "id": "gilla-band",
+    "name": "Gilla Band",
+    "genre": "rock",
+    "level": "underground",
+    "monthlyListeners": 200000,
+    "listenersVerified": false,
+    "country": "Ireland",
+    "similar": [
+      "The Murder Capital",
+      "IDLES",
+      "Model/Actriz"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Gilla_Band",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Gilla_Band-Paard_%282%29_%28cropped%29.jpg/500px-Gilla_Band-Paard_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Gilla_Band-Paard_(2)_(cropped).jpg"
+  },
+  {
+    "id": "model-actriz",
+    "name": "Model/Actriz",
+    "genre": "rock",
+    "level": "underground",
+    "monthlyListeners": 100000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Gilla Band",
+      "Mandy, Indiana",
+      "Bambara"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Model%2FActriz",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Model_Actriz_live_%28cropped%29.png/500px-Model_Actriz_live_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Model_Actriz_live_(cropped).png"
+  },
+  {
+    "id": "mandy-indiana",
+    "name": "Mandy, Indiana",
+    "genre": "rock",
+    "level": "underground",
+    "monthlyListeners": 100000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Model/Actriz",
+      "Gilla Band",
+      "HEALTH"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Mandy%2C_Indiana",
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "bar-italia",
+    "name": "bar italia",
+    "genre": "rock",
+    "level": "underground",
+    "monthlyListeners": 400000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "Dean Blunt",
+      "Slowdive",
+      "Cindy Lee"
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Bar_Italia_(band)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bar_italia%2C_dublin%2C_2026.jpg/500px-Bar_italia%2C_dublin%2C_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Bar_italia%2C_dublin%2C_2026.jpg"
+  },
+  {
+    "id": "ugly",
+    "name": "Ugly",
+    "genre": "rock",
+    "level": "underground",
+    "monthlyListeners": 50000,
+    "listenersVerified": false,
+    "country": "United Kingdom",
+    "similar": [
+      "caroline",
+      "Black Country, New Road",
+      "Bark Psychosis"
+    ],
+    "wiki": null,
+    "image": null,
+    "imageCredit": null
+  },
+  {
+    "id": "lifeguard",
+    "name": "Lifeguard",
+    "genre": "rock",
+    "level": "underground",
+    "monthlyListeners": 50000,
+    "listenersVerified": false,
+    "country": "United States",
+    "similar": [
+      "Horsegirl",
+      "Wednesday",
+      "Dinosaur Jr."
+    ],
+    "wiki": "https://en.wikipedia.org/wiki/Lifeguard_(band)",
+    "image": null,
+    "imageCredit": null
+  }
 ]
