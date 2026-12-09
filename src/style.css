@@ -1,0 +1,161 @@
+/* Colors and font from the brief. Layout and sizes from the Figma Make file. */
+:root {
+  --bg: #0b0b0b;
+  --text: #f2f2f2;
+  --muted: #8a8a8a;
+  --line: #2e2e2e;
+
+  --font: "M PLUS Rounded 1c", system-ui, sans-serif;
+  --radius-pill: 999px;
+  --ease: 180ms ease;
+
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--font);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 1px solid var(--text);
+  outline-offset: 3px;
+}
+
+/* ---------- shell ---------- */
+
+.app-shell {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  min-height: 100vh;
+  padding: 40px 32px 28px;
+}
+
+.game-board {
+  position: relative;
+  width: min(1080px, 100%);
+  height: min(720px, calc(100vh - 108px));
+  min-height: 590px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+
+.board-header {
+  position: absolute;
+  z-index: 30;
+  top: 30px;
+  right: 36px;
+  left: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: -0.07em;
+}
+
+.issue,
+.micro {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+#screen {
+  position: relative;
+  z-index: 5;
+  height: 100%;
+}
+
+.site-footer {
+  display: flex;
+  width: min(1080px, 100%);
+  justify-content: flex-end;
+  padding: 13px 2px 0;
+  color: var(--muted);
+  font-size: 8px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ---------- shared controls ---------- */
+
+.primary-action {
+  display: flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  border-radius: var(--radius-pill);
+  background: var(--text);
+  color: var(--bg);
+  font-size: 13px;
+  font-weight: 900;
+  transition: transform var(--ease);
+}
+
+.primary-action:hover {
+  transform: translateY(-2px);
+}
+
+.text-action {
+  color: var(--muted);
+  font-size: 9px;
+  text-decoration: underline;
+  transition: color var(--ease);
+}
+
+.text-action:hover {
+  color: var(--text);
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    display: block;
+    padding: 0;
+  }
+
+  .game-board {
+    width: 100%;
+    height: 100svh;
+    min-height: 650px;
+    border: 0;
+  }
+
+  .site-footer {
+    display: none;
+  }
+}

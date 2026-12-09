@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="A daily guess-the-artist game." />
+    <title>faceless</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800;900&display=swap"
+    />
+  </head>
+  <body>
+    <main class="app-shell">
+      <div class="game-board" id="board">
+        <header class="board-header">
+          <button class="logo" id="logo" type="button">faceless</button>
+          <span class="issue" id="issue"></span>
+        </header>
+        <div class="covers" id="covers" aria-hidden="true"></div>
+        <div id="screen"></div>
+      </div>
+      <footer class="site-footer">
+        <span id="countdown"></span>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
