@@ -1,16 +1,18 @@
 // Game rules, with no DOM code, so this file can be tested from Node.
 //
-// A game is just { artist, guesses }, where each guess is
-//   { kind: "wrong" | "skip" | "correct", text }
+// A game is just { artist, guesses }. `artist` is the live puzzle from
+// puzzle.js; each guess is
+//   { kind: "wrong" | "skip" | "correct", text, id }
+// where id is the Deezer id of the artist picked from the suggestions.
 // Everything else (hints, letters, photo blur, won/lost) is computed from it.
 // That makes saving a game trivial: store the guesses, recompute the rest.
 //
 // What each miss unlocks. 6 guesses means at most 5 misses while playing,
 // so there are exactly 6 hints, one per guess:
-//   hint 1  start   monthly listeners
-//   hint 2  miss 1  country
+//   hint 1  start   Spotify followers (Deezer fans if Spotify is unavailable)
+//   hint 2  miss 1  debut year (first release)
 //   hint 3  miss 2  fans also play (3 names)
-//   hint 4  miss 3  top songs (3 most popular)
+//   hint 4  miss 3  top songs (3 most popular, with covers and snippets)
 //   hint 5  miss 4  letters, step 1
 //   hint 6  miss 5  letters, step 2   <- also your last guess
 // The photo also gets a little sharper with every miss.
@@ -39,24 +41,32 @@ export function status(game) {
   return "playing";
 }
 
-export function guess(game, text) {
+// A guess picked from the suggestions has a Deezer id: compare ids, so two
+// different artists with the same name can't be confused. A typed name with
+// no id falls back to name matching.
+export function guess(game, text, id = null) {
   if (status(game) !== "playing") return game;
-  const kind = isMatch(text, game.artist.name) ? "correct" : "wrong";
-  return { ...game, guesses: [...game.guesses, { kind, text: text.trim() }] };
+  const correct = id != null ? id === game.artist.id : isMatch(text, game.artist.name);
+  return {
+    ...game,
+    guesses: [...game.guesses, { kind: correct ? "correct" : "wrong", text: text.trim(), id }],
+  };
 }
 
 export function skip(game) {
   if (status(game) !== "playing") return game;
-  return { ...game, guesses: [...game.guesses, { kind: "skip", text: "" }] };
+  return { ...game, guesses: [...game.guesses, { kind: "skip", text: "", id: null }] };
 }
 
 export function visibleHints(game) {
   const a = game.artist;
   const all = [
-    { key: "listeners", label: "monthly listeners", value: formatListeners(a.monthlyListeners) },
-    { key: "country", label: "from", value: a.country },
-    { key: "similar", label: "fans also play", value: a.similar.join(" · ") },
-    { key: "songs", label: "top songs", value: a.topSongs.join(" · ") },
+    a.followers != null
+      ? { key: "listeners", label: "spotify followers", value: formatListeners(a.followers) }
+      : { key: "listeners", label: "deezer fans", value: formatListeners(a.fans) },
+    { key: "debut", label: "first release", value: a.debut ? String(a.debut) : "—" },
+    { key: "similar", label: "fans also play", value: a.related.join(" · ") || "—" },
+    { key: "songs", label: "top songs", songs: a.songs },
   ];
   return all.slice(0, Math.min(HINT_COUNT, 1 + misses(game)));
 }

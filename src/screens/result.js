@@ -1,6 +1,7 @@
 import { h } from "../dom.js";
 import { MAX_GUESSES, status } from "../guess.js";
 import { solvedPercent } from "../stats.js";
+import { secondsToNextDay } from "../clock.js";
 
 const SHARE_MARK = { correct: "■", wrong: "□", skip: "–" };
 
@@ -14,9 +15,12 @@ export function renderResult({ game, genre, level, number, mode, stats, onUnlimi
     Array.from({ length: MAX_GUESSES }, (_, i) => h("i", { class: game.guesses[i]?.kind ?? null })),
   );
 
+  const daily = mode === "daily";
+
+  // In unlimited the main action is "next"; in daily it's sharing.
   const shareButton = h(
     "button",
-    { type: "button", class: "primary-action", onclick: () => share() },
+    { type: "button", class: daily ? "primary-action" : "secondary-action", onclick: () => share() },
     h("span", { class: "share-label" }, "share"),
     h("span", { "aria-hidden": "true" }, "↗"),
   );
@@ -38,8 +42,16 @@ export function renderResult({ game, genre, level, number, mode, stats, onUnlimi
     setTimeout(() => (label.textContent = "share"), 1400);
   }
 
-  const countdown = h("span", { class: "micro countdown" });
-  startCountdown(countdown);
+  const nextButton = h(
+    "button",
+    { type: "button", class: daily ? "secondary-action" : "primary-action", onclick: onUnlimited },
+    daily ? "play unlimited" : "next",
+    h("span", { "aria-hidden": "true" }, "↗"),
+  );
+
+  // the countdown only matters for the daily puzzle
+  const countdown = daily && h("span", { class: "micro countdown" });
+  if (countdown) startCountdown(countdown);
 
   return h(
     "section",
@@ -63,8 +75,8 @@ export function renderResult({ game, genre, level, number, mode, stats, onUnlimi
     h(
       "div",
       { class: "result-footer" },
-      shareButton,
-      h("button", { type: "button", class: "text-action", onclick: onUnlimited }, "play unlimited"),
+      daily ? shareButton : nextButton,
+      daily ? nextButton : shareButton,
       countdown,
     ),
   );
@@ -72,8 +84,8 @@ export function renderResult({ game, genre, level, number, mode, stats, onUnlimi
 
 // The record's centre label is the artist's photo, finally in focus.
 function record(artist) {
-  const label = artist.image
-    ? h("img", { class: "record-photo", src: artist.image, alt: artist.name, referrerpolicy: "no-referrer" })
+  const label = artist.picture
+    ? h("img", { class: "record-photo", src: artist.picture, alt: artist.name })
     : null;
   return h("div", { class: "record", "aria-hidden": label ? null : "true" }, label, h("span"));
 }
@@ -84,9 +96,8 @@ function links(artist) {
   return h(
     "div",
     { class: "links" },
-    ext(`https://open.spotify.com/search/${encodeURIComponent(artist.name)}`, "spotify"),
-    artist.wiki && ext(artist.wiki, "wikipedia"),
-    artist.imageCredit && ext(artist.imageCredit, "photo"),
+    ext(artist.spotifyUrl, "spotify"),
+    artist.link && ext(artist.link, "deezer"),
   );
 }
 
@@ -98,13 +109,10 @@ function pad(n) {
   return String(n).padStart(3, "0");
 }
 
-// Time until the next local midnight, when the daily puzzle changes.
-// (If daily.js switches days in UTC instead, change this to match.)
+// Time until midnight in New York, when every daily puzzle changes.
 function startCountdown(el) {
   const tick = () => {
-    const now = new Date();
-    const next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
-    const s = Math.max(0, Math.floor((next - now) / 1000));
+    const s = Math.max(0, secondsToNextDay());
     const hh = String(Math.floor(s / 3600)).padStart(2, "0");
     const mm = String(Math.floor((s % 3600) / 60)).padStart(2, "0");
     const ss = String(s % 60).padStart(2, "0");

@@ -1,6 +1,8 @@
 import { h } from "../dom.js";
 import { tile } from "../covers.js";
 import { TOTAL_HINTS, hintsUsed, visibleHints, letterSlots, photoBlur } from "../guess.js";
+import { searchArtists } from "../deezer.js";
+import { toggleSnippet } from "../snippet.js";
 
 // Hint bar colour per hint number (1 to 6): white while it's easy, warming to
 // orange, red on the last hint, which is also your last guess.
@@ -8,10 +10,11 @@ const HINT_COLORS = ["#F2F2F2", "#F2F2F2", "#F5C58E", "#F39A4C", "#EC6A34", "#E5
 
 // The guessing screen. It is rebuilt from `game` after every guess, so it
 // never has to patch itself: the game object is the only source of truth.
-export function renderGame({ game, genre, level, names, onGuess, onSkip }) {
+export function renderGame({ game, genre, level, onGuess, onSkip }) {
   const hints = visibleHints(game);
   const slots = letterSlots(game);
   const tried = new Set(game.guesses.map((g) => g.text.toLowerCase()));
+  const triedIds = new Set(game.guesses.map((g) => g.id).filter((id) => id != null));
 
   // One segment per hint; every filled segment takes the current stage's
   // colour, so the whole bar shifts white -> orange -> red.
@@ -36,7 +39,7 @@ export function renderGame({ game, genre, level, names, onGuess, onSkip }) {
         "div",
         { class: `hint hint-${hint.key}${i === hints.length - 1 ? " is-new" : ""}` },
         h("span", {}, hint.label),
-        h("strong", {}, hint.value),
+        hint.songs ? songList(hint.songs) : h("strong", {}, hint.value),
       ),
     ),
   );
@@ -72,8 +75,9 @@ export function renderGame({ game, genre, level, names, onGuess, onSkip }) {
       onsubmit: (e) => {
         e.preventDefault();
         const text = input.value.trim();
-        if (!text || tried.has(text.toLowerCase())) return input.select();
-        onGuess(text);
+        const id = ac.idFor(text);
+        if (!text || tried.has(text.toLowerCase()) || triedIds.has(id)) return input.select();
+        onGuess(text, id);
       },
     },
     triedList,
@@ -86,7 +90,7 @@ export function renderGame({ game, genre, level, names, onGuess, onSkip }) {
     h("button", { class: "text-action skip", type: "button", onclick: onSkip }, "skip"),
   );
 
-  setupAutocomplete(input, list, names, tried);
+  const ac = setupAutocomplete(input, list, triedIds);
   queueMicrotask(() => input.focus());
 
   return h(
@@ -128,7 +132,7 @@ function words(slots) {
 // alt is empty on purpose: a description would give the answer away.
 // Artists without a free photo get a grey cover tile instead.
 function photo(game) {
-  const { image } = game.artist;
+  const image = game.artist.picture;
   const frame = h("div", { class: "photo", "aria-hidden": "true" });
   if (!image) {
     frame.append(tile("disc"));
@@ -141,14 +145,48 @@ function photo(game) {
   return frame;
 }
 
-// For suggestions only: lowercase and drop accents, so "bjo" finds "Björk".
-// ("ö" splits into "o" + a combining mark under NFD; the regex removes marks.)
-const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+// The 3 top songs: cover, title and a button that plays a 10 s snippet.
+function songList(songs) {
+  if (!songs.length) return h("strong", {}, "—");
+  return h(
+    "ol",
+    { class: "songs" },
+    songs.map((song) =>
+      h(
+        "li",
+        { class: "song" },
+        song.cover
+          ? h("img", { class: "song-cover", src: song.cover, alt: "", draggable: "false" })
+          : h("span", { class: "song-cover" }),
+        h("span", { class: "song-title" }, song.title),
+        song.preview &&
+          h("button", {
+            type: "button",
+            class: "play",
+            "aria-label": "play snippet",
+            onclick: (e) => toggleSnippet(song.preview, e.currentTarget),
+          }),
+      ),
+    ),
+  );
+}
 
-// Suggest up to 5 names. Names starting with the typed text come first.
-function setupAutocomplete(input, list, names, tried) {
+// Lowercase, drop accents and punctuation: "bjork" == "Björk".
+const fold = (s) =>
+  s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+
+// Live suggestions from Deezer's whole catalogue (millions of artists).
+// Every suggestion carries a Deezer id, and the guess is judged by that id.
+//
+// Debounce: wait until typing pauses for 180 ms before asking Deezer, so
+// typing "radiohead" makes one request instead of nine. Responses can come
+// back out of order, so each one is checked against the latest query.
+function setupAutocomplete(input, list, triedIds) {
   let items = [];
   let active = -1;
+  let timer = null;
+  let latest = "";
+  const seen = new Map(); // folded name -> id, from every suggestion shown
 
   const close = () => {
     list.hidden = true;
@@ -163,28 +201,16 @@ function setupAutocomplete(input, list, names, tried) {
     if (i >= 0) input.setAttribute("aria-activedescendant", `sugg-${i}`);
   };
 
-  const pick = (name) => {
-    input.value = name;
+  const pick = (item) => {
+    input.value = item.name;
     close();
     input.focus();
   };
 
-  input.addEventListener("input", () => {
-    const q = fold(input.value.trim());
-    if (!q) return close();
-    const starts = [];
-    const contains = [];
-    for (const name of names) {
-      if (tried.has(name.toLowerCase())) continue;
-      const n = fold(name);
-      if (n.startsWith(q)) starts.push(name);
-      else if (n.includes(q)) contains.push(name);
-    }
-    items = [...starts, ...contains].slice(0, 5);
+  const showItems = () => {
     if (!items.length) return close();
-
     list.replaceChildren(
-      ...items.map((name, i) =>
+      ...items.map((item, i) =>
         h(
           "li",
           {
@@ -194,16 +220,35 @@ function setupAutocomplete(input, list, names, tried) {
             // mousedown + preventDefault keeps focus in the input
             onmousedown: (e) => {
               e.preventDefault();
-              pick(name);
+              pick(item);
             },
           },
-          name,
+          item.name,
         ),
       ),
     );
     list.hidden = false;
     input.setAttribute("aria-expanded", "true");
     highlight(-1);
+  };
+
+  input.addEventListener("input", () => {
+    clearTimeout(timer);
+    const q = input.value.trim();
+    latest = q;
+    if (!q) return close();
+    timer = setTimeout(async () => {
+      let found;
+      try {
+        found = await searchArtists(q, 8);
+      } catch {
+        return; // offline or Deezer down: keep whatever is shown
+      }
+      if (q !== latest) return; // a newer query is on its way
+      for (const a of found) if (!seen.has(fold(a.name))) seen.set(fold(a.name), a.id);
+      items = found.filter((a) => !triedIds.has(a.id)).slice(0, 5);
+      showItems();
+    }, 180);
   });
 
   input.addEventListener("keydown", (e) => {
@@ -221,4 +266,8 @@ function setupAutocomplete(input, list, names, tried) {
   });
 
   input.addEventListener("blur", close);
+
+  // The id behind a typed name: the first suggestion (Deezer sorts by
+  // popularity) whose name matches exactly. null if it was never suggested.
+  return { idFor: (text) => seen.get(fold(text)) ?? null };
 }
