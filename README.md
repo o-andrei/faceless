@@ -1,6 +1,6 @@
 # faceless
 
-A daily guess-the-artist game: six guesses, a new hint with every miss.
+A daily guess-the-artist game. very simple -- daily game trial
 
 ## Run it
 
