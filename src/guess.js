@@ -96,33 +96,44 @@ export function formatListeners(n) {
 // Returns one slot per character: { char, shown }. Spaces and punctuation are
 // always shown; they are part of the name's shape, not a secret.
 //
-// How many: a share of the name's letters per step (30%, then 50%), at least
-// one, and never all of them, so there is always something left to guess.
+// How many (n = number of letters in the name):
+//   step 1: the first letter, plus one more if the name has 8+ letters
+//   step 2: about a third of the letters, at least one more than step 1,
+//           and at least 2 left hidden (only 1 for names of 3 letters or less)
+//   e.g. "Radiohead" (9): 2 then 3.  "Kendrick Lamar" (13): 2 then 4.
 //
 // Which ones, in this order:
-//   1. the first letter of every word ("T_ _ _ _  T_ _  C_ _ _ _ _ _")
+//   1. the very first letter of the name
 //   2. then, one at a time, the hidden letter farthest from any shown letter,
 //      so the reveals spread out instead of bunching up. Ties go left.
+//   3. the first letters of the other words come last: initials are what
+//      make a name click ("K_ _ _  L_ _ _"), so they stay hidden longest.
 // No randomness: the same name and step always give the same letters.
 
-const SHARE = [0.3, 0.5];
 const isLetter = (c) => /[\p{L}\p{N}]/u.test(c);
+
+export function letterCount(n, step) {
+  if (step < 1 || n === 0) return 0;
+  const first = n >= 8 ? 2 : 1;
+  if (step === 1) return Math.min(first, n - 1) || 1;
+  const keepHidden = n <= 3 ? 1 : 2;
+  const third = Math.max(first + 1, Math.round(n / 3));
+  return Math.max(1, Math.min(third, n - keepHidden));
+}
 
 export function revealLetters(name, step) {
   const chars = [...name];
   const letters = chars.flatMap((c, i) => (isLetter(c) ? [i] : []));
-  const n = letters.length;
-  const count =
-    step < 1
-      ? 0
-      : Math.min(n - 1, Math.max(1, Math.round(n * SHARE[Math.min(step, SHARE.length) - 1])));
+  const count = letterCount(letters.length, step);
   const shown = new Set(revealOrder(chars, letters).slice(0, count));
   return chars.map((char, i) => ({ char, shown: !isLetter(char) || shown.has(i) }));
 }
 
 function revealOrder(chars, letters) {
-  const order = letters.filter((i) => i === 0 || !isLetter(chars[i - 1]));
-  const rest = letters.filter((i) => !order.includes(i));
+  if (!letters.length) return [];
+  const isInitial = (i) => i > letters[0] && !isLetter(chars[i - 1]);
+  const order = [letters[0]];
+  const rest = letters.slice(1).filter((i) => !isInitial(i));
   while (rest.length) {
     let best = 0;
     let bestDist = -1;
@@ -132,7 +143,7 @@ function revealOrder(chars, letters) {
     });
     order.push(rest.splice(best, 1)[0]);
   }
-  return order;
+  return [...order, ...letters.filter(isInitial)];
 }
 
 // ---------------------------------------------------------------------------

@@ -40,6 +40,20 @@ export function distance(a, b) {
 // "Close enough": about one typo per four letters, at least one.
 const allowed = (s) => Math.max(1, Math.floor(s.length / 4));
 
+// Does the artist's NAME match what was typed? Deezer's artist search also
+// matches song titles ("espresso" -> Sabrina Carpenter), which would let
+// players look up the answer from the top songs hint. So a suggestion only
+// counts if its name contains the typed text, or starts with it give or take
+// a typo or two ("radioheda" -> Radiohead).
+export function nameMatches(query, name) {
+  const q = fold(query);
+  const n = fold(name);
+  if (!q) return false;
+  if (n.includes(q)) return true;
+  const typos = allowed(q);
+  return distance(q, n.slice(0, q.length)) <= typos || distance(q, n) <= typos;
+}
+
 // An exact match keeps its spelling if it has at least this share of the
 // fans of the most popular close candidate.
 const EXACT_SHARE = 0.1;

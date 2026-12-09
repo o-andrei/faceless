@@ -1,7 +1,7 @@
 import { h } from "../dom.js";
 import { tile } from "../covers.js";
 import { TOTAL_HINTS, hintsUsed, visibleHints, letterSlots, photoBlur } from "../guess.js";
-import { autocorrect, fold } from "../autocorrect.js";
+import { autocorrect, fold, nameMatches } from "../autocorrect.js";
 import { searchArtists } from "../deezer.js";
 import { toggleSnippet } from "../snippet.js";
 
@@ -256,7 +256,8 @@ function setupAutocomplete(input, list, triedIds) {
         return; // offline or Deezer down: keep whatever is shown
       }
       if (q !== latest) return; // a newer query is on its way
-      items = found.filter((a) => !triedIds.has(a.id)).slice(0, 5);
+      // only artists whose name matches: song titles must not leak artists
+      items = found.filter((a) => !triedIds.has(a.id) && nameMatches(q, a.name)).slice(0, 5);
       showItems();
     }, 180);
   });
