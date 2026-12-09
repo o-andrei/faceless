@@ -7,7 +7,10 @@
   "scripts": {
     "dev": "vite --port 5173 --strictPort",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "crawl": "node scripts/crawl.mjs",
+    "build-pool": "node scripts/build-pool.mjs",
+    "refresh-listeners": "node scripts/listeners.mjs"
   },
   "devDependencies": {
     "vite": "^8.4.2"

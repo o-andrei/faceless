@@ -24,3 +24,6 @@ pnpm-debug.log*
 
 # local browser test output
 .playwright-mcp/
+
+# data script working files (large, rebuildable)
+scripts/.cache/
