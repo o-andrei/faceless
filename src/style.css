@@ -159,3 +159,257 @@ input:focus-visible {
     display: none;
   }
 }
+
+/* ---------- covers (drifting background tiles) ---------- */
+
+.covers {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  clip-path: inset(0);
+  transition: clip-path 900ms ease;
+}
+
+/* on home, tiles stop at the divider line */
+.board-home .covers {
+  clip-path: inset(0 45% 0 0);
+}
+
+.tile {
+  position: absolute;
+  display: inline-flex;
+  width: 78px;
+  aspect-ratio: 1;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 13px;
+  background: #d8d8d6;
+  rotate: 4deg;
+  /* top/left/width/opacity glide when the screen changes layout */
+  transition:
+    top 900ms ease,
+    left 900ms ease,
+    width 900ms ease,
+    opacity 600ms ease;
+}
+
+.tile-disc i {
+  width: 42%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--bg);
+}
+
+.tile-lines {
+  flex-direction: column;
+  gap: 7px;
+  background: #444;
+}
+
+.tile-lines i {
+  width: 66%;
+  height: 6px;
+  background: var(--bg);
+}
+
+.tile-slot {
+  background: #a6a6a6;
+  rotate: 9deg;
+}
+
+.tile-slot i {
+  position: absolute;
+  right: 9px;
+  bottom: 9px;
+  left: 9px;
+  height: 11px;
+  background: var(--bg);
+}
+
+.tile-diamond {
+  background: #efefed;
+  rotate: -3deg;
+}
+
+.tile-diamond i {
+  width: 28px;
+  aspect-ratio: 1;
+  background: var(--bg);
+  rotate: 45deg;
+}
+
+.tile-plain {
+  border-radius: 16px;
+  background: var(--line);
+  rotate: 8deg;
+}
+
+/* Drift uses the separate `translate` property, so it never fights with
+   each tile's own `rotate`. */
+.c1 { animation: drift-a 8s ease-in-out infinite alternate; }
+.c2 { animation: drift-b 10s ease-in-out infinite alternate; }
+.c3 { animation: drift-a 12s -3s ease-in-out infinite alternate; }
+.c4 { animation: drift-b 9s -5s ease-in-out infinite alternate; }
+.c5 { animation: drift-a 14s -7s ease-in-out infinite alternate; }
+
+@keyframes drift-a {
+  to { translate: 16px 22px; }
+}
+
+@keyframes drift-b {
+  to { translate: -14px 18px; }
+}
+
+/* the one allowed gradient: fades the covers into the background */
+.covers-fade {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 55%;
+  background:
+    linear-gradient(to right, transparent 72%, var(--bg)),
+    linear-gradient(to bottom, transparent 60%, var(--bg));
+  transition: opacity 600ms ease;
+}
+
+/* home layout: tiles fill the left 55% */
+.board-home .c1 { top: 80px; left: 7.4%; width: 132px; }
+.board-home .c2 { top: 105px; left: 39.4%; width: 100px; }
+.board-home .c3 { top: 278px; left: 27.5%; width: 92px; }
+.board-home .c4 { top: 214px; left: 50%; width: 82px; }
+.board-home .c5 { top: 370px; left: -2.6%; width: 142px; }
+
+.board-home::after {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  bottom: 0;
+  left: 55%;
+  width: 1px;
+  background: var(--line);
+  content: "";
+}
+
+/* everywhere except home: no fade */
+.game-board:not(.board-home) .covers-fade {
+  opacity: 0;
+}
+
+/* ---------- home ---------- */
+
+.home-screen {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  height: 100%;
+}
+
+.home-controls {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  grid-column: 2;
+  padding: 80px 58px 44px;
+}
+
+.level-pills {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.level-pills button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 66px;
+  padding: 0 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  font-size: 14px;
+  font-weight: 800;
+  transition:
+    border-color var(--ease),
+    transform var(--ease);
+}
+
+.level-pills button small {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.level-pills button:hover {
+  border-color: var(--muted);
+  transform: translateX(4px);
+}
+
+.level-pills button.selected {
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--bg);
+}
+
+@media (max-width: 760px) {
+  .board-home .covers {
+    clip-path: inset(0);
+  }
+
+  .board-home::after,
+  .covers-fade {
+    display: none;
+  }
+
+  .board-home .c1 { top: 64px; left: 9%; width: 96px; }
+  .board-home .c2 { top: 83px; left: 70%; width: 78px; }
+  .board-home .c3 { top: 205px; left: 45%; width: 72px; }
+  .board-home .c4 { top: 190px; left: 88%; width: 64px; }
+  .board-home .c5 { top: 230px; left: -6%; width: 110px; }
+
+  .home-screen {
+    display: block;
+  }
+
+  .home-controls {
+    position: absolute;
+    right: 28px;
+    bottom: 30px;
+    left: 28px;
+    display: block;
+    padding: 0;
+  }
+
+  .level-pills {
+    flex-direction: row;
+    gap: 6px;
+    margin: 0 0 80px;
+  }
+
+  .level-pills button {
+    flex: 1;
+    min-height: 40px;
+    justify-content: center;
+    padding: 0 8px;
+    border-radius: var(--radius-pill);
+    font-size: 10px;
+  }
+
+  .level-pills button small {
+    display: none;
+  }
+
+  .primary-action {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile {
+    animation: none;
+    transition: none;
+  }
+}

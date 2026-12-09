@@ -20,3 +20,6 @@ pnpm-debug.log*
 !.vscode/extensions.json
 .idea/
 *.local
+
+# local browser test output
+.playwright-mcp/
