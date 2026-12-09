@@ -9,7 +9,8 @@
 //
 // What each miss unlocks. 6 guesses means at most 5 misses while playing,
 // so there are exactly 6 hints, one per guess:
-//   hint 1  start   Spotify followers (Deezer fans if Spotify is unavailable)
+//   hint 1  start   Spotify monthly listeners (top ~2,500 artists), else
+//                   Spotify followers, else Deezer fans
 //   hint 2  miss 1  debut year (first release)
 //   hint 3  miss 2  fans also play (3 names)
 //   hint 4  miss 3  top songs (3 most popular, with covers and snippets)
@@ -61,9 +62,11 @@ export function skip(game) {
 export function visibleHints(game) {
   const a = game.artist;
   const all = [
-    a.followers != null
-      ? { key: "listeners", label: "spotify followers", value: formatListeners(a.followers) }
-      : { key: "listeners", label: "deezer fans", value: formatListeners(a.fans) },
+    a.monthlyListeners != null
+      ? { key: "listeners", label: "monthly listeners", value: formatListeners(a.monthlyListeners) }
+      : a.followers != null
+        ? { key: "listeners", label: "spotify followers", value: formatListeners(a.followers) }
+        : { key: "listeners", label: "deezer fans", value: formatListeners(a.fans) },
     { key: "debut", label: "first release", value: a.debut ? String(a.debut) : "—" },
     { key: "similar", label: "fans also play", value: a.related.join(" · ") || "—" },
     { key: "songs", label: "top songs", songs: a.songs },
