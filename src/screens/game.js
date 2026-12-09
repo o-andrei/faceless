@@ -1,6 +1,7 @@
 import { h } from "../dom.js";
 import { tile } from "../covers.js";
-import { TOTAL_HINTS, hintsUsed, visibleHints, letterSlots, photoBlur } from "../guess.js";
+import { TOTAL_HINTS, hintsUsed, visibleHints, letterSlots } from "../guess.js";
+import { autocorrect, fold } from "../autocorrect.js";
 import { searchArtists } from "../deezer.js";
 import { toggleSnippet } from "../snippet.js";
 
@@ -72,12 +73,24 @@ export function renderGame({ game, genre, level, onGuess, onSkip }) {
     "form",
     {
       class: "guess-form",
-      onsubmit: (e) => {
+      onsubmit: async (e) => {
         e.preventDefault();
         const text = input.value.trim();
-        const id = ac.idFor(text);
-        if (!text || tried.has(text.toLowerCase()) || triedIds.has(id)) return input.select();
-        onGuess(text, id);
+        if (!text || busy) return;
+        // A picked suggestion is used as is; anything typed is autocorrected
+        // to the closest real artist ("radioheda" -> Radiohead). If nothing
+        // is close, the typed text is judged by name.
+        busy = true;
+        let artist = ac.picked(text);
+        if (!artist) artist = await autocorrect(text).catch(() => null);
+        busy = false;
+        if (!input.isConnected) return; // the screen changed meanwhile
+        const name = artist?.name ?? text;
+        if (tried.has(name.toLowerCase()) || (artist && triedIds.has(artist.id))) {
+          input.value = name;
+          return input.select();
+        }
+        onGuess(name, artist?.id ?? null);
       },
     },
     triedList,
@@ -90,6 +103,7 @@ export function renderGame({ game, genre, level, onGuess, onSkip }) {
     h("button", { class: "text-action skip", type: "button", onclick: onSkip }, "skip"),
   );
 
+  let busy = false;
   const ac = setupAutocomplete(input, list, triedIds);
   queueMicrotask(() => input.focus());
 
@@ -139,7 +153,6 @@ function photo(game) {
     return frame;
   }
   const img = h("img", { src: image, alt: "", referrerpolicy: "no-referrer", draggable: "false" });
-  img.style.setProperty("--blur", `${photoBlur(game)}px`);
   img.addEventListener("error", () => img.replaceWith(tile("disc")));
   frame.append(img);
   return frame;
@@ -171,10 +184,6 @@ function songList(songs) {
   );
 }
 
-// Lowercase, drop accents and punctuation: "bjork" == "Björk".
-const fold = (s) =>
-  s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
-
 // Live suggestions from Deezer's whole catalogue (millions of artists).
 // Every suggestion carries a Deezer id, and the guess is judged by that id.
 //
@@ -186,7 +195,7 @@ function setupAutocomplete(input, list, triedIds) {
   let active = -1;
   let timer = null;
   let latest = "";
-  const seen = new Map(); // folded name -> id, from every suggestion shown
+  let chosen = null; // the suggestion the player picked, if any
 
   const close = () => {
     list.hidden = true;
@@ -202,6 +211,7 @@ function setupAutocomplete(input, list, triedIds) {
   };
 
   const pick = (item) => {
+    chosen = item;
     input.value = item.name;
     close();
     input.focus();
@@ -245,7 +255,6 @@ function setupAutocomplete(input, list, triedIds) {
         return; // offline or Deezer down: keep whatever is shown
       }
       if (q !== latest) return; // a newer query is on its way
-      for (const a of found) if (!seen.has(fold(a.name))) seen.set(fold(a.name), a.id);
       items = found.filter((a) => !triedIds.has(a.id)).slice(0, 5);
       showItems();
     }, 180);
@@ -267,7 +276,6 @@ function setupAutocomplete(input, list, triedIds) {
 
   input.addEventListener("blur", close);
 
-  // The id behind a typed name: the first suggestion (Deezer sorts by
-  // popularity) whose name matches exactly. null if it was never suggested.
-  return { idFor: (text) => seen.get(fold(text)) ?? null };
+  // The picked suggestion, if the input still says its name.
+  return { picked: (text) => (chosen && fold(chosen.name) === fold(text) ? chosen : null) };
 }

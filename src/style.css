@@ -484,9 +484,10 @@ input:focus-visible {
   flex: 1;
   min-width: 0;
   overflow-y: auto;
+  scrollbar-width: none; /* scrolls only on very small screens, no bar */
 }
 
-/* the artist photo: black and white, blurred by --blur (set per miss) */
+/* the artist photo, black and white */
 .photo {
   display: grid;
   flex-shrink: 0;
@@ -503,10 +504,7 @@ input:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: grayscale(1) blur(var(--blur, 24px));
-  /* the blur is bigger than the edges; scaling up hides the soft border */
-  scale: 1.15;
-  transition: filter 700ms ease;
+  filter: grayscale(1);
   user-select: none;
 }
 
@@ -524,10 +522,6 @@ input:focus-visible {
 
 .hint.is-new {
   animation: hint-in 450ms both;
-}
-
-.hint-listeners {
-  grid-column: 1 / -1;
 }
 
 .hint span {
@@ -1072,7 +1066,7 @@ input:focus-visible {
 
 .songs {
   display: grid;
-  gap: 10px;
+  gap: 6px;
   margin: 6px 0 0;
   padding: 0;
   list-style: none;
@@ -1087,16 +1081,18 @@ input:focus-visible {
 
 .song-cover {
   flex: none;
-  width: 44px;
-  height: 44px;
-  border-radius: 8px;
+  width: 34px;
+  height: 34px;
+  border-radius: 7px;
   background: var(--line);
   object-fit: cover;
 }
 
 .hint .song-title {
   overflow: hidden;
-  font-size: 20px;
+  margin: 0;
+  color: var(--text);
+  font-size: 15px;
   font-weight: 700;
   line-height: 1.2;
   text-overflow: ellipsis;
@@ -1107,8 +1103,8 @@ input:focus-visible {
 .play {
   position: relative;
   flex: none;
-  width: 36px;
-  height: 36px;
+  width: 30px;
+  height: 30px;
   margin-left: auto;
   border: 1px solid var(--line);
   border-radius: 50%;
