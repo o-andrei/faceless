@@ -4,7 +4,7 @@
 // puzzle.js; each guess is
 //   { kind: "wrong" | "skip" | "correct", text, id }
 // where id is the Deezer id of the artist picked from the suggestions.
-// Everything else (hints, letters, won/lost) is computed from it.
+// Everything else (hints, letters, photo blur, won/lost) is computed from it.
 // That makes saving a game trivial: store the guesses, recompute the rest.
 //
 // What each miss unlocks. 6 guesses means at most 5 misses while playing,
@@ -15,7 +15,7 @@
 //   hint 4  miss 3  top songs (3 most popular, with covers and snippets)
 //   hint 5  miss 4  letters, step 1
 //   hint 6  miss 5  letters, step 2   <- also your last guess
-// The artist photo (black and white) is shown from the start.
+// The artist photo starts blurred and gets a little sharper with every miss.
 
 export const MAX_GUESSES = 6;
 const HINT_COUNT = 4;
@@ -69,6 +69,12 @@ export function visibleHints(game) {
     { key: "songs", label: "top songs", songs: a.songs },
   ];
   return all.slice(0, Math.min(HINT_COUNT, 1 + misses(game)));
+}
+
+// Photo blur in px for the current number of misses: very blurry at first.
+const BLUR = [26, 20, 15, 11, 7, 4];
+export function photoBlur(game) {
+  return BLUR[Math.min(misses(game), BLUR.length - 1)];
 }
 
 // null until every other hint is out, then letter step 1, 2.

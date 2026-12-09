@@ -1,6 +1,7 @@
 import { h } from "./dom.js";
 
-// Abstract "album covers": plain grey CSS shapes, never real artwork.
+// Abstract "album covers": plain grey CSS shapes, never real artwork,
+// plus a pair of headphones and a music note drawn the same way.
 // They are created once and kept for the whole session. Each screen only
 // changes a class on the board, and CSS moves the same tiles to new spots,
 // so they glide between layouts instead of jumping.
@@ -10,6 +11,8 @@ const TILES = [
   { kind: "slot", inner: 1 },
   { kind: "diamond", inner: 1 },
   { kind: "plain", inner: 0 },
+  { kind: "headphones", inner: 3 }, // headband + two ear cups
+  { kind: "note", inner: 3 }, // head + stem + flag
 ];
 
 export function mountCovers(container) {

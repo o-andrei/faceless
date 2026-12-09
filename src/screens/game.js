@@ -1,6 +1,6 @@
 import { h } from "../dom.js";
 import { tile } from "../covers.js";
-import { TOTAL_HINTS, hintsUsed, visibleHints, letterSlots } from "../guess.js";
+import { TOTAL_HINTS, hintsUsed, visibleHints, letterSlots, photoBlur } from "../guess.js";
 import { autocorrect, fold } from "../autocorrect.js";
 import { searchArtists } from "../deezer.js";
 import { toggleSnippet } from "../snippet.js";
@@ -142,7 +142,7 @@ function words(slots) {
     );
 }
 
-// The artist's photo, black and white and blurred; sharper with every miss.
+// The artist's photo, blurred; sharper with every miss.
 // alt is empty on purpose: a description would give the answer away.
 // Artists without a free photo get a grey cover tile instead.
 function photo(game) {
@@ -153,6 +153,7 @@ function photo(game) {
     return frame;
   }
   const img = h("img", { src: image, alt: "", referrerpolicy: "no-referrer", draggable: "false" });
+  img.style.setProperty("--blur", `${photoBlur(game)}px`);
   img.addEventListener("error", () => img.replaceWith(tile("disc")));
   frame.append(img);
   return frame;

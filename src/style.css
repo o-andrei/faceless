@@ -231,6 +231,91 @@ input:focus-visible {
   rotate: 8deg;
 }
 
+/* Headphones and a music note. cqw = 1% of the tile's own width, so the
+   shapes scale with however big the tile is on each screen. */
+.tile-headphones,
+.tile-note {
+  container-type: inline-size;
+}
+
+.tile-headphones {
+  background: #bdbdbb;
+  rotate: -6deg;
+}
+
+.tile-headphones i {
+  position: absolute;
+  background: var(--bg);
+}
+
+/* headband: the top half of a ring */
+.tile-headphones i:nth-child(1) {
+  top: 20cqw;
+  left: 20cqw;
+  width: 60cqw;
+  height: 44cqw;
+  border: 8cqw solid var(--bg);
+  border-bottom: 0;
+  border-radius: 60cqw 60cqw 0 0;
+  background: transparent;
+}
+
+/* ear cups */
+.tile-headphones i:nth-child(2),
+.tile-headphones i:nth-child(3) {
+  top: 52cqw;
+  width: 18cqw;
+  height: 28cqw;
+  border-radius: 6cqw;
+}
+
+.tile-headphones i:nth-child(2) {
+  left: 16cqw;
+}
+
+.tile-headphones i:nth-child(3) {
+  right: 16cqw;
+}
+
+.tile-note {
+  background: #6b6b6b;
+  rotate: 7deg;
+}
+
+.tile-note i {
+  position: absolute;
+  background: var(--bg);
+}
+
+/* note head: a tilted oval */
+.tile-note i:nth-child(1) {
+  top: 58cqw;
+  left: 24cqw;
+  width: 30cqw;
+  height: 22cqw;
+  border-radius: 50%;
+  rotate: -22deg;
+}
+
+/* stem */
+.tile-note i:nth-child(2) {
+  top: 20cqw;
+  left: 47cqw;
+  width: 7cqw;
+  height: 48cqw;
+}
+
+/* flag */
+.tile-note i:nth-child(3) {
+  top: 20cqw;
+  left: 47cqw;
+  width: 26cqw;
+  height: 16cqw;
+  border-radius: 0 0 16cqw 0;
+  rotate: 18deg;
+  transform-origin: left top;
+}
+
 /* Drift uses the separate `translate` property, so it never fights with
    each tile's own `rotate`. */
 .c1 { animation: drift-a 8s ease-in-out infinite alternate; }
@@ -238,6 +323,8 @@ input:focus-visible {
 .c3 { animation: drift-a 12s -3s ease-in-out infinite alternate; }
 .c4 { animation: drift-b 9s -5s ease-in-out infinite alternate; }
 .c5 { animation: drift-a 14s -7s ease-in-out infinite alternate; }
+.c6 { animation: drift-b 11s -2s ease-in-out infinite alternate; }
+.c7 { animation: drift-a 9s -4s ease-in-out infinite alternate; }
 
 @keyframes drift-a {
   to { translate: 16px 22px; }
@@ -266,6 +353,8 @@ input:focus-visible {
 .board-home .c3 { top: 278px; left: 27.5%; width: 92px; }
 .board-home .c4 { top: 214px; left: 50%; width: 82px; }
 .board-home .c5 { top: 370px; left: -2.6%; width: 142px; }
+.board-home .c6 { top: 440px; left: 34%; width: 116px; }
+.board-home .c7 { top: 36px; left: 24%; width: 72px; }
 
 .board-home::after {
   position: absolute;
@@ -354,6 +443,8 @@ input:focus-visible {
   .board-home .c3 { top: 245px; left: 45%; width: 72px; }
   .board-home .c4 { top: 230px; left: 88%; width: 64px; }
   .board-home .c5 { top: 270px; left: -6%; width: 110px; }
+  .board-home .c6 { top: 372px; left: 40%; width: 72px; }
+  .board-home .c7 { top: 296px; left: 72%; width: 58px; }
 
   .home-screen {
     display: block;
@@ -408,6 +499,8 @@ input:focus-visible {
 .board-game .c3 { top: calc(100% - 76px - 126px); left: calc(100% - 156px); width: 126px; }
 .board-game .c4 { top: 40%; left: 105%; width: 82px; opacity: 0; }
 .board-game .c5 { top: 105%; left: 10%; width: 142px; opacity: 0; }
+.board-game .c6 { top: 105%; left: 60%; width: 116px; opacity: 0; }
+.board-game .c7 { top: -20%; left: 30%; width: 72px; opacity: 0; }
 
 /* result: covers leave */
 .board-result .covers .tile { opacity: 0; }
@@ -416,6 +509,8 @@ input:focus-visible {
 .board-result .c3 { top: 278px; left: 27.5%; width: 92px; }
 .board-result .c4 { top: 214px; left: 50%; width: 82px; }
 .board-result .c5 { top: 370px; left: -2.6%; width: 142px; }
+.board-result .c6 { top: 440px; left: 34%; width: 116px; }
+.board-result .c7 { top: 36px; left: 24%; width: 72px; }
 
 /* ---------- guessing ---------- */
 
@@ -487,7 +582,7 @@ input:focus-visible {
   scrollbar-width: none; /* scrolls only on very small screens, no bar */
 }
 
-/* the artist photo, black and white */
+/* the artist photo, in colour, blurred by --blur (set per miss) */
 .photo {
   display: grid;
   flex-shrink: 0;
@@ -504,7 +599,10 @@ input:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: grayscale(1);
+  filter: blur(var(--blur, 24px));
+  /* the blur is bigger than the edges; scaling up hides the soft border */
+  scale: 1.15;
+  transition: filter 700ms ease;
   user-select: none;
 }
 
