@@ -1031,3 +1031,28 @@ input:focus-visible {
     font-size: 17px;
   }
 }
+
+/* ---------- hint bar ---------- */
+
+.hint-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* --hint is set per render from HINT_COLORS in screens/game.js */
+.hint-bar .progress i.filled {
+  border-color: var(--hint);
+  background: var(--hint);
+  transition:
+    background 500ms ease,
+    border-color 500ms ease;
+}
+
+.hint-count {
+  color: var(--hint);
+  font-size: 10px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  transition: color 500ms ease;
+}

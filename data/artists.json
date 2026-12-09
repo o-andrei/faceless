@@ -14,7 +14,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Taylor_Swift",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/500px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
+    "topSongs": [
+      "The Fate of Ophelia",
+      "Patient Zero",
+      "Opalite"
+    ]
   },
   {
     "id": "dua-lipa",
@@ -31,7 +36,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Dua_Lipa",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Dua_Lipa-69798_%28cropped%29.jpg/500px-Dua_Lipa-69798_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg",
+    "topSongs": [
+      "Go Easy",
+      "Training Season",
+      "Levitating"
+    ]
   },
   {
     "id": "billie-eilish",
@@ -48,7 +58,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Billie_Eilish",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg/500px-BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg",
+    "topSongs": [
+      "BIRDS OF A FEATHER",
+      "when the party's over",
+      "WILDFLOWER"
+    ]
   },
   {
     "id": "sabrina-carpenter",
@@ -65,7 +80,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Sabrina_Carpenter",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sabrina_Carpenter_-_O2_Arena_2025_-_086_%28cropped_2%29.jpg/500px-Sabrina_Carpenter_-_O2_Arena_2025_-_086_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Sabrina_Carpenter_-_O2_Arena_2025_-_086_(cropped_2).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Sabrina_Carpenter_-_O2_Arena_2025_-_086_(cropped_2).jpg",
+    "topSongs": [
+      "Espresso",
+      "Manchild",
+      "Please Please Please"
+    ]
   },
   {
     "id": "lady-gaga",
@@ -82,7 +102,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Lady_Gaga",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg/500px-Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_Joe_Biden's_inauguration_(cropped_5).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_Joe_Biden's_inauguration_(cropped_5).jpg",
+    "topSongs": [
+      "Die With A Smile",
+      "Abracadabra",
+      "Telephone"
+    ]
   },
   {
     "id": "harry-styles",
@@ -99,7 +124,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Harry_Styles",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg/500px-HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:HarryStylesWembley170623_(65_of_93)_(52982678051)_(cropped_2).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:HarryStylesWembley170623_(65_of_93)_(52982678051)_(cropped_2).jpg",
+    "topSongs": [
+      "Sign of the Times",
+      "As It Was",
+      "Coming Up Roses"
+    ]
   },
   {
     "id": "carly-rae-jepsen",
@@ -116,7 +146,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Carly_Rae_Jepsen",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Carly_Rae_Jepsen_Primavera19_-146_%2848986111926%29_%28cropped%29.jpg/500px-Carly_Rae_Jepsen_Primavera19_-146_%2848986111926%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Carly_Rae_Jepsen_Primavera19_-146_(48986111926)_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Carly_Rae_Jepsen_Primavera19_-146_(48986111926)_(cropped).jpg",
+    "topSongs": [
+      "Run Away With Me",
+      "Call Me Maybe",
+      "I Really Like You"
+    ]
   },
   {
     "id": "caroline-polachek",
@@ -133,7 +168,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Caroline_Polachek",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Caroline_Polachek_at_The_Warfield_2023.jpg/500px-Caroline_Polachek_at_The_Warfield_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Caroline_Polachek_at_The_Warfield_2023.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Caroline_Polachek_at_The_Warfield_2023.jpg",
+    "topSongs": [
+      "So Hot You're Hurting My Feelings",
+      "Welcome To My Island",
+      "Ocean of Tears"
+    ]
   },
   {
     "id": "muna",
@@ -150,7 +190,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Muna_(band)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/MUNA_band_members_%28Katie_Gavin%2C_Josette_Maskin_and_Naomi_McPherson%29%2C_at_a_q%26a_and_album_playback-_Rough_Trade_East.jpg/500px-MUNA_band_members_%28Katie_Gavin%2C_Josette_Maskin_and_Naomi_McPherson%29%2C_at_a_q%26a_and_album_playback-_Rough_Trade_East.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:MUNA_band_members_(Katie_Gavin%2C_Josette_Maskin_and_Naomi_McPherson)%2C_at_a_q%26a_and_album_playback-_Rough_Trade_East.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:MUNA_band_members_(Katie_Gavin%2C_Josette_Maskin_and_Naomi_McPherson)%2C_at_a_q%26a_and_album_playback-_Rough_Trade_East.jpg",
+    "topSongs": [
+      "Dancing On The Wall",
+      "Silk Chiffon",
+      "Eastside Girls"
+    ]
   },
   {
     "id": "king-princess",
@@ -167,7 +212,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/King_Princess",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/KingPrincess-byPhilipRomano.jpg/500px-KingPrincess-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:KingPrincess-byPhilipRomano.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:KingPrincess-byPhilipRomano.jpg",
+    "topSongs": [
+      "Fantastic",
+      "1950",
+      "Talia"
+    ]
   },
   {
     "id": "robyn",
@@ -184,7 +234,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Robyn",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Robyn_face.jpg/500px-Robyn_face.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Robyn_face.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Robyn_face.jpg",
+    "topSongs": [
+      "Dancing On My Own",
+      "Hang With Me",
+      "Call Your Girlfriend"
+    ]
   },
   {
     "id": "shygirl",
@@ -201,7 +256,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Shygirl",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CharliXCXBirm291124_%281_of_145%29_%2854178849477%29_%28cropped%29.jpg/500px-CharliXCXBirm291124_%281_of_145%29_%2854178849477%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:CharliXCXBirm291124_(1_of_145)_(54178849477)_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:CharliXCXBirm291124_(1_of_145)_(54178849477)_(cropped).jpg",
+    "topSongs": [
+      "Altar",
+      "Alyse",
+      "Eternal"
+    ]
   },
   {
     "id": "hannah-diamond",
@@ -218,7 +278,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Hannah_Diamond",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Hannah_Diamond_%40_Moroccan_Lounge_10_18_2023_%2853423859875%29_%28cropped%29.jpg/500px-Hannah_Diamond_%40_Moroccan_Lounge_10_18_2023_%2853423859875%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Hannah_Diamond_%40_Moroccan_Lounge_10_18_2023_(53423859875)_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Hannah_Diamond_%40_Moroccan_Lounge_10_18_2023_(53423859875)_(cropped).jpg",
+    "topSongs": [
+      "Every Night",
+      "No FX",
+      "Poster Girl"
+    ]
   },
   {
     "id": "dorian-electra",
@@ -235,7 +300,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Dorian_Electra",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dorian_Electra_on_Thrift_Haul.png/500px-Dorian_Electra_on_Thrift_Haul.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Dorian_Electra_on_Thrift_Haul.png"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Dorian_Electra_on_Thrift_Haul.png",
+    "topSongs": [
+      "In The Studio",
+      "Fake Denim",
+      "Feel Good Inc."
+    ]
   },
   {
     "id": "kate-nv",
@@ -252,7 +322,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Kate_NV",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Kate_NV_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Kate_NV_2016.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Kate_NV_2016.jpg",
+    "topSongs": [
+      "I Knew It",
+      "Puzzle",
+      "Not Not Not"
+    ]
   },
   {
     "id": "okay-kaya",
@@ -269,7 +344,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Okay_Kaya",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/OkayKayaCFactory121122_%2823_of_28%29_%2852496443576%29_%28cropped%29.jpg/500px-OkayKayaCFactory121122_%2823_of_28%29_%2852496443576%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:OkayKayaCFactory121122_(23_of_28)_(52496443576)_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:OkayKayaCFactory121122_(23_of_28)_(52496443576)_(cropped).jpg",
+    "topSongs": [
+      "Mother Nature's Bitch",
+      "Habitual Love",
+      "Believe"
+    ]
   },
   {
     "id": "hatchie",
@@ -286,7 +366,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Hatchie",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hatchie_09_22_2018_-7_%2843958604465%29.jpg/500px-Hatchie_09_22_2018_-7_%2843958604465%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Hatchie_09_22_2018_-7_(43958604465).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Hatchie_09_22_2018_-7_(43958604465).jpg",
+    "topSongs": [
+      "Only One Laughing",
+      "Without A Blush",
+      "Carousel"
+    ]
   },
   {
     "id": "tirzah",
@@ -303,7 +388,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Tirzah_(musician)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Crossing_Europe_2014_-_Nightline_-1_Tirzah_%26_Micachu_%28GB%29_live%2C_DJs_NoisyBoy_%28AT%29_a.k.a._Selecta_Ufuk_%2813996318366%29.jpg/500px-Crossing_Europe_2014_-_Nightline_-1_Tirzah_%26_Micachu_%28GB%29_live%2C_DJs_NoisyBoy_%28AT%29_a.k.a._Selecta_Ufuk_%2813996318366%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Crossing_Europe_2014_-_Nightline_-1_Tirzah_%26_Micachu_(GB)_live%2C_DJs_NoisyBoy_(AT)_a.k.a._Selecta_Ufuk_(13996318366).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Crossing_Europe_2014_-_Nightline_-1_Tirzah_%26_Micachu_(GB)_live%2C_DJs_NoisyBoy_(AT)_a.k.a._Selecta_Ufuk_(13996318366).jpg",
+    "topSongs": [
+      "Affection",
+      "Inside Out",
+      "Basic Need"
+    ]
   },
   {
     "id": "kendrick-lamar",
@@ -320,7 +410,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Kendrick_Lamar",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg/500px-KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-144_(cropped)_desaturated.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-144_(cropped)_desaturated.jpg",
+    "topSongs": [
+      "Not Like Us",
+      "luther",
+      "All The Stars"
+    ]
   },
   {
     "id": "drake",
@@ -337,7 +432,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Drake_(musician)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/500px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg",
+    "topSongs": [
+      "Janice STFU",
+      "National Treasures",
+      "Shabang"
+    ]
   },
   {
     "id": "travis-scott",
@@ -354,7 +454,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Travis_Scott",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/TravisScott-byPhilipRomano_%28cropped%29.jpg/500px-TravisScott-byPhilipRomano_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:TravisScott-byPhilipRomano_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:TravisScott-byPhilipRomano_(cropped).jpg",
+    "topSongs": [
+      "Burn This Shit Down",
+      "Ya Hit",
+      "RHYNO"
+    ]
   },
   {
     "id": "tyler-the-creator",
@@ -371,7 +476,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Tyler%2C_the_Creator",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tyler_The_Creator_Toronto_2025_%28cropped%29.jpg/500px-Tyler_The_Creator_Toronto_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Tyler_The_Creator_Toronto_2025_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Tyler_The_Creator_Toronto_2025_(cropped).jpg",
+    "topSongs": [
+      "See You Again",
+      "Sticky",
+      "Sugar On My Tongue"
+    ]
   },
   {
     "id": "j-cole",
@@ -388,7 +498,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/J._Cole",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_%28xu6HKf40MX0_-_2m38s%29_%28cropped%29_%28cropped%29.jpg/500px-HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_%28xu6HKf40MX0_-_2m38s%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_(xu6HKf40MX0_-_2m38s)_(cropped)_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_(xu6HKf40MX0_-_2m38s)_(cropped)_(cropped).jpg",
+    "topSongs": [
+      "No Role Modelz",
+      "Power Trip",
+      "Wet Dreamz"
+    ]
   },
   {
     "id": "central-cee",
@@ -405,7 +520,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Central_Cee",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Central_cee-5.jpg/500px-Central_cee-5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Central_cee-5.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Central_cee-5.jpg",
+    "topSongs": [
+      "BAND4BAND",
+      "UK Rap",
+      "Did It First"
+    ]
   },
   {
     "id": "little-simz",
@@ -422,7 +542,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Little_Simz",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/SimbiAjikawo-TIFF2025-01-Cropped.png/500px-SimbiAjikawo-TIFF2025-01-Cropped.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:SimbiAjikawo-TIFF2025-01-Cropped.png"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:SimbiAjikawo-TIFF2025-01-Cropped.png",
+    "topSongs": [
+      "WE PRAY",
+      "Angel",
+      "Venom"
+    ]
   },
   {
     "id": "freddie-gibbs",
@@ -439,7 +564,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Freddie_Gibbs",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Freddie_Gibbs_close-up_from_Well_Being_Trust.png/500px-Freddie_Gibbs_close-up_from_Well_Being_Trust.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Freddie_Gibbs_close-up_from_Well_Being_Trust.png"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Freddie_Gibbs_close-up_from_Well_Being_Trust.png",
+    "topSongs": [
+      "Ensalada",
+      "Champagne Wishes",
+      "Gang Signs"
+    ]
   },
   {
     "id": "danny-brown",
@@ -456,7 +586,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Danny_Brown",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Danny_Brown_%282022%29_%28cropped%29.jpg/500px-Danny_Brown_%282022%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Danny_Brown_(2022)_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Danny_Brown_(2022)_(cropped).jpg",
+    "topSongs": [
+      "1Train",
+      "Ain't it Funny",
+      "Psychoboost"
+    ]
   },
   {
     "id": "jpegmafia",
@@ -473,7 +608,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/JPEGMafia",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/JPEGMafia_202I_%28cropped%3B_portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:JPEGMafia_202I_(cropped%3B_portrait).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:JPEGMafia_202I_(cropped%3B_portrait).jpg",
+    "topSongs": [
+      "either on or off the drugs",
+      "Kingdom Hearts Key",
+      "babygirl"
+    ]
   },
   {
     "id": "earl-sweatshirt",
@@ -490,7 +630,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Earl_Sweatshirt",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Earl_Sweatshirt_Day_N_Night_Festival.png/500px-Earl_Sweatshirt_Day_N_Night_Festival.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Earl_Sweatshirt_Day_N_Night_Festival.png"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Earl_Sweatshirt_Day_N_Night_Festival.png",
+    "topSongs": [
+      "I Know That Man",
+      "100 High Street",
+      "Heat Check"
+    ]
   },
   {
     "id": "loyle-carner",
@@ -507,7 +652,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Loyle_Carner",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Loyle_Carner_-_Superbloom-Festival_2024_-_DSC1932.jpg/500px-Loyle_Carner_-_Superbloom-Festival_2024_-_DSC1932.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Loyle_Carner_-_Superbloom-Festival_2024_-_DSC1932.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Loyle_Carner_-_Superbloom-Festival_2024_-_DSC1932.jpg",
+    "topSongs": [
+      "Homerton",
+      "Let It Go",
+      "Ottolenghi"
+    ]
   },
   {
     "id": "billy-woods",
@@ -524,7 +674,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Billy_Woods",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Billy_Woods_sig.svg/500px-Billy_Woods_sig.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Billy_Woods_sig.svg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Billy_Woods_sig.svg",
+    "topSongs": [
+      "Send for Me",
+      "Deadbolts",
+      "Nightswim"
+    ]
   },
   {
     "id": "armand-hammer",
@@ -541,7 +696,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Armand_Hammer_(group)",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "Falling out the Sky",
+      "Send for Me",
+      "Deadbolts"
+    ]
   },
   {
     "id": "navy-blue",
@@ -558,7 +718,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Sage_Elsesser",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Navy_Blue_performing_12.7.21.png/500px-Navy_Blue_performing_12.7.21.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Navy_Blue_performing_12.7.21.png"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Navy_Blue_performing_12.7.21.png",
+    "topSongs": [
+      "Make Me Wanna",
+      "Circa",
+      "La Noche"
+    ]
   },
   {
     "id": "pink-siifu",
@@ -575,7 +740,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Pink_Siifu",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "3 Dope Boys",
+      "Creme's Interlude",
+      "Open up Shop"
+    ]
   },
   {
     "id": "mavi",
@@ -592,7 +762,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Mavi_(rapper)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/MAVI_Pitchfork_Interview_Profile.jpg/500px-MAVI_Pitchfork_Interview_Profile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:MAVI_Pitchfork_Interview_Profile.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:MAVI_Pitchfork_Interview_Profile.jpg",
+    "topSongs": [
+      "morpheus",
+      "Money Man",
+      "KNOCK"
+    ]
   },
   {
     "id": "ka",
@@ -609,7 +784,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Ka_(rapper)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ka_sig.svg/500px-Ka_sig.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Ka_sig.svg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Ka_sig.svg",
+    "topSongs": [
+      "I Love",
+      "Grapes of Wrath",
+      "Full Cobra"
+    ]
   },
   {
     "id": "the-weeknd",
@@ -626,7 +806,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/The_Weeknd",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/The_Weeknd_Portrait_by_Brian_Ziff.jpg/500px-The_Weeknd_Portrait_by_Brian_Ziff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg",
+    "topSongs": [
+      "Blinding Lights",
+      "The Hills",
+      "Starboy"
+    ]
   },
   {
     "id": "sza",
@@ -643,7 +828,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/SZA",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg/500px-KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-19_-_54683179509_(cropped)_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-19_-_54683179509_(cropped)_(cropped).jpg",
+    "topSongs": [
+      "luther",
+      "All The Stars",
+      "Kiss Me More"
+    ]
   },
   {
     "id": "frank-ocean",
@@ -660,7 +850,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Frank_Ocean",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Ocean_2022_Blonded.jpg/500px-Frank_Ocean_2022_Blonded.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Frank_Ocean_2022_Blonded.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Frank_Ocean_2022_Blonded.jpg",
+    "topSongs": [
+      "Pink + White",
+      "Lost",
+      "Swim Good"
+    ]
   },
   {
     "id": "daniel-caesar",
@@ -677,7 +872,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Daniel_Caesar",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Daniel_Caesar_-_Coachella_2018.jpg/500px-Daniel_Caesar_-_Coachella_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Daniel_Caesar_-_Coachella_2018.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Daniel_Caesar_-_Coachella_2018.jpg",
+    "topSongs": [
+      "Get You",
+      "Best Part",
+      "Who Knows"
+    ]
   },
   {
     "id": "steve-lacy",
@@ -694,7 +894,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Steve_Lacy",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Steve_Lacy_%40_Rialto_Theatre.jpg/500px-Steve_Lacy_%40_Rialto_Theatre.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Steve_Lacy_%40_Rialto_Theatre.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Steve_Lacy_%40_Rialto_Theatre.jpg",
+    "topSongs": [
+      "nothing",
+      "oh yeah?",
+      "the feeling"
+    ]
   },
   {
     "id": "brent-faiyaz",
@@ -711,7 +916,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Brent_Faiyaz",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Brent_Faiyaz_Live.jpg/500px-Brent_Faiyaz_Live.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Brent_Faiyaz_Live.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Brent_Faiyaz_Live.jpg",
+    "topSongs": [
+      "ALL MINE",
+      "STAY HERE 4 LIFE",
+      "SWEET / I THOUGHT YOU WANTED TO DANCE"
+    ]
   },
   {
     "id": "sampha",
@@ -728,7 +938,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Sampha",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sampha_VEGA_%28cropped%29.jpg/500px-Sampha_VEGA_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Sampha_VEGA_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Sampha_VEGA_(cropped).jpg",
+    "topSongs": [
+      "Like the Piano",
+      "Indecision",
+      "Under"
+    ]
   },
   {
     "id": "cleo-sol",
@@ -745,7 +960,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Cleo_Sol",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "When I'm in Your Arms",
+      "Gentlewoman",
+      "I Only Look to You"
+    ]
   },
   {
     "id": "kelela",
@@ -762,7 +982,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Kelela",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kelela_Piknik_i_Parken_2018_%28205003%29.jpg/500px-Kelela_Piknik_i_Parken_2018_%28205003%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Kelela_Piknik_i_Parken_2018_(205003).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Kelela_Piknik_i_Parken_2018_(205003).jpg",
+    "topSongs": [
+      "new life forms",
+      "if we meet again",
+      "the bridge"
+    ]
   },
   {
     "id": "moses-sumney",
@@ -779,7 +1004,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Moses_Sumney",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Moses_Sumney%2C_SummerStage_2014_%28cropped%29.jpg/500px-Moses_Sumney%2C_SummerStage_2014_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Moses_Sumney%2C_SummerStage_2014_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Moses_Sumney%2C_SummerStage_2014_(cropped).jpg",
+    "topSongs": [
+      "Around the world in a day",
+      "Doomed",
+      "I Like It I Like It"
+    ]
   },
   {
     "id": "sault",
@@ -796,7 +1026,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Sault_(band)",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "Wildfires",
+      "Why Why Why Why Why",
+      "God, Protect Me from My Enemies"
+    ]
   },
   {
     "id": "solange",
@@ -813,7 +1048,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Solange_Knowles",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_%28cropped%29.jpg/500px-Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_(cropped).jpg",
+    "topSongs": [
+      "Cranes in the Sky",
+      "Losing You",
+      "Almeda"
+    ]
   },
   {
     "id": "nourished-by-time",
@@ -830,7 +1070,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Nourished_by_Time",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Nourished_by_Time_at_Irving_Plaza_2025_06.jpg/500px-Nourished_by_Time_at_Irving_Plaza_2025_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Nourished_by_Time_at_Irving_Plaza_2025_06.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Nourished_by_Time_at_Irving_Plaza_2025_06.jpg",
+    "topSongs": [
+      "Miss You",
+      "Hell of a Ride",
+      "Automatic Love"
+    ]
   },
   {
     "id": "mereba",
@@ -847,7 +1092,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Mereba",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "Black Truck",
+      "Stay Tru",
+      "Yo Love"
+    ]
   },
   {
     "id": "liv-e",
@@ -864,7 +1114,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Liv.e",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "How She Stay Conflicted…i Hope He Understands",
+      "You the One Fish in the Sea",
+      "Wild Animals"
+    ]
   },
   {
     "id": "contour",
@@ -881,7 +1136,12 @@
     ],
     "wiki": null,
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "Theresa",
+      "From Exile",
+      "Labor Of"
+    ]
   },
   {
     "id": "joyce-wrice",
@@ -898,7 +1158,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Joyce_Wrice",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Joyce_Wrice_at_Sol_Blume_2022_-_01_%28cropped%29.jpg/500px-Joyce_Wrice_at_Sol_Blume_2022_-_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Joyce_Wrice_at_Sol_Blume_2022_-_01_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Joyce_Wrice_at_Sol_Blume_2022_-_01_(cropped).jpg",
+    "topSongs": [
+      "Fly",
+      "Until Next Time",
+      "BUTTERFLIES"
+    ]
   },
   {
     "id": "duendita",
@@ -915,7 +1180,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Duendita",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "super sad!",
+      "mind",
+      "born with power"
+    ]
   },
   {
     "id": "arctic-monkeys",
@@ -932,7 +1202,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Arctic_Monkeys",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Arctic_Monkeys_-_Orange_Stage_-_Roskilde_Festival_2014.jpg/500px-Arctic_Monkeys_-_Orange_Stage_-_Roskilde_Festival_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Arctic_Monkeys_-_Orange_Stage_-_Roskilde_Festival_2014.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Arctic_Monkeys_-_Orange_Stage_-_Roskilde_Festival_2014.jpg",
+    "topSongs": [
+      "Do I Wanna Know?",
+      "505",
+      "I Wanna Be Yours"
+    ]
   },
   {
     "id": "tame-impala",
@@ -949,7 +1224,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Tame_Impala",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg/500px-Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg",
+    "topSongs": [
+      "Dracula",
+      "Loser",
+      "The Less I Know The Better"
+    ]
   },
   {
     "id": "lana-del-rey",
@@ -966,7 +1246,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Lana_Del_Rey",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg/500px-LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:LanaDRPrimavera310524_(32_of_147)_(53765476960)_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:LanaDRPrimavera310524_(32_of_147)_(53765476960)_(cropped).jpg",
+    "topSongs": [
+      "Summertime Sadness",
+      "Young And Beautiful",
+      "Brooklyn Baby"
+    ]
   },
   {
     "id": "mitski",
@@ -983,7 +1268,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Mitski",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/MitskiUnionChap111023_%2813_of_30%29_%2853252051563%29_%28cropped%29_2.jpg/500px-MitskiUnionChap111023_%2813_of_30%29_%2853252051563%29_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:MitskiUnionChap111023_(13_of_30)_(53252051563)_(cropped)_2.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:MitskiUnionChap111023_(13_of_30)_(53252051563)_(cropped)_2.jpg",
+    "topSongs": [
+      "My Love Mine All Mine",
+      "Washing Machine Heart",
+      "I Bet on Losing Dogs"
+    ]
   },
   {
     "id": "gorillaz",
@@ -1000,7 +1290,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Gorillaz",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "Feel Good Inc.",
+      "Clint Eastwood",
+      "DARE"
+    ]
   },
   {
     "id": "glass-animals",
@@ -1017,7 +1312,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Glass_Animals",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Glass_Animals_-_Brooklyn_Mirage_2022_07_%28cropped%29.jpg/500px-Glass_Animals_-_Brooklyn_Mirage_2022_07_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Glass_Animals_-_Brooklyn_Mirage_2022_07_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Glass_Animals_-_Brooklyn_Mirage_2022_07_(cropped).jpg",
+    "topSongs": [
+      "Heat Waves",
+      "Pork Soda",
+      "Take A Slice"
+    ]
   },
   {
     "id": "japanese-breakfast",
@@ -1034,7 +1334,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Japanese_Breakfast",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Japanese_Breakfast_%2841743545194%29.jpg/500px-Japanese_Breakfast_%2841743545194%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Japanese_Breakfast_(41743545194).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Japanese_Breakfast_(41743545194).jpg",
+    "topSongs": [
+      "Be Sweet",
+      "Boyish",
+      "Paprika"
+    ]
   },
   {
     "id": "big-thief",
@@ -1051,7 +1356,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Big_Thief",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Big_Thief_performing_at_The_National%27s_Homecoming_festival_in_Cincinnati%2C_Ohio_-_April_29%2C_2018.jpg/500px-Big_Thief_performing_at_The_National%27s_Homecoming_festival_in_Cincinnati%2C_Ohio_-_April_29%2C_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Big_Thief_performing_at_The_National's_Homecoming_festival_in_Cincinnati%2C_Ohio_-_April_29%2C_2018.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Big_Thief_performing_at_The_National's_Homecoming_festival_in_Cincinnati%2C_Ohio_-_April_29%2C_2018.jpg",
+    "topSongs": [
+      "Vampire Empire",
+      "Simulation Swarm",
+      "Velvet Ring"
+    ]
   },
   {
     "id": "alvvays",
@@ -1068,7 +1378,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Alvvays",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Alvvays_%2852517795500%29_%28cropped%29.jpg/500px-Alvvays_%2852517795500%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Alvvays_(52517795500)_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Alvvays_(52517795500)_(cropped).jpg",
+    "topSongs": [
+      "Easy On Your Own?",
+      "Dreams Tonite",
+      "Archie, Marry Me"
+    ]
   },
   {
     "id": "fontaines-d-c",
@@ -1085,7 +1400,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Fontaines_D.C.",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Fontaines_D.C._%2849135254267%29.jpg/500px-Fontaines_D.C._%2849135254267%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Fontaines_D.C._(49135254267).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Fontaines_D.C._(49135254267).jpg",
+    "topSongs": [
+      "Marianne",
+      "Japan",
+      "Mimesis"
+    ]
   },
   {
     "id": "black-country-new-road",
@@ -1102,7 +1422,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Black_Country%2C_New_Road",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Black_Country%2C_New_Road_at_O2_Shepherd%27s_Bush_Empire.png/500px-Black_Country%2C_New_Road_at_O2_Shepherd%27s_Bush_Empire.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Black_Country%2C_New_Road_at_O2_Shepherd's_Bush_Empire.png"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Black_Country%2C_New_Road_at_O2_Shepherd's_Bush_Empire.png",
+    "topSongs": [
+      "Nancy Tries to Take the Night",
+      "The Place Where He Inserted the Blade",
+      "Good Will Hunting"
+    ]
   },
   {
     "id": "snail-mail",
@@ -1119,7 +1444,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Snail_Mail_(musician)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Snail_Mail_Treefort_2022_%28cropped%29.jpg/500px-Snail_Mail_Treefort_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Snail_Mail_Treefort_2022_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Snail_Mail_Treefort_2022_(cropped).jpg",
+    "topSongs": [
+      "Speaking Terms",
+      "Pristine",
+      "My Maker"
+    ]
   },
   {
     "id": "caroline",
@@ -1136,7 +1466,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Caroline_(band)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Caroline_%2854556850131%29.jpg/500px-Caroline_%2854556850131%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Caroline_(54556850131).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Caroline_(54556850131).jpg",
+    "topSongs": [
+      "Dark blue",
+      "_you never really get that far_",
+      "Tell me I never knew that"
+    ]
   },
   {
     "id": "kara-jackson",
@@ -1153,7 +1488,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Kara_Jackson",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "Orange County",
+      "no fun/party",
+      "My Friend"
+    ]
   },
   {
     "id": "still-house-plants",
@@ -1170,7 +1510,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Still_House_Plants",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "Do",
+      "M M M",
+      "Able To"
+    ]
   },
   {
     "id": "florist",
@@ -1187,7 +1532,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Florist_(band)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Florist_at_drkmttr_Nashville_TN.jpg/500px-Florist_at_drkmttr_Nashville_TN.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Florist_at_drkmttr_Nashville_TN.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Florist_at_drkmttr_Nashville_TN.jpg",
+    "topSongs": [
+      "Vacation",
+      "Levitate",
+      "Have Heaven"
+    ]
   },
   {
     "id": "hand-habits",
@@ -1204,7 +1554,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Meg_Duffy",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Meg_Duffy%2C_The_Getty%2C_2022.jpg/500px-Meg_Duffy%2C_The_Getty%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Meg_Duffy%2C_The_Getty%2C_2022.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Meg_Duffy%2C_The_Getty%2C_2022.jpg",
+    "topSongs": [
+      "4th of july",
+      "More Than Love",
+      "yr heart"
+    ]
   },
   {
     "id": "moin",
@@ -1221,7 +1576,12 @@
     ],
     "wiki": null,
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "It's Messy Coping",
+      "What If You Didn't Need A Reason",
+      "No to Gods, No to Sunsets"
+    ]
   },
   {
     "id": "daft-punk",
@@ -1238,7 +1598,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Daft_Punk",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Daft_Punk_in_2013_2-_centered.jpg/500px-Daft_Punk_in_2013_2-_centered.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Daft_Punk_in_2013_2-_centered.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Daft_Punk_in_2013_2-_centered.jpg",
+    "topSongs": [
+      "One More Time",
+      "Instant Crush",
+      "Harder, Better, Faster, Stronger"
+    ]
   },
   {
     "id": "calvin-harris",
@@ -1255,7 +1620,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Calvin_Harris",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Calvin_Harris_-_Press_Image_1.tif/lossy-page1-500px-Calvin_Harris_-_Press_Image_1.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Calvin_Harris_-_Press_Image_1.tif"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Calvin_Harris_-_Press_Image_1.tif",
+    "topSongs": [
+      "We Found Love",
+      "Outside",
+      "Feel So Close"
+    ]
   },
   {
     "id": "david-guetta",
@@ -1272,7 +1642,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/David_Guetta",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg/500px-2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy%2C_22_(David_Guetta).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy%2C_22_(David_Guetta).jpg",
+    "topSongs": [
+      "Titanium",
+      "Memories",
+      "Gone Gone Gone"
+    ]
   },
   {
     "id": "avicii",
@@ -1289,7 +1664,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Avicii",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Avicii_2014_003cr.jpg/500px-Avicii_2014_003cr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Avicii_2014_003cr.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Avicii_2014_003cr.jpg",
+    "topSongs": [
+      "The Nights",
+      "Levels",
+      "Hey Brother"
+    ]
   },
   {
     "id": "fred-again",
@@ -1306,7 +1686,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Fred_Again",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/FredAgainCPBowl100825-21_%28cropped%29.jpg/500px-FredAgainCPBowl100825-21_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:FredAgainCPBowl100825-21_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:FredAgainCPBowl100825-21_(cropped).jpg",
+    "topSongs": [
+      "Marea",
+      "Delilah",
+      "Rumble"
+    ]
   },
   {
     "id": "swedish-house-mafia",
@@ -1323,7 +1708,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Swedish_House_Mafia",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Swedish_house_mafia_2.jpg/500px-Swedish_house_mafia_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Swedish_house_mafia_2.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Swedish_house_mafia_2.jpg",
+    "topSongs": [
+      "Moth To A Flame",
+      "Don't You Worry Child",
+      "Happiness Is So Sad"
+    ]
   },
   {
     "id": "floating-points",
@@ -1340,7 +1730,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Floating_Points",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Floating_Points_at_Coachella_2017_%28cropped%29.jpg/500px-Floating_Points_at_Coachella_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Floating_Points_at_Coachella_2017_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Floating_Points_at_Coachella_2017_(cropped).jpg",
+    "topSongs": [
+      "Movement 1",
+      "Fast Forward",
+      "Anasickmodular"
+    ]
   },
   {
     "id": "arca",
@@ -1357,7 +1752,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Arca_(musician)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Arca_Sonar_1.jpg/500px-Arca_Sonar_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Arca_Sonar_1.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Arca_Sonar_1.jpg",
+    "topSongs": [
+      "Desafío",
+      "KLK",
+      "Rakata"
+    ]
   },
   {
     "id": "four-tet",
@@ -1374,7 +1774,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Four_Tet",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Four_Tet_2004-04-04_%28cropped%29.jpg/500px-Four_Tet_2004-04-04_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Four_Tet_2004-04-04_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Four_Tet_2004-04-04_(cropped).jpg",
+    "topSongs": [
+      "VOLVER",
+      "Baby again..",
+      "glow"
+    ]
   },
   {
     "id": "caribou",
@@ -1391,7 +1796,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Dan_Snaith",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Daniel_Victor_Snaith_2005.jpg/500px-Daniel_Victor_Snaith_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Daniel_Victor_Snaith_2005.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Daniel_Victor_Snaith_2005.jpg",
+    "topSongs": [
+      "You and I",
+      "Odessa",
+      "Home"
+    ]
   },
   {
     "id": "jamie-xx",
@@ -1408,7 +1818,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Jamie_xx",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jamie_xx_-_8_June_2016_%28cropped%29.jpg/500px-Jamie_xx_-_8_June_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Jamie_xx_-_8_June_2016_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Jamie_xx_-_8_June_2016_(cropped).jpg",
+    "topSongs": [
+      "Loud Places",
+      "Falling Together",
+      "Obvs"
+    ]
   },
   {
     "id": "burial",
@@ -1425,7 +1840,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Burial_(musician)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Burial1.svg/500px-Burial1.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Burial1.svg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Burial1.svg",
+    "topSongs": [
+      "Archangel",
+      "Shy Occult",
+      "Ghost Hardware"
+    ]
   },
   {
     "id": "loraine-james",
@@ -1442,7 +1862,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Loraine_James",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Loraine_James_making_her_NYC_debut_at_the_Knockdown_Center_on_May_1%2C_2022.jpg/500px-Loraine_James_making_her_NYC_debut_at_the_Knockdown_Center_on_May_1%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Loraine_James_making_her_NYC_debut_at_the_Knockdown_Center_on_May_1%2C_2022.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Loraine_James_making_her_NYC_debut_at_the_Knockdown_Center_on_May_1%2C_2022.jpg",
+    "topSongs": [
+      "Trust",
+      "I DM U",
+      "Sensual"
+    ]
   },
   {
     "id": "klein",
@@ -1459,7 +1884,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Klein_(musician)",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "c thru me",
+      "wicked dreams",
+      "Lost Souls"
+    ]
   },
   {
     "id": "actress",
@@ -1476,7 +1906,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Actress_(musician)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Darren_J._Cunningham_performing.jpg/500px-Darren_J._Cunningham_performing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Darren_J._Cunningham_performing.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Darren_J._Cunningham_performing.jpg",
+    "topSongs": [
+      "Redit 124",
+      "I Can't Forgive You",
+      "Cafe del Mars"
+    ]
   },
   {
     "id": "lee-gamble",
@@ -1493,7 +1928,12 @@
     ],
     "wiki": null,
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "Juice",
+      "She's Not",
+      "Polis"
+    ]
   },
   {
     "id": "ela-minus",
@@ -1510,7 +1950,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Ela_Minus",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Ela_Minus_Mexico.jpg/500px-Ela_Minus_Mexico.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Ela_Minus_Mexico.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Ela_Minus_Mexico.jpg",
+    "topSongs": [
+      "qué les pasó a mis amigos?",
+      "dominique",
+      "QQQQ"
+    ]
   },
   {
     "id": "coby-sey",
@@ -1527,7 +1972,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Coby_Sey",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "Away",
+      "Belleville",
+      "All Change"
+    ]
   },
   {
     "id": "red-hot-chili-peppers",
@@ -1544,7 +1994,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/RHCP_Live_in_London_26_June_2022.jpg/500px-RHCP_Live_in_London_26_June_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:RHCP_Live_in_London_26_June_2022.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:RHCP_Live_in_London_26_June_2022.jpg",
+    "topSongs": [
+      "Can't Stop",
+      "Californication",
+      "Scar Tissue"
+    ]
   },
   {
     "id": "nirvana",
@@ -1561,7 +2016,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Nirvana_(band)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Nirvana_around_1992.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Nirvana_around_1992.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Nirvana_around_1992.jpg",
+    "topSongs": [
+      "Smells Like Teen Spirit",
+      "Come As You Are",
+      "Heart-Shaped Box"
+    ]
   },
   {
     "id": "linkin-park",
@@ -1578,7 +2038,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Linkin_Park",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III.jpg/500px-Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III.jpg",
+    "topSongs": [
+      "Numb",
+      "In the End",
+      "Somewhere I Belong"
+    ]
   },
   {
     "id": "radiohead",
@@ -1595,7 +2060,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Radiohead",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/RadioheadO2211125_composite.jpg/500px-RadioheadO2211125_composite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:RadioheadO2211125_composite.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:RadioheadO2211125_composite.jpg",
+    "topSongs": [
+      "Creep",
+      "Let Down",
+      "Jigsaw Falling Into Place"
+    ]
   },
   {
     "id": "queen",
@@ -1612,7 +2082,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Queen_(band)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg/500px-Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg",
+    "topSongs": [
+      "Bohemian Rhapsody",
+      "Don't Stop Me Now",
+      "Another One Bites The Dust"
+    ]
   },
   {
     "id": "foo-fighters",
@@ -1629,7 +2104,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Foo_Fighters",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Glasto2023.jpg/500px-Glasto2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Glasto2023.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Glasto2023.jpg",
+    "topSongs": [
+      "Everlong",
+      "The Pretender",
+      "My Hero"
+    ]
   },
   {
     "id": "idles",
@@ -1646,7 +2126,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Idles",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Idles_am_Haldern_Pop_Festival_2019_-_25_-_Foto_Alexander_Kellner.jpg/500px-Idles_am_Haldern_Pop_Festival_2019_-_25_-_Foto_Alexander_Kellner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Idles_am_Haldern_Pop_Festival_2019_-_25_-_Foto_Alexander_Kellner.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Idles_am_Haldern_Pop_Festival_2019_-_25_-_Foto_Alexander_Kellner.jpg",
+    "topSongs": [
+      "I'm Scum",
+      "Never Fight A Man With A Perm",
+      "The God of Lying"
+    ]
   },
   {
     "id": "slowdive",
@@ -1663,7 +2148,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Slowdive",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/WideAwake250524_%28160_of_209%29_%2853748500496%29.jpg/500px-WideAwake250524_%28160_of_209%29_%2853748500496%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:WideAwake250524_(160_of_209)_(53748500496).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:WideAwake250524_(160_of_209)_(53748500496).jpg",
+    "topSongs": [
+      "When the Sun Hits",
+      "Dagger",
+      "Sugar for the Pill"
+    ]
   },
   {
     "id": "black-midi",
@@ -1680,7 +2170,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Black_Midi",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Black_Midi_at_the_Wide_Awake_Festival_%2851427233998%29.jpg/500px-Black_Midi_at_the_Wide_Awake_Festival_%2851427233998%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Black_Midi_at_the_Wide_Awake_Festival_(51427233998).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Black_Midi_at_the_Wide_Awake_Festival_(51427233998).jpg",
+    "topSongs": [
+      "Chondromalacia Patella",
+      "Slow",
+      "Marlene Dietrich"
+    ]
   },
   {
     "id": "turnstile",
@@ -1697,7 +2192,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Turnstile_(band)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Turnstile_Full_Force_2019_02.jpg/500px-Turnstile_Full_Force_2019_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Turnstile_Full_Force_2019_02.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Turnstile_Full_Force_2019_02.jpg",
+    "topSongs": [
+      "BIRDS",
+      "BLACKOUT",
+      "I CARE"
+    ]
   },
   {
     "id": "king-gizzard-the-lizard-wizard",
@@ -1714,7 +2214,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/King_Gizzard_%26_the_Lizard_Wizard",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/King_Gizzard_Detroit_2024.jpg/500px-King_Gizzard_Detroit_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:King_Gizzard_Detroit_2024.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:King_Gizzard_Detroit_2024.jpg",
+    "topSongs": [
+      "Aeon",
+      "Angel",
+      "Heaven & Hell"
+    ]
   },
   {
     "id": "wet-leg",
@@ -1731,7 +2236,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Wet_Leg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Wet_Leg_O2_Academy_Brixton_2025-05-24_-29.jpg/500px-Wet_Leg_O2_Academy_Brixton_2025-05-24_-29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Wet_Leg_O2_Academy_Brixton_2025-05-24_-29.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Wet_Leg_O2_Academy_Brixton_2025-05-24_-29.jpg",
+    "topSongs": [
+      "mangetout",
+      "Wet Dream",
+      "catch these fists"
+    ]
   },
   {
     "id": "gilla-band",
@@ -1748,7 +2258,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Gilla_Band",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Gilla_Band-Paard_%282%29_%28cropped%29.jpg/500px-Gilla_Band-Paard_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Gilla_Band-Paard_(2)_(cropped).jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Gilla_Band-Paard_(2)_(cropped).jpg",
+    "topSongs": [
+      "The Angelus",
+      "Placeholder",
+      "Alogia"
+    ]
   },
   {
     "id": "model-actriz",
@@ -1765,7 +2280,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Model%2FActriz",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Model_Actriz_live_%28cropped%29.png/500px-Model_Actriz_live_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Model_Actriz_live_(cropped).png"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Model_Actriz_live_(cropped).png",
+    "topSongs": [
+      "Vespers",
+      "Cinderella",
+      "Mosquito"
+    ]
   },
   {
     "id": "mandy-indiana",
@@ -1782,7 +2302,12 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Mandy%2C_Indiana",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "Sevastopol",
+      "Magazine",
+      "Dodecahedron"
+    ]
   },
   {
     "id": "bar-italia",
@@ -1799,24 +2324,34 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Bar_Italia_(band)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bar_italia%2C_dublin%2C_2026.jpg/500px-Bar_italia%2C_dublin%2C_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "imageCredit": "https://commons.wikimedia.org/wiki/File:Bar_italia%2C_dublin%2C_2026.jpg"
+    "imageCredit": "https://commons.wikimedia.org/wiki/File:Bar_italia%2C_dublin%2C_2026.jpg",
+    "topSongs": [
+      "Jelsy",
+      "twist",
+      "Missus Morality"
+    ]
   },
   {
-    "id": "ugly",
-    "name": "Ugly",
+    "id": "heartworms",
+    "name": "Heartworms",
     "genre": "rock",
     "level": "underground",
-    "monthlyListeners": 50000,
+    "monthlyListeners": 100000,
     "listenersVerified": false,
     "country": "United Kingdom",
     "similar": [
-      "caroline",
-      "Black Country, New Road",
-      "Bark Psychosis"
+      "Mandy, Indiana",
+      "Gilla Band",
+      "bar italia"
     ],
     "wiki": null,
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "The Window",
+      "Jacked",
+      "Guess I'm Stuck In The Dark"
+    ]
   },
   {
     "id": "lifeguard",
@@ -1833,6 +2368,11 @@
     ],
     "wiki": "https://en.wikipedia.org/wiki/Lifeguard_(band)",
     "image": null,
-    "imageCredit": null
+    "imageCredit": null,
+    "topSongs": [
+      "17-18 Lovesong",
+      "A Tightwire",
+      "Alarm"
+    ]
   }
 ]

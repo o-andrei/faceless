@@ -5,18 +5,25 @@
 // Everything else (hints, letters, photo blur, won/lost) is computed from it.
 // That makes saving a game trivial: store the guesses, recompute the rest.
 //
-// What each miss unlocks (6 guesses, so at most 5 misses while playing):
-//   start   monthly listeners
-//   miss 1  country
-//   miss 2  fans also play (3 names)
-//   miss 3  letters, step 1
-//   miss 4  letters, step 2
-//   miss 5  letters, step 3
+// What each miss unlocks. 6 guesses means at most 5 misses while playing,
+// so there are exactly 6 hints, one per guess:
+//   hint 1  start   monthly listeners
+//   hint 2  miss 1  country
+//   hint 3  miss 2  fans also play (3 names)
+//   hint 4  miss 3  top songs (3 most popular)
+//   hint 5  miss 4  letters, step 1
+//   hint 6  miss 5  letters, step 2   <- also your last guess
 // The photo also gets a little sharper with every miss.
 
 export const MAX_GUESSES = 6;
-const HINT_COUNT = 3;
-export const LETTER_STEPS = 3;
+const HINT_COUNT = 4;
+export const LETTER_STEPS = 2;
+export const TOTAL_HINTS = HINT_COUNT + LETTER_STEPS;
+
+// How many of the TOTAL_HINTS are on screen right now (1 at the start).
+export function hintsUsed(game) {
+  return Math.min(TOTAL_HINTS, 1 + misses(game));
+}
 
 export function newGame(artist, guesses = []) {
   return { artist, guesses: [...guesses] };
@@ -49,11 +56,12 @@ export function visibleHints(game) {
     { key: "listeners", label: "monthly listeners", value: formatListeners(a.monthlyListeners) },
     { key: "country", label: "from", value: a.country },
     { key: "similar", label: "fans also play", value: a.similar.join(" · ") },
+    { key: "songs", label: "top songs", value: a.topSongs.join(" · ") },
   ];
   return all.slice(0, Math.min(HINT_COUNT, 1 + misses(game)));
 }
 
-// null until every hint is out, then letter step 1, 2, 3.
+// null until every other hint is out, then letter step 1, 2.
 export function letterSlots(game) {
   const step = misses(game) - (HINT_COUNT - 1);
   if (step < 1) return null;
@@ -78,7 +86,7 @@ export function formatListeners(n) {
 // Returns one slot per character: { char, shown }. Spaces and punctuation are
 // always shown; they are part of the name's shape, not a secret.
 //
-// How many: a share of the name's letters per step (25%, 40%, 55%), at least
+// How many: a share of the name's letters per step (30%, then 50%), at least
 // one, and never all of them, so there is always something left to guess.
 //
 // Which ones, in this order:
@@ -87,7 +95,7 @@ export function formatListeners(n) {
 //      so the reveals spread out instead of bunching up. Ties go left.
 // No randomness: the same name and step always give the same letters.
 
-const SHARE = [0.25, 0.4, 0.55];
+const SHARE = [0.3, 0.5];
 const isLetter = (c) => /[\p{L}\p{N}]/u.test(c);
 
 export function revealLetters(name, step) {
@@ -95,7 +103,9 @@ export function revealLetters(name, step) {
   const letters = chars.flatMap((c, i) => (isLetter(c) ? [i] : []));
   const n = letters.length;
   const count =
-    step < 1 ? 0 : Math.min(n - 1, Math.max(1, Math.round(n * SHARE[Math.min(step, 3) - 1])));
+    step < 1
+      ? 0
+      : Math.min(n - 1, Math.max(1, Math.round(n * SHARE[Math.min(step, SHARE.length) - 1])));
   const shown = new Set(revealOrder(chars, letters).slice(0, count));
   return chars.map((char, i) => ({ char, shown: !isLetter(char) || shown.has(i) }));
 }

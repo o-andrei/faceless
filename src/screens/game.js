@@ -1,6 +1,10 @@
 import { h } from "../dom.js";
 import { tile } from "../covers.js";
-import { MAX_GUESSES, visibleHints, letterSlots, photoBlur } from "../guess.js";
+import { TOTAL_HINTS, hintsUsed, visibleHints, letterSlots, photoBlur } from "../guess.js";
+
+// Hint bar colour per hint number (1 to 6): white while it's easy, warming to
+// orange, red on the last hint, which is also your last guess.
+const HINT_COLORS = ["#F2F2F2", "#F2F2F2", "#F5C58E", "#F39A4C", "#EC6A34", "#E5484D"];
 
 // The guessing screen. It is rebuilt from `game` after every guess, so it
 // never has to patch itself: the game object is the only source of truth.
@@ -9,13 +13,20 @@ export function renderGame({ game, genre, level, names, onGuess, onSkip }) {
   const slots = letterSlots(game);
   const tried = new Set(game.guesses.map((g) => g.text.toLowerCase()));
 
-  const progress = h(
+  // One segment per hint; every filled segment takes the current stage's
+  // colour, so the whole bar shifts white -> orange -> red.
+  const used = hintsUsed(game);
+  const hintBar = h(
     "div",
-    { class: "progress", "aria-label": `guess ${game.guesses.length + 1} of ${MAX_GUESSES}` },
-    Array.from({ length: MAX_GUESSES }, (_, i) =>
-      h("i", { class: i < game.guesses.length ? "filled" : null }),
+    { class: "hint-bar", "aria-label": `hint ${used} of ${TOTAL_HINTS}` },
+    h(
+      "div",
+      { class: "progress" },
+      Array.from({ length: TOTAL_HINTS }, (_, i) => h("i", { class: i < used ? "filled" : null })),
     ),
+    h("span", { class: "hint-count" }, `${used}/${TOTAL_HINTS}`),
   );
+  hintBar.style.setProperty("--hint", HINT_COLORS[used - 1]);
 
   const hintList = h(
     "div",
@@ -84,7 +95,7 @@ export function renderGame({ game, genre, level, names, onGuess, onSkip }) {
     h(
       "div",
       { class: "play-top" },
-      progress,
+      hintBar,
       h("span", { class: "level-badge" }, `${genre} · ${level}`, tile("diamond")),
     ),
     h("div", { class: "play-body" }, h("div", { class: "hint-stage" }, hintList, letters), photo(game)),
