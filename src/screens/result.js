@@ -4,7 +4,7 @@ import { solvedPercent } from "../stats.js";
 
 const SHARE_MARK = { correct: "■", wrong: "□", skip: "–" };
 
-export function renderResult({ game, level, number, mode, stats, onUnlimited }) {
+export function renderResult({ game, genre, level, number, mode, stats, onUnlimited }) {
   const won = status(game) === "won";
   const used = game.guesses.length;
 
@@ -24,7 +24,7 @@ export function renderResult({ game, level, number, mode, stats, onUnlimited }) 
   async function share() {
     const title = mode === "daily" ? `faceless no. ${pad(number)}` : "faceless unlimited";
     const text = [
-      `${title} · ${level}`,
+      `${title} · ${genre} · ${level}`,
       `${won ? used : "x"}/${MAX_GUESSES} ${game.guesses.map((g) => SHARE_MARK[g.kind]).join("")}`,
       location.origin + location.pathname,
     ].join("\n");
@@ -44,7 +44,7 @@ export function renderResult({ game, level, number, mode, stats, onUnlimited }) 
   return h(
     "section",
     { class: "result-screen" },
-    h("div", { class: "record", "aria-hidden": "true" }, h("span")),
+    record(game.artist),
     h(
       "div",
       { class: "result-copy" },
@@ -56,8 +56,9 @@ export function renderResult({ game, level, number, mode, stats, onUnlimited }) 
         { class: "stats" },
         stat(stats.streak, "streak"),
         stat(`${solvedPercent(stats)}%`, "solved"),
-        stat(level, "level"),
+        stat(genre, level),
       ),
+      links(game.artist),
     ),
     h(
       "div",
@@ -66,6 +67,26 @@ export function renderResult({ game, level, number, mode, stats, onUnlimited }) 
       h("button", { type: "button", class: "text-action", onclick: onUnlimited }, "play unlimited"),
       countdown,
     ),
+  );
+}
+
+// The record's centre label is the artist's photo, finally in focus.
+function record(artist) {
+  const label = artist.image
+    ? h("img", { class: "record-photo", src: artist.image, alt: artist.name, referrerpolicy: "no-referrer" })
+    : null;
+  return h("div", { class: "record", "aria-hidden": label ? null : "true" }, label, h("span"));
+}
+
+function links(artist) {
+  const ext = (href, text) =>
+    h("a", { class: "text-action", href, target: "_blank", rel: "noopener noreferrer" }, text, " ↗");
+  return h(
+    "div",
+    { class: "links" },
+    ext(`https://open.spotify.com/search/${encodeURIComponent(artist.name)}`, "spotify"),
+    artist.wiki && ext(artist.wiki, "wikipedia"),
+    artist.imageCredit && ext(artist.imageCredit, "photo"),
   );
 }
 

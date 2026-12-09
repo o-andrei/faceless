@@ -2,11 +2,21 @@
 //
 // A game is just { artist, guesses }, where each guess is
 //   { kind: "wrong" | "skip" | "correct", text }
-// Everything else (hints shown, letters shown, won/lost) is computed from it.
+// Everything else (hints, letters, photo blur, won/lost) is computed from it.
 // That makes saving a game trivial: store the guesses, recompute the rest.
+//
+// What each miss unlocks (6 guesses, so at most 5 misses while playing):
+//   start   monthly listeners
+//   miss 1  country
+//   miss 2  fans also play (3 names)
+//   miss 3  letters, step 1
+//   miss 4  letters, step 2
+//   miss 5  letters, step 3
+// The photo also gets a little sharper with every miss.
 
 export const MAX_GUESSES = 6;
-const HINT_COUNT = 5;
+const HINT_COUNT = 3;
+export const LETTER_STEPS = 3;
 
 export function newGame(artist, guesses = []) {
   return { artist, guesses: [...guesses] };
@@ -33,30 +43,76 @@ export function skip(game) {
   return { ...game, guesses: [...game.guesses, { kind: "skip", text: "" }] };
 }
 
-// Hints in order. One more is shown after every miss.
 export function visibleHints(game) {
   const a = game.artist;
   const all = [
     { key: "listeners", label: "monthly listeners", value: formatListeners(a.monthlyListeners) },
-    { key: "genre", label: "genre", value: a.genres.join(" / ") },
     { key: "country", label: "from", value: a.country },
-    { key: "similar1", label: "fans also play", value: a.similar[0] },
-    { key: "similar2", label: "and", value: a.similar.slice(1).join(" · ") },
+    { key: "similar", label: "fans also play", value: a.similar.join(" · ") },
   ];
   return all.slice(0, Math.min(HINT_COUNT, 1 + misses(game)));
 }
 
-// Letter slots appear once every hint is out; then one letter per extra miss.
+// null until every hint is out, then letter step 1, 2, 3.
 export function letterSlots(game) {
-  const shown = misses(game) - (HINT_COUNT - 1);
-  if (shown < 0) return null;
-  return revealLetters(game.artist.name, shown);
+  const step = misses(game) - (HINT_COUNT - 1);
+  if (step < 1) return null;
+  return revealLetters(game.artist.name, Math.min(step, LETTER_STEPS));
+}
+
+// Photo blur in px for the current number of misses: very blurry at first.
+const BLUR = [26, 20, 15, 11, 7, 4];
+export function photoBlur(game) {
+  return BLUR[Math.min(misses(game), BLUR.length - 1)];
 }
 
 export function formatListeners(n) {
   if (n >= 1e6) return `${+(n / 1e6).toFixed(1)}M`;
   if (n >= 1e3) return `${Math.round(n / 1e3)}K`;
   return String(n);
+}
+
+// ---------------------------------------------------------------------------
+// Letter reveal.
+//
+// Returns one slot per character: { char, shown }. Spaces and punctuation are
+// always shown; they are part of the name's shape, not a secret.
+//
+// How many: a share of the name's letters per step (25%, 40%, 55%), at least
+// one, and never all of them, so there is always something left to guess.
+//
+// Which ones, in this order:
+//   1. the first letter of every word ("T_ _ _ _  T_ _  C_ _ _ _ _ _")
+//   2. then, one at a time, the hidden letter farthest from any shown letter,
+//      so the reveals spread out instead of bunching up. Ties go left.
+// No randomness: the same name and step always give the same letters.
+
+const SHARE = [0.25, 0.4, 0.55];
+const isLetter = (c) => /[\p{L}\p{N}]/u.test(c);
+
+export function revealLetters(name, step) {
+  const chars = [...name];
+  const letters = chars.flatMap((c, i) => (isLetter(c) ? [i] : []));
+  const n = letters.length;
+  const count =
+    step < 1 ? 0 : Math.min(n - 1, Math.max(1, Math.round(n * SHARE[Math.min(step, 3) - 1])));
+  const shown = new Set(revealOrder(chars, letters).slice(0, count));
+  return chars.map((char, i) => ({ char, shown: !isLetter(char) || shown.has(i) }));
+}
+
+function revealOrder(chars, letters) {
+  const order = letters.filter((i) => i === 0 || !isLetter(chars[i - 1]));
+  const rest = letters.filter((i) => !order.includes(i));
+  while (rest.length) {
+    let best = 0;
+    let bestDist = -1;
+    rest.forEach((i, k) => {
+      const dist = Math.min(...order.map((j) => Math.abs(i - j)));
+      if (dist > bestDist) [best, bestDist] = [k, dist];
+    });
+    order.push(rest.splice(best, 1)[0]);
+  }
+  return order;
 }
 
 // ---------------------------------------------------------------------------
@@ -67,15 +123,4 @@ export function formatListeners(n) {
 // For now it only ignores case and outer spaces.
 export function isMatch(input, answer) {
   return input.trim().toLowerCase() === answer.toLowerCase();
-}
-
-// PLACEHOLDER (yours to write): the letter reveal.
-// Return one slot per character of `name`:
-//   { char: "A", shown: true }  or  { char: "A", shown: false }
-// Spaces and punctuation should always be shown. `count` is how many letters
-// to reveal (0 on the first slot row, then 1, 2, ...). Which letters and in
-// what order is your choice, but it must be the same every time.
-// For now, no letters are ever revealed.
-export function revealLetters(name, count) {
-  return [...name].map((char) => ({ char, shown: !/[\p{L}\p{N}]/u.test(char) }));
 }

@@ -15,11 +15,16 @@ const screenEl = document.querySelector("#screen");
 // All app state in one place. Screens get what they need as arguments and
 // report back through callbacks, so they never touch each other directly.
 const state = {
+  genre: "indie",
   level: "deep cut",
   mode: "daily", // or "unlimited"
   number: puzzleNumber(new Date()),
   game: null,
 };
+
+// The artists of the chosen genre + level, and a name for that pool.
+const pool = () => artists.filter((a) => a.genre === state.genre && a.level === state.level);
+const poolKey = () => `${state.genre}|${state.level}`;
 
 function show(name, node) {
   board.className = `game-board board-${name}`;
@@ -30,12 +35,18 @@ function goHome() {
   show(
     "home",
     renderHome({
+      genre: state.genre,
       level: state.level,
+      onGenre: (genre) => {
+        state.genre = genre;
+        goHome();
+      },
       onLevel: (level) => {
         state.level = level;
         goHome();
       },
       onPlay: playToday,
+      onUnlimited: playUnlimited,
     }),
   );
 }
@@ -43,29 +54,30 @@ function goHome() {
 function playToday() {
   state.mode = "daily";
   state.number = puzzleNumber(new Date());
-  const artist = dailyArtist(artists, state.level, new Date());
+  const artist = dailyArtist(pool(), poolKey(), new Date());
   // resume (or re-show) today's puzzle if it was already started
-  state.game = newGame(artist, loadDay(state.number, state.level) ?? []);
+  state.game = newGame(artist, loadDay(state.number, poolKey()) ?? []);
   next();
 }
 
 function playUnlimited() {
   state.mode = "unlimited";
-  const pool = artists.filter((a) => a.level === state.level && a.id !== state.game?.artist.id);
-  state.game = newGame(pool[Math.floor(Math.random() * pool.length)]);
+  const options = pool().filter((a) => a.id !== state.game?.artist.id);
+  state.game = newGame(options[Math.floor(Math.random() * options.length)]);
   next();
 }
 
 // After every change: save, then show the game or the result.
 function next() {
-  const { game, mode, number, level } = state;
-  if (mode === "daily") saveDay(number, level, game.guesses);
+  const { game, mode, number, genre, level } = state;
+  if (mode === "daily") saveDay(number, poolKey(), game.guesses);
 
   if (status(game) === "playing") {
     show(
       "game",
       renderGame({
         game,
+        genre,
         level,
         names,
         onGuess: (text) => {
@@ -82,8 +94,13 @@ function next() {
   }
 
   const stats =
-    mode === "daily" ? recordResult(level, number, status(game) === "won") : getStats(level);
-  show("result", renderResult({ game, level, number, mode, stats, onUnlimited: playUnlimited }));
+    mode === "daily"
+      ? recordResult(poolKey(), number, status(game) === "won")
+      : getStats(poolKey());
+  show(
+    "result",
+    renderResult({ game, genre, level, number, mode, stats, onUnlimited: playUnlimited }),
+  );
 }
 
 document.querySelector("#issue").textContent = `no. ${String(state.number).padStart(3, "0")}`;

@@ -1,10 +1,10 @@
 import { h } from "../dom.js";
 import { tile } from "../covers.js";
-import { MAX_GUESSES, visibleHints, letterSlots } from "../guess.js";
+import { MAX_GUESSES, visibleHints, letterSlots, photoBlur } from "../guess.js";
 
 // The guessing screen. It is rebuilt from `game` after every guess, so it
 // never has to patch itself: the game object is the only source of truth.
-export function renderGame({ game, level, names, onGuess, onSkip }) {
+export function renderGame({ game, genre, level, names, onGuess, onSkip }) {
   const hints = visibleHints(game);
   const slots = letterSlots(game);
   const tried = new Set(game.guesses.map((g) => g.text.toLowerCase()));
@@ -30,19 +30,9 @@ export function renderGame({ game, level, names, onGuess, onSkip }) {
     ),
   );
 
-  const letters =
-    slots &&
-    h(
-      "div",
-      { class: "letters", "aria-label": "letters" },
-      slots.map((s) =>
-        /\s/.test(s.char)
-          ? h("span", { class: "gap" })
-          : /[\p{L}\p{N}]/u.test(s.char)
-            ? h("span", { class: s.shown ? "slot shown" : "slot" }, s.shown ? s.char : "")
-            : h("span", { class: "mark" }, s.char),
-      ),
-    );
+  // Slots are grouped per word, so a long name wraps between words, never
+  // in the middle of one.
+  const letters = slots && h("div", { class: "letters", "aria-label": "letters" }, words(slots));
 
   // wrong guesses and skips, crossed out
   const triedList = h(
@@ -95,11 +85,49 @@ export function renderGame({ game, level, names, onGuess, onSkip }) {
       "div",
       { class: "play-top" },
       progress,
-      h("span", { class: "level-badge" }, level, tile("diamond")),
+      h("span", { class: "level-badge" }, `${genre} · ${level}`, tile("diamond")),
     ),
-    h("div", { class: "hint-stage" }, hintList, letters),
+    h("div", { class: "play-body" }, h("div", { class: "hint-stage" }, hintList, letters), photo(game)),
     form,
   );
+}
+
+function words(slots) {
+  const groups = [[]];
+  for (const s of slots) {
+    if (/\s/.test(s.char)) groups.push([]);
+    else groups.at(-1).push(s);
+  }
+  return groups
+    .filter((g) => g.length)
+    .map((g) =>
+      h(
+        "span",
+        { class: "word" },
+        g.map((s) =>
+          /[\p{L}\p{N}]/u.test(s.char)
+            ? h("span", { class: s.shown ? "slot shown" : "slot" }, s.shown ? s.char : "")
+            : h("span", { class: "mark" }, s.char),
+        ),
+      ),
+    );
+}
+
+// The artist's photo, black and white and blurred; sharper with every miss.
+// alt is empty on purpose: a description would give the answer away.
+// Artists without a free photo get a grey cover tile instead.
+function photo(game) {
+  const { image } = game.artist;
+  const frame = h("div", { class: "photo", "aria-hidden": "true" });
+  if (!image) {
+    frame.append(tile("disc"));
+    return frame;
+  }
+  const img = h("img", { src: image, alt: "", referrerpolicy: "no-referrer", draggable: "false" });
+  img.style.setProperty("--blur", `${photoBlur(game)}px`);
+  img.addEventListener("error", () => img.replaceWith(tile("disc")));
+  frame.append(img);
+  return frame;
 }
 
 // For suggestions only: lowercase and drop accents, so "bjo" finds "Björk".

@@ -1,7 +1,10 @@
 // Everything stored in localStorage lives here.
 //
-// faceless:day:<number>:<level>  -> the guesses of that daily puzzle
-// faceless:stats:<level>         -> { played, won, streak, best, lastNumber }
+// faceless:day:<number>:<pool>  -> the guesses of that daily puzzle
+// faceless:stats:<pool>         -> { played, won, streak, best, lastNumber }
+//
+// <pool> is "genre|level", e.g. "hip hop|underground": every genre + level
+// has its own daily, so it also has its own streak.
 //
 // localStorage can throw (private mode, storage full), so every access is
 // wrapped: the game keeps working, it just won't remember.
@@ -25,24 +28,24 @@ function write(key, value) {
   }
 }
 
-export function loadDay(number, level) {
-  return read(`day:${number}:${level}`, null);
+export function loadDay(number, pool) {
+  return read(`day:${number}:${pool}`, null);
 }
 
-export function saveDay(number, level, guesses) {
-  write(`day:${number}:${level}`, guesses);
+export function saveDay(number, pool, guesses) {
+  write(`day:${number}:${pool}`, guesses);
 }
 
 const EMPTY = { played: 0, won: 0, streak: 0, best: 0, lastNumber: null };
 
-export function getStats(level) {
-  return { ...EMPTY, ...read(`stats:${level}`, {}) };
+export function getStats(pool) {
+  return { ...EMPTY, ...read(`stats:${pool}`, {}) };
 }
 
 // Call once when a daily puzzle ends. Calling it again for the same puzzle
 // number does nothing, so a page refresh can't count a game twice.
-export function recordResult(level, number, won) {
-  const s = getStats(level);
+export function recordResult(pool, number, won) {
+  const s = getStats(pool);
   if (s.lastNumber === number) return s;
 
   const continues = s.lastNumber === number - 1;
@@ -54,7 +57,7 @@ export function recordResult(level, number, won) {
     best: Math.max(s.best, streak),
     lastNumber: number,
   };
-  write(`stats:${level}`, next);
+  write(`stats:${pool}`, next);
   return next;
 }
 

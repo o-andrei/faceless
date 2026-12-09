@@ -303,14 +303,14 @@ input:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  margin-bottom: 32px;
+  margin-bottom: 28px;
 }
 
 .level-pills button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 66px;
+  min-height: 56px;
   padding: 0 20px;
   border: 1px solid var(--line);
   border-radius: 18px;
@@ -450,6 +450,7 @@ input:focus-visible {
 
 .level-badge {
   display: flex;
+  white-space: nowrap;
   gap: 11px;
   align-items: center;
   padding: 5px 6px 5px 13px;
@@ -471,12 +472,48 @@ input:focus-visible {
   width: 13px;
 }
 
+.play-body {
+  display: flex;
+  flex: 1;
+  gap: 40px;
+  min-height: 0;
+  margin-top: 44px;
+}
+
 .hint-stage {
   flex: 1;
-  min-height: 0;
-  width: 67%;
-  margin-top: 44px;
+  min-width: 0;
   overflow-y: auto;
+}
+
+/* the artist photo: black and white, blurred by --blur (set per miss) */
+.photo {
+  display: grid;
+  flex-shrink: 0;
+  align-self: flex-start;
+  width: min(240px, 24vw);
+  aspect-ratio: 1;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) blur(var(--blur, 24px));
+  /* the blur is bigger than the edges; scaling up hides the soft border */
+  scale: 1.15;
+  transition: filter 700ms ease;
+  user-select: none;
+}
+
+.photo .tile {
+  position: static;
+  width: 62%;
+  animation: none;
 }
 
 .hint-list {
@@ -551,8 +588,14 @@ input:focus-visible {
   font-weight: 800;
 }
 
-.letters .gap {
-  width: 16px;
+.letters {
+  column-gap: 22px;
+  row-gap: 10px;
+}
+
+.letters .word {
+  display: flex;
+  gap: 6px;
 }
 
 .guess-form {
@@ -871,5 +914,120 @@ input:focus-visible {
   .hint.is-new,
   .letters {
     animation: none;
+  }
+}
+
+/* ---------- genres, links, photo label ---------- */
+
+.genre-chips {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.genre-chips button {
+  min-height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 800;
+  transition:
+    border-color var(--ease),
+    color var(--ease);
+}
+
+.genre-chips button:hover {
+  border-color: var(--muted);
+  color: var(--text);
+}
+
+.genre-chips button.selected {
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.home-controls .unlimited {
+  align-self: center;
+  margin-top: 16px;
+}
+
+.record-photo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  width: 34%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  translate: -50% -50%;
+}
+
+.record .record-photo ~ span {
+  display: none;
+}
+
+.links {
+  display: flex;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.links a {
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  .genre-chips {
+    display: flex;
+    overflow-x: auto;
+    margin-bottom: 8px;
+    scrollbar-width: none;
+  }
+
+  .genre-chips button {
+    flex-shrink: 0;
+  }
+
+  .level-pills {
+    margin-bottom: 40px;
+  }
+
+  .play-body {
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  .photo {
+    width: 88px;
+    border-radius: 12px;
+  }
+
+  .home-controls .unlimited {
+    display: block;
+    margin: 14px auto 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .progress {
+    gap: 4px;
+  }
+
+  .progress i {
+    width: 20px;
+  }
+
+  .letters .word {
+    gap: 4px;
+  }
+
+  .letters .slot {
+    width: 22px;
+    height: 32px;
+    font-size: 17px;
   }
 }
