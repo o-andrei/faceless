@@ -114,7 +114,7 @@ export function renderGame({ game, genre, level, onGuess, onSkip }) {
       "div",
       { class: "play-top" },
       hintBar,
-      h("span", { class: "level-badge" }, `${genre} · ${level}`, tile("diamond")),
+      h("span", { class: "level-badge" }, `${genre} · ${level}`),
     ),
     h("div", { class: "play-body" }, h("div", { class: "hint-stage" }, hintList, letters), photo(game)),
     form,

@@ -36,8 +36,8 @@ function show(name, node) {
   showMode(name !== "home");
 }
 
-// The banner in the header says which mode you're in: a solid "daily" pill
-// with today's number, or an outlined "unlimited" pill with the round.
+// The line in the header says which mode you're in: "daily" with today's
+// number, or "unlimited" with the round. Quiet text, not a badge.
 const modeEl = document.querySelector("#mode");
 const issueEl = document.querySelector("#issue");
 function showMode(visible) {
@@ -45,7 +45,6 @@ function showMode(visible) {
   issueEl.hidden = visible; // the banner already carries the number
   if (!visible) return;
   const daily = state.mode === "daily";
-  modeEl.className = `mode-banner ${daily ? "is-daily" : "is-unlimited"}`;
   modeEl.replaceChildren(
     h("strong", {}, daily ? "daily" : "unlimited"),
     h("span", {}, daily ? `no. ${String(state.number).padStart(3, "0")}` : `round ${state.round}`),

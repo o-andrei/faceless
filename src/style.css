@@ -6,8 +6,13 @@
   --line: #2e2e2e;
 
   --font: "M PLUS Rounded 1c", system-ui, sans-serif;
-  --radius-pill: 999px;
-  --ease: 180ms ease;
+  /* three radii: small controls, larger rows/cards, and true circles */
+  --radius-control: 10px;
+  --radius-row: 16px;
+  /* one curve for every transition */
+  --ease: 160ms cubic-bezier(0.2, 0, 0, 1);
+  /* hover tint for the white buttons, mixed from the two text colours */
+  --text-hover: color-mix(in srgb, var(--text) 86%, var(--muted));
 
   color: var(--text);
   background: var(--bg);
@@ -71,7 +76,7 @@ input:focus-visible {
 .board-header {
   position: absolute;
   z-index: 30;
-  top: 30px;
+  top: 32px;
   right: 36px;
   left: 36px;
   display: flex;
@@ -80,18 +85,19 @@ input:focus-visible {
 }
 
 .logo {
-  font-size: 17px;
-  font-weight: 900;
-  letter-spacing: -0.07em;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
+/* catalogue-number meta: "no. 001", "next in 04:12:09". Lowercase, muted,
+   tabular, like the code printed on the back of a record sleeve. */
 .issue,
 .micro {
   color: var(--muted);
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
 }
 
 #screen {
@@ -107,22 +113,30 @@ input:focus-visible {
   min-height: 52px;
   align-items: center;
   justify-content: center;
-  gap: 20px;
-  border-radius: var(--radius-pill);
+  gap: 16px;
+  border-radius: var(--radius-control);
   background: var(--text);
   color: var(--bg);
-  font-size: 13px;
-  font-weight: 900;
-  transition: transform var(--ease);
+  font-size: 14px;
+  font-weight: 500;
+  transition:
+    background-color var(--ease),
+    transform var(--ease);
 }
 
 .primary-action:hover {
-  transform: translateY(-2px);
+  background: var(--text-hover);
+}
+
+.primary-action:active,
+.secondary-action:active,
+.guess-button:active {
+  transform: scale(0.98);
 }
 
 .text-action {
   color: var(--muted);
-  font-size: 9px;
+  font-size: 12px;
   text-decoration: underline;
   transition: color var(--ease);
 }
@@ -385,13 +399,13 @@ input:focus-visible {
   flex-direction: column;
   justify-content: center;
   grid-column: 2;
-  padding: 80px 58px 44px;
+  padding: 80px 56px 44px;
 }
 
 .level-pills {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   margin-bottom: 28px;
 }
 
@@ -402,24 +416,24 @@ input:focus-visible {
   min-height: 56px;
   padding: 0 20px;
   border: 1px solid var(--line);
-  border-radius: 18px;
-  font-size: 14px;
-  font-weight: 800;
+  border-radius: var(--radius-row);
+  font-size: 15px;
+  font-weight: 500;
   transition:
     border-color var(--ease),
-    transform var(--ease);
+    background-color var(--ease),
+    color var(--ease);
 }
 
 .level-pills button small {
   color: var(--muted);
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.05em;
+  font-size: 11px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
 }
 
 .level-pills button:hover {
   border-color: var(--muted);
-  transform: translateX(4px);
 }
 
 .level-pills button.selected {
@@ -470,8 +484,8 @@ input:focus-visible {
     min-height: 40px;
     justify-content: center;
     padding: 0 8px;
-    border-radius: var(--radius-pill);
-    font-size: 10px;
+    border-radius: var(--radius-control);
+    font-size: 12px;
   }
 
   .level-pills button small {
@@ -518,7 +532,7 @@ input:focus-visible {
   display: flex;
   flex-direction: column;
   height: 100%;
-  padding: 82px 52px 36px;
+  padding: 80px 52px 36px;
 }
 
 .play-top {
@@ -529,12 +543,12 @@ input:focus-visible {
 
 .progress {
   display: flex;
-  gap: 6px;
+  gap: 4px;
 }
 
 .progress i {
-  width: 42px;
-  height: 5px;
+  width: 40px;
+  height: 4px;
   border: 1px solid var(--line);
 }
 
@@ -545,26 +559,15 @@ input:focus-visible {
 
 .level-badge {
   display: flex;
-  white-space: nowrap;
-  gap: 11px;
   align-items: center;
-  padding: 5px 6px 5px 13px;
+  height: 28px;
+  padding: 0 12px;
   border: 1px solid var(--line);
-  border-radius: var(--radius-pill);
+  border-radius: 8px;
   color: var(--muted);
-  font-size: 9px;
-  font-weight: 700;
-}
-
-.level-badge .tile {
-  position: static;
-  width: 34px;
-  border-radius: 9px;
-  animation: none;
-}
-
-.level-badge .tile-diamond i {
-  width: 13px;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
 }
 
 .play-body {
@@ -592,7 +595,7 @@ input:focus-visible {
   place-items: center;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: var(--radius-row);
 }
 
 .photo img {
@@ -615,33 +618,35 @@ input:focus-visible {
 .hint-list {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 25px 52px;
+  gap: 24px 48px;
 }
 
 .hint.is-new {
-  animation: hint-in 450ms both;
+  animation: hint-in 400ms cubic-bezier(0.2, 0, 0, 1) both;
 }
 
 .hint span {
   display: block;
   margin-bottom: 4px;
   color: var(--muted);
-  font-size: 9px;
-  font-weight: 700;
+  font-size: 11px;
+  font-weight: 400;
 }
 
 .hint strong {
   display: block;
   font-size: clamp(17px, 2vw, 26px);
-  font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.03em;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
 }
 
 .hint-listeners strong {
   font-size: clamp(44px, 5.5vw, 76px);
-  font-weight: 900;
-  letter-spacing: -0.065em;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
 }
 
 @keyframes hint-in {
@@ -654,19 +659,19 @@ input:focus-visible {
 .letters {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 30px;
-  animation: hint-in 450ms both;
+  gap: 12px 24px;
+  margin-top: 32px;
+  animation: hint-in 400ms cubic-bezier(0.2, 0, 0, 1) both;
 }
 
 .letters .slot {
   display: grid;
-  width: 30px;
-  height: 38px;
+  width: 32px;
+  height: 40px;
   place-items: center;
   border-bottom: 2px solid var(--line);
   font-size: 20px;
-  font-weight: 800;
+  font-weight: 500;
   text-transform: uppercase;
 }
 
@@ -677,17 +682,12 @@ input:focus-visible {
 .letters .mark {
   align-self: flex-end;
   font-size: 20px;
-  font-weight: 800;
-}
-
-.letters {
-  column-gap: 22px;
-  row-gap: 10px;
+  font-weight: 500;
 }
 
 .letters .word {
   display: flex;
-  gap: 6px;
+  gap: 4px;
 }
 
 .guess-form {
@@ -699,13 +699,13 @@ input:focus-visible {
 .tried {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 16px;
-  min-height: 14px;
-  margin-bottom: 10px;
+  gap: 4px 16px;
+  min-height: 16px;
+  margin-bottom: 12px;
   list-style: none;
   color: var(--muted);
-  font-size: 11px;
-  font-weight: 700;
+  font-size: 12px;
+  font-weight: 400;
 }
 
 .tried .wrong {
@@ -728,52 +728,68 @@ input:focus-visible {
 
 .ac input {
   width: 100%;
-  height: 54px;
-  padding: 0 18px;
+  height: 52px;
+  padding: 0 16px;
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: var(--radius-control);
   background: var(--bg);
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 500;
+  transition: border-color var(--ease);
 }
 
 .ac input::placeholder {
   color: var(--muted);
 }
 
+/* the border itself is the focus ring, instead of a second outline */
+.ac input:focus-visible {
+  border-color: var(--text);
+  outline: none;
+}
+
 /* the input sits at the bottom, so suggestions open upwards */
 .suggestions {
   position: absolute;
   right: 0;
-  bottom: calc(100% + 6px);
+  bottom: calc(100% + 8px);
   left: 0;
   overflow: hidden;
+  padding: 4px;
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: var(--radius-control);
   background: var(--bg);
   list-style: none;
 }
 
+/* inner radius = outer radius minus the 4px padding */
 .suggestions li {
-  padding: 11px 18px;
-  font-size: 13px;
-  font-weight: 700;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
   cursor: pointer;
 }
 
 .suggestions li:hover,
 .suggestions li[aria-selected="true"] {
-  background: var(--text);
-  color: var(--bg);
+  background: var(--line);
 }
 
 .guess-button {
-  width: 110px;
-  border-radius: var(--radius-pill);
+  width: 112px;
+  border-radius: var(--radius-control);
   background: var(--text);
   color: var(--bg);
-  font-size: 11px;
-  font-weight: 900;
+  font-size: 14px;
+  font-weight: 500;
+  transition:
+    background-color var(--ease),
+    transform var(--ease);
+}
+
+.guess-button:hover {
+  background: var(--text-hover);
 }
 
 .guess-form > .skip {
@@ -789,7 +805,7 @@ input:focus-visible {
   grid-template-columns: 0.85fr 1.15fr;
   align-items: center;
   height: 100%;
-  padding: 88px 70px 116px;
+  padding: 88px 72px 116px;
 }
 
 /* grooves are stacked inset rings (box-shadow), not a gradient */
@@ -855,20 +871,20 @@ input:focus-visible {
 
 .result-copy h2 {
   margin: 8px 0 24px;
-  font-size: clamp(56px, 9vw, 130px);
-  font-weight: 900;
-  line-height: 0.9;
-  letter-spacing: -0.07em;
+  font-size: clamp(56px, 9vw, 128px);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
   overflow-wrap: anywhere;
 }
 
 .share-bar {
   display: flex;
-  gap: 6px;
+  gap: 4px;
 }
 
 .share-bar i {
-  width: 42px;
+  width: 40px;
   height: 12px;
   border: 1px solid var(--line);
 }
@@ -889,8 +905,8 @@ input:focus-visible {
 
 .stats {
   display: flex;
-  gap: 46px;
-  margin-top: 30px;
+  gap: 48px;
+  margin-top: 32px;
 }
 
 .stats div {
@@ -899,28 +915,29 @@ input:focus-visible {
 }
 
 .stats strong {
-  font-size: 22px;
-  font-weight: 900;
-  line-height: 27px;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  font-variant-numeric: tabular-nums;
 }
 
 .stats div:last-child strong {
-  font-size: 12px;
-  line-height: 27px;
+  font-size: 15px;
+  line-height: 28px;
   white-space: nowrap;
 }
 
 .stats span {
   color: var(--muted);
-  font-size: 8px;
-  font-weight: 700;
+  font-size: 11px;
+  font-weight: 400;
 }
 
 .result-footer {
   position: absolute;
-  right: 70px;
-  bottom: 34px;
-  left: 70px;
+  right: 72px;
+  bottom: 32px;
+  left: 72px;
   display: flex;
   align-items: center;
   gap: 28px;
@@ -949,11 +966,11 @@ input:focus-visible {
 
   .hint-list {
     grid-template-columns: 1fr;
-    gap: 19px;
+    gap: 20px;
   }
 
   .hint-listeners strong {
-    font-size: 45px;
+    font-size: 44px;
   }
 
   .progress i {
@@ -1014,18 +1031,18 @@ input:focus-visible {
 .genre-chips {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 6px;
-  margin-bottom: 14px;
+  gap: 8px;
+  margin-bottom: 12px;
 }
 
 .genre-chips button {
-  min-height: 34px;
-  padding: 0 10px;
+  min-height: 36px;
+  padding: 0 12px;
   border: 1px solid var(--line);
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-control);
   color: var(--muted);
-  font-size: 11px;
-  font-weight: 800;
+  font-size: 13px;
+  font-weight: 500;
   transition:
     border-color var(--ease),
     color var(--ease);
@@ -1059,12 +1076,12 @@ input:focus-visible {
 
 .links {
   display: flex;
-  gap: 18px;
-  margin-top: 22px;
+  gap: 16px;
+  margin-top: 24px;
 }
 
 .links a {
-  font-size: 10px;
+  font-size: 12px;
 }
 
 @media (max-width: 760px) {
@@ -1103,12 +1120,8 @@ input:focus-visible {
     width: 20px;
   }
 
-  .letters .word {
-    gap: 4px;
-  }
-
   .letters .slot {
-    width: 22px;
+    width: 24px;
     height: 32px;
     font-size: 17px;
   }
@@ -1133,8 +1146,8 @@ input:focus-visible {
 
 .hint-count {
   color: var(--hint);
-  font-size: 10px;
-  font-weight: 800;
+  font-size: 11px;
+  font-weight: 500;
   font-variant-numeric: tabular-nums;
   transition: color 500ms ease;
 }
@@ -1164,8 +1177,8 @@ input:focus-visible {
 
 .songs {
   display: grid;
-  gap: 6px;
-  margin: 6px 0 0;
+  gap: 8px;
+  margin: 4px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -1173,15 +1186,15 @@ input:focus-visible {
 .song {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
   min-width: 0;
 }
 
 .song-cover {
   flex: none;
-  width: 34px;
-  height: 34px;
-  border-radius: 7px;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
   background: var(--line);
   object-fit: cover;
 }
@@ -1191,7 +1204,7 @@ input:focus-visible {
   margin: 0;
   color: var(--text);
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1.2;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -1256,21 +1269,20 @@ input:focus-visible {
   min-height: 52px;
   align-items: center;
   justify-content: center;
-  gap: 20px;
+  gap: 16px;
   border: 1px solid var(--text);
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-control);
   background: transparent;
   color: var(--text);
-  font-size: 13px;
-  font-weight: 900;
+  font-size: 14px;
+  font-weight: 500;
   transition:
-    transform var(--ease),
-    background var(--ease);
+    background-color var(--ease),
+    transform var(--ease);
 }
 
 .secondary-action:hover {
-  background: rgb(242 242 242 / 0.08);
-  transform: translateY(-2px);
+  background: rgb(242 242 242 / 0.06);
 }
 
 .home-actions {
@@ -1283,16 +1295,14 @@ input:focus-visible {
   width: min(260px, 30%);
 }
 
+/* quiet catalogue line in the header: "daily  no. 001" / "unlimited  round 3" */
 .mode-banner {
   position: absolute;
   left: 50%;
   display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 7px 16px;
-  border: 1px solid var(--text);
-  border-radius: var(--radius-pill);
-  font-size: 10px;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 12px;
   white-space: nowrap;
   translate: -50% 0;
 }
@@ -1302,25 +1312,14 @@ input:focus-visible {
 }
 
 .mode-banner strong {
-  font-weight: 900;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: var(--text);
+  font-weight: 500;
 }
 
 .mode-banner span {
+  color: var(--muted);
+  font-size: 11px;
   font-variant-numeric: tabular-nums;
-  font-weight: 700;
-  opacity: 0.7;
-}
-
-/* daily: solid white pill. unlimited: outlined. */
-.mode-banner.is-daily {
-  background: var(--text);
-  color: var(--bg);
-}
-
-.mode-banner.is-unlimited {
-  color: var(--text);
 }
 
 @media (max-width: 760px) {
@@ -1333,7 +1332,6 @@ input:focus-visible {
   }
 
   .mode-banner {
-    padding: 6px 12px;
-    font-size: 9px;
+    font-size: 11px;
   }
 }
