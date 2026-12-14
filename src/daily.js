@@ -8,26 +8,59 @@
 // Day one of the game: puzzle "no. 001".
 export const LAUNCH = "2026-12-08";
 
-// TODO(human): implement these two functions.
-//
-// puzzleNumber(date)
-//   date: a JavaScript Date (usually `new Date()`).
-//   Return the puzzle number as an integer: 1 on LAUNCH, 2 the day after, ...
-//   Count days between easternDay(date) and LAUNCH, not local dates.
-//
-// dailyArtist(pool, key, date)
-//   pool: Deezer artist ids (numbers) of one genre + level, sorted
-//         ascending, the same for everyone (from public/pool.json).
-//         Thousands of them, so there's no need to cycle through in order.
-//   key:  a string naming that pool, like "hip hop|underground". Use it so
-//         each pool gets its own order, instead of all pools stepping in sync.
-//   Return one id from `pool`. Same pool + date must always give the
-//   same artist. Try to avoid repeating an artist on back-to-back days.
+import { easternDay } from "./clock.js";
 
-export function puzzleNumber(date) {
-  return 1; // placeholder, replace
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+// "2026-12-08" -> days since 1970-01-01. Date.UTC has no time zones and no
+// daylight saving, so every day is exactly DAY_MS long and the division is
+// always a whole number.
+function dayNumber(ymd) {
+  const [y, m, d] = ymd.split("-").map(Number);
+  return Date.UTC(y, m - 1, d) / DAY_MS;
 }
 
+// 1 on LAUNCH, 2 the day after, ... Counted in New York days, so a player in
+// Tokyo and one in Los Angeles see the same number. Never below 1, in case
+// someone's clock is set before launch.
+export function puzzleNumber(date) {
+  return Math.max(1, dayNumber(easternDay(date)) - dayNumber(LAUNCH) + 1);
+}
+
+// Walks the pool in a fixed, scrambled order that is different for each
+// pool:
+//
+//   index = (a * day + b) mod n
+//
+// With `a` sharing no factor with n (gcd = 1), this visits every index once
+// before any repeats, so an artist comes back only after the whole pool has
+// been played (thousands of days), never on back-to-back days. `a` and `b`
+// come from a hash of the key, so "pop|radio" and "rock|radio" don't step
+// in sync. Rebuilding pool.json changes n and so reshuffles future days.
 export function dailyArtist(pool, key, date) {
-  return pool[0]; // placeholder, replace
+  const n = pool.length;
+  if (n <= 1) return pool[0];
+  const day = puzzleNumber(date) - 1;
+  const h = hash(key);
+  let a = 1 + (h % (n - 1));
+  while (gcd(a, n) !== 1) a = (a % (n - 1)) + 1;
+  const b = hash(key + "#offset") % n;
+  // a * day stays far below 2^53 (a < ~100k, day < ~100k), so no overflow
+  return pool[(a * day + b) % n];
+}
+
+// FNV-1a: a tiny, well-known string hash. Math.imul keeps the multiply in
+// 32-bit integers; >>> 0 makes the result unsigned.
+function hash(text) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) {
+    h ^= text.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return h >>> 0;
+}
+
+function gcd(x, y) {
+  while (y) [x, y] = [y, x % y];
+  return x;
 }
