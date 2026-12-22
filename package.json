@@ -10,7 +10,10 @@
     "preview": "vite preview",
     "crawl": "node scripts/crawl.mjs",
     "build-pool": "node scripts/build-pool.mjs",
-    "refresh-listeners": "node scripts/listeners.mjs"
+    "refresh-listeners": "node scripts/listeners.mjs",
+    "wikidata": "node scripts/wikidata.mjs",
+    "spotify-listeners": "node scripts/spotify-listeners.mjs",
+    "adopt": "node scripts/adopt.mjs"
   },
   "devDependencies": {
     "vite": "^8.4.2"

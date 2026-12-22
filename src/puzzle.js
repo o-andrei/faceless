@@ -5,9 +5,9 @@
 
 import { getArtist, getTopSongs, getRelated, getDebutYear } from "./deezer.js";
 
-// Spotify monthly listeners for the ~2,500 biggest artists, a snapshot of
-// kworb.net's public list matched to Deezer ids at build time
-// (public/listeners.json). Smaller artists aren't in it.
+// Spotify monthly listeners for every pool artist, a snapshot read from the
+// public Spotify artist pages at build time (public/listeners.json, see
+// scripts/build-pool.mjs). Rounded to 3 digits, like Spotify shows them.
 let listeners = null;
 function monthlyListeners(id) {
   listeners ??= fetch(`${import.meta.env.BASE_URL}listeners.json`)

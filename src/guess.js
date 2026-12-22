@@ -9,7 +9,7 @@
 //
 // What each miss unlocks. 6 guesses means at most 5 misses while playing,
 // so there are exactly 6 hints, one per guess:
-//   hint 1  start   Spotify monthly listeners (top ~2,500 artists), else
+//   hint 1  start   Spotify monthly listeners (build-time snapshot), else
 //                   Spotify followers, else Deezer fans
 //   hint 2  miss 1  debut year (first release)
 //   hint 3  miss 2  fans also play (3 names)

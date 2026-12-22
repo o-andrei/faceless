@@ -1,7 +1,7 @@
 import "./style.css";
 import { h } from "./dom.js";
 import { mountCovers, tile } from "./covers.js";
-import { puzzleNumber, dailyArtist } from "./daily.js";
+import { puzzleNumber, dailyArtist, englishDay } from "./daily.js";
 import { newGame, guess, skip, status } from "./guess.js";
 import { loadDay, saveDay, getStats, recordResult } from "./stats.js";
 import { loadPool } from "./pool.js";
@@ -25,8 +25,15 @@ const state = {
   round: 0, // unlimited games played since opening the app
 };
 
-// The ids of the chosen genre + level, and a name for that pool.
-const pool = async () => (await loadPool())[state.genre]?.[state.level] ?? [];
+// The ids of the chosen genre + level, split into English-speaking and
+// everyone else, and a name for that pool.
+const lists = async () => {
+  const { all, en } = await loadPool();
+  const english = en[state.genre]?.[state.level] ?? [];
+  const isEn = new Set(english);
+  const other = (all[state.genre]?.[state.level] ?? []).filter((id) => !isEn.has(id));
+  return { en: english, other };
+};
 const poolKey = () => `${state.genre}|${state.level}`;
 
 function show(name, node) {
@@ -104,7 +111,7 @@ function playToday() {
   const number = state.number;
   const key = poolKey();
   start(
-    async () => dailyArtist(await pool(), key, new Date()),
+    async () => dailyArtist(await lists(), key, new Date()),
     // resume (or re-show) today's puzzle if it was already started
     () => loadDay(number, key) ?? [],
   );
@@ -115,7 +122,9 @@ function playUnlimited() {
   state.round++;
   const current = state.game?.artist.id;
   start(async () => {
-    const ids = await pool();
+    const { en, other } = await lists();
+    const pick = englishDay(Math.floor(Math.random() * 1e6), poolKey()) ? en : other;
+    const ids = pick.length ? pick : en.length ? en : other;
     let id;
     do id = ids[Math.floor(Math.random() * ids.length)];
     while (id === current && ids.length > 1);

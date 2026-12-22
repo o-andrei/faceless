@@ -27,6 +27,23 @@ export function puzzleNumber(date) {
   return Math.max(1, dayNumber(easternDay(date)) - dayNumber(LAUNCH) + 1);
 }
 
+// Is day `day` (0 = launch day) an English-speaking day? The daily puzzle
+// then comes from the English list, otherwise from everyone else. It must
+// depend only on `day` (and `key`), so everyone gets the same answer.
+// Unlimited mode calls it with a random day, so the same mix applies there.
+export function englishDay(day, key) {
+  // TODO(human)
+}
+
+// lists = { en: [...ids], other: [...ids] } for one genre + level.
+// Falls back to the other list when the chosen one is empty.
+export function dailyArtist(lists, key, date) {
+  const day = puzzleNumber(date) - 1;
+  const pick = englishDay(day, key) ? lists.en : lists.other;
+  const pool = pick.length ? pick : lists.en.length ? lists.en : lists.other;
+  return walk(pool, key, day);
+}
+
 // Walks the pool in a fixed, scrambled order that is different for each
 // pool:
 //
@@ -37,10 +54,9 @@ export function puzzleNumber(date) {
 // been played (thousands of days), never on back-to-back days. `a` and `b`
 // come from a hash of the key, so "pop|radio" and "rock|radio" don't step
 // in sync. Rebuilding pool.json changes n and so reshuffles future days.
-export function dailyArtist(pool, key, date) {
+function walk(pool, key, day) {
   const n = pool.length;
   if (n <= 1) return pool[0];
-  const day = puzzleNumber(date) - 1;
   const h = hash(key);
   let a = 1 + (h % (n - 1));
   while (gcd(a, n) !== 1) a = (a % (n - 1)) + 1;
