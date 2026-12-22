@@ -27,12 +27,17 @@ export function puzzleNumber(date) {
   return Math.max(1, dayNumber(easternDay(date)) - dayNumber(LAUNCH) + 1);
 }
 
+// How many puzzles out of 100 are English-speaking artists.
+const ENGLISH_PERCENT = 90;
+
 // Is day `day` (0 = launch day) an English-speaking day? The daily puzzle
 // then comes from the English list, otherwise from everyone else. It must
 // depend only on `day` (and `key`), so everyone gets the same answer.
 // Unlimited mode calls it with a random day, so the same mix applies there.
 export function englishDay(day, key) {
-  // TODO(human)
+  // 0-99, scrambled but the same for everyone. `key` is hashed too, so the
+  // genres don't all have their other days on the same date.
+  return hash(`${key}#english#${day}`) % 100 < ENGLISH_PERCENT;
 }
 
 // lists = { en: [...ids], other: [...ids] } for one genre + level.
